@@ -1,0 +1,2846 @@
+{
+ "version": "outlook-1",
+ "updated_utc": "2026-12-20T02:05:00Z",
+ "next_update_utc": "2026-12-20T13:47:00Z",
+ "note": "Research and education only. History shows what happened before, not what will happen next.",
+ "kpis": [
+  {
+   "label": "US shares (S&P 500)",
+   "value": "7,301",
+   "change": "+3.3% this week after three days of gains; about 6.6% below its record",
+   "dir": "u"
+  },
+  {
+   "label": "Brent crude oil",
+   "value": "≈ $90",
+   "change": "+6.2% this week after a wave of tanker attacks; briefly $126 on 30 Apr",
+   "dir": "u"
+  },
+  {
+   "label": "Gold",
+   "value": "≈ $3,670",
+   "change": "-1.7% on 18 Dec as US bond yields stayed near 5%; -31% from the record",
+   "dir": "d"
+  },
+  {
+   "label": "US dollar index",
+   "value": "≈ 106",
+   "change": "Up about 8% in 2026; yen weak near 161 even after Japan raised rates",
+   "dir": "f"
+  },
+  {
+   "label": "Petrol since the war began",
+   "value": "+5% to +63%",
+   "change": "Depends on the country (see below)",
+   "dir": "d"
+  },
+  {
+   "label": "US interest rate",
+   "value": "4.00–4.25%",
+   "change": "Raised 9 Dec; markets see about an 80% chance of another rise in January",
+   "dir": "u"
+  }
+ ],
+ "stories": [
+  {
+   "id": "us-india-deal",
+   "status": "New · 14 Dec",
+   "title": "US and India agree a trade deal: lower tariffs for Indian goods, $500bn of US purchases",
+   "summary": "At the G20 in Florida on 14 Dec, the US and India said they had largely agreed an interim trade deal. US tariffs on Indian goods are set at 17%, instead of the 25% threatened in November (they peaked at 50% in 2025). In return India plans to buy about $500 billion of US goods over five years, such as energy, aircraft, engines and data-centre chips, and to cut tariffs on US industrial goods and many US food products. India keeps protection for dairy, meat, poultry, cereals and other sensitive farm goods. The deal still has to be signed and approved in India, which officials say will take a couple of months. Trump also announced a trade pact with Vietnam the same day.",
+   "chain": [
+    "Lower US tariffs make Indian goods cheaper for US buyers",
+    "Indian exporters can win orders from rivals that pay more, such as Vietnam (20%) and Bangladesh (18%)",
+    "More export earnings help India's trade balance and the rupee",
+    "India's purchases of US energy, aircraft and chips raise US sales to India",
+    "Exporting firms and their workers gain most; protected farmers are shielded from US competition"
+   ],
+   "table": {
+    "title": "US tariff on goods from each country",
+    "source": "Al Jazeera, Gulf News, Reuters",
+    "rows": [
+     [
+      "India, under the new deal",
+      "17%"
+     ],
+     [
+      "India, threatened in November",
+      "25%"
+     ],
+     [
+      "India, peak in 2025 (Russian-oil penalty)",
+      "50%"
+     ],
+     [
+      "Bangladesh",
+      "18%"
+     ],
+     [
+      "Vietnam",
+      "20% (may change under its new deal)"
+     ],
+     [
+      "Japan, South Korea, EU",
+      "2 points lower than India"
+     ],
+     [
+      "UK",
+      "7 points lower than India"
+     ],
+     [
+      "India's planned US purchases",
+      "about $500bn over 5 years"
+     ]
+    ]
+   },
+   "winners": "Indian exporters of marine products, basmati rice, tea and coffee; toys and leather (a cheaper route into the US); diamonds and jewellery (preferential access). US sellers of energy, aircraft, engines and data-centre chips.",
+   "losers": "Labour-heavy Indian sectors such as textiles, footwear and engineering goods still pay more than rivals in Japan, Korea, the EU and the UK. Bangladesh and Vietnam lose a little ground to India for US orders.",
+   "markets": [
+    [
+     "Indian exporters' shares",
+     "u"
+    ],
+    [
+     "Indian rupee",
+     "x"
+    ],
+    [
+     "Nifty 50",
+     "x"
+    ],
+    [
+     "US energy exporters",
+     "u"
+    ]
+   ],
+   "last": "This deal took almost two years. Talks began in February 2025; US tariffs on India hit 50% in August 2025 as a penalty over Russian oil; a first framework came in February 2026 after the US Supreme Court struck down emergency tariffs; and on 25 Nov 2026 the US threatened 25% unless a deal was reached.",
+   "watch": [
+    "Signing of the final text and approval in India (officials say a couple of months)",
+    "The US 'Graham Act' idea of tariffs up to 100% on buyers of Russian oil, which could still affect India",
+    "Details of the new US deal with Vietnam, India's rival for US orders",
+    "The 25 Jan 2027 US tariff hearing for other countries"
+   ],
+   "regions": [
+    "India",
+    "USA",
+    "World"
+   ],
+   "sources": [
+    "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit",
+    "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here",
+    "https://gulfnews.com/business/india-and-us-lock-in-500b-trade-deal-at-g20-in-miami-1.500784122",
+    "https://www.brecorder.com/news/40453687/trump-courts-xi-at-g20-as-trade-truce-nears-expiry"
+   ]
+  },
+  {
+   "id": "israel-oil",
+   "status": "New · 11 Dec · updated 12 Dec",
+   "title": "Israel's new prime minister and a US vote against the Iran war pull oil down",
+   "summary": "On 10 Dec former army chief Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister, after parliament approved his minority government 58–50. He says the war fronts are still open but sees no urgent need to restart US–Israeli strikes on Iran, which Netanyahu had pushed for. The same day the US House voted 213–208 to stop the Iran war unless Congress approves it; the vote is mostly symbolic and the Senate has not acted. On 11 Dec Brent fell about 5% to around $85, its lowest since August, and is down about 7% this week. Attacks on ships near Hormuz have not stopped, so analysts say markets are pricing the chance of peace, not peace itself.",
+   "chain": [
+    "Less risk of new Israeli or US strikes on Iran",
+    "Traders take some of the 'war premium' out of oil prices",
+    "Cheaper crude usually reaches petrol and diesel prices a few weeks later",
+    "Lower fuel costs ease inflation in fuel-importing countries such as India, Pakistan, the Philippines and Kenya",
+    "That gives central banks less reason to keep raising interest rates"
+   ],
+   "table": {
+    "title": "Key numbers",
+    "source": "Reuters via MarineLink, Al Jazeera, Quartz, FXBrokerTrust",
+    "rows": [
+     [
+      "Brent crude, 11 Dec",
+      "-5.4%, to about $85.3 (lowest since August)"
+     ],
+     [
+      "US crude (WTI), 11 Dec",
+      "-5.5%, to about $77.4"
+     ],
+     [
+      "Brent this week",
+      "about -7%, a second weekly fall"
+     ],
+     [
+      "Israel's parliament vote",
+      "58–50 for Eisenkot, 11 abstained"
+     ],
+     [
+      "US House Iran vote",
+      "213–208; four Republicans joined the Democrats"
+     ]
+    ]
+   },
+   "winners": "Countries that import most of their fuel: India, Pakistan, the Philippines, Kenya, South Africa, Japan and Europe. Airlines straight away: on 11 Dec United Airlines rose 10.8% and a US airline fund 7.2%. Drivers and transport firms once pump prices follow. Central banks fighting fuel-driven inflation.",
+   "losers": "Government income in oil-exporting countries such as Saudi Arabia, other Gulf producers and Nigeria. Oil company shares: Exxon fell 5.3% and Chevron 5.5% on 11 Dec. Anyone betting that the war would push oil higher again.",
+   "markets": [
+    [
+     "Brent crude",
+     "d"
+    ],
+    [
+     "WTI crude",
+     "d"
+    ],
+    [
+     "Oil company shares",
+     "d"
+    ],
+    [
+     "Airline shares",
+     "u"
+    ],
+    [
+     "Petrol and diesel (later)",
+     "d"
+    ]
+   ],
+   "last": "Since the war began in February, Brent has swung between about $72 and $114 at the daily close (briefly $126 on 30 Apr), rising on each escalation and falling on each peace hope. The June peace plan later fell apart, so falls based on hope alone have not always lasted.",
+   "watch": [
+    "Whether ship attacks near Hormuz slow down after the change in Israel",
+    "Whether Eisenkot's minority government holds: it depends on outside support, and Netanyahu has vowed to return",
+    "Any US Senate move on the Iran war vote (it has rejected similar ones before)",
+    "Pump price changes in importing countries over the next few weeks"
+   ],
+   "regions": [
+    "Middle East",
+    "India",
+    "Pakistan",
+    "Philippines",
+    "Kenya",
+    "South Africa",
+    "Nigeria",
+    "Japan",
+    "Eurozone",
+    "USA",
+    "World"
+   ],
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+    "https://www.marinelink.com/news/oil-prices-tumble-us-moves-curb-iran-war-544981",
+    "https://www.fxbrokertrust.com/insights/israel-leadership-change-and-house-war-powers-vote-send-wti-brent-down-over-5",
+    "https://qz.com/house-passes-iran-war-powers-measure-trump-121026",
+    "https://www.ajc.com/news/2026/12/asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/",
+    "https://abc7news.com/post/gas-prices-oil-briefly-touches-126-highest-price-years/19004912/",
+    "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
+   ]
+  },
+  {
+   "id": "ai-selloff",
+   "status": "Rebound · three days up to 18 Dec",
+   "title": "US shares climb out of their 'correction' after a three-day chip-led rally",
+   "summary": "US shares rose for a third day on 18 Dec: the S&P 500 gained 1.5% to 7,301.33 and ended the week up 3.3%, the Nasdaq up 5.5%. The S&P 500 is now about 6.6% below its 6 Oct record of 7,818.93, so it is out of 'correction' (10% or more below a record), and the VIX 'fear gauge' fell to its lowest since 4 Nov. The big day was 17 Dec: the S&P 500 jumped 3.2%, its second-best day of 2026, as chip shares rose 8.7% (Nvidia about +12%) on bets of more US chip sales to China, while senators questioned Commerce Secretary Lutnick about Nvidia chips smuggled into China. Two warnings remain. The 10-year US bond yield is near 5% (4.98%). And Micron fell 6.2% on 18 Dec even though its sales more than quadrupled to a record $63.6 billion, after warning about US export controls, weak China demand and stricter data-centre rules; chip shares stalled that day. How it started: on 10 Dec the S&P 500 fell 2.9% after Nscale, an Nvidia-backed builder, paused a big AI data-centre campus over funding, a day after the Fed raised rates and signalled two more rises in 2027. By 14 Dec the S&P 500 and the Dow were more than 10% below their records, and the low came on 15 Dec. Safe-haven money went to the US dollar, not gold.",
+   "chain": [
+    "A big AI data-centre project pauses for lack of money, and investors fear others could stall too",
+    "Chip, cloud and power-equipment shares fall first (Nvidia -5.5%, Caterpillar -7.8%)",
+    "Higher interest rates make borrowing for new projects dearer, which adds to the worry",
+    "Money moves into the US dollar and US government bonds; gold and bitcoin fall",
+    "Tech-heavy markets abroad follow the next morning: Korea, Japan and Taiwan"
+   ],
+   "table": {
+    "title": "How markets moved",
+    "source": "AP via WPTF, The Company Chronicle, BBN Times, Reuters, FXBrokerTrust",
+    "rows": [
+     [
+      "S&P 500 (US), 18 Dec",
+      "7,301: +1.5%, +3.3% for the week, about 6.6% below its record"
+     ],
+     [
+      "Nasdaq (US), 18 Dec",
+      "24,888: +1.9%, +5.5% for the week"
+     ],
+     [
+      "S&P 500 (US), 17 Dec",
+      "7,197: +3.2%, about 8% below its record"
+     ],
+     [
+      "Nasdaq (US), 17 Dec",
+      "24,420: +4.1%"
+     ],
+     [
+      "Chip shares (SOX index), 17 Dec",
+      "+8.7%; Nvidia +11.8%, AMD +11.6%, Broadcom +7.9%"
+     ],
+     [
+      "Micron, 18 Dec",
+      "-6.2%, despite record sales of $63.6bn (+366% in a year)"
+     ],
+     [
+      "US 10-year bond yield, 17 Dec",
+      "4.99%, up from 4.90%"
+     ],
+     [
+      "Japan Nikkei 225, 18 Dec",
+      "+1.2% (Korea Kospi +0.2%)"
+     ],
+     [
+      "S&P 500, 16 Dec",
+      "6,974: +1.2%, first bounce"
+     ],
+     [
+      "S&P 500, 15 Dec",
+      "6,893: -1.3%, the low point, about 12% below its record"
+     ],
+     [
+      "S&P 500, 14 Dec",
+      "-1.2%, first close 10%+ below its record"
+     ],
+     [
+      "S&P 500, 10 Dec",
+      "-2.9%, the day the slide began"
+     ]
+    ]
+   },
+   "winners": "In the sell-off: the US dollar (highest since March 2025) and US government bonds, where safe-haven money went, and savers earning higher interest. In the 17 Dec rebound: chip makers (Nvidia, AMD, Broadcom, Micron before its results), tech-heavy markets such as Japan (Nikkei +3%), and Europe's main markets (Germany +1.4%).",
+   "losers": "In the sell-off: chip and AI-cloud shares, power-equipment makers (Caterpillar), gold and silver, bitcoin (below $50,000), and tech-heavy markets like Korea and Taiwan. Still under pressure: US home builders (Lennar -5.5% on 17 Dec on weaker profit) and borrowers, because the 10-year US yield is near 5% and the average 30-year US mortgage rate is 7.15%.",
+   "markets": [
+    [
+     "US100",
+     "x"
+    ],
+    [
+     "US500",
+     "x"
+    ],
+    [
+     "US30",
+     "x"
+    ],
+    [
+     "US dollar",
+     "x"
+    ],
+    [
+     "Gold",
+     "x"
+    ],
+    [
+     "US bond yields",
+     "u"
+    ],
+    [
+     "Nikkei 225",
+     "x"
+    ]
+   ],
+   "last": "Both the S&P 500 and the Dow were last 10% below their highs on 20 Nov. Before that, on 5 Nov 2026, after the US midterm elections raised fears of limits on new data centres, the Nasdaq fell 5.5% and the S&P 500 more than 4% in one day, and Japan's Nikkei and Korea's Kospi each fell about 6% the next morning.",
+   "watch": [
+    "Thin holiday trading from 21 Dec: fewer traders can mean bigger moves on small news",
+    "Whether chip shares hold up after Micron's warning about export rules and China",
+    "The 10-year US yield near 5%: above that, borrowing for homes and data centres gets dearer",
+    "Whether the US actually allows more chip sales to China (no rule change announced yet)",
+    "US PCE inflation on 23 Dec",
+    "New York Fed's John Williams said on 18 Dec that changing inflation drivers call for tighter policy"
+   ],
+   "regions": [
+    "USA",
+    "Japan",
+    "Eurozone",
+    "World"
+   ],
+   "sources": [
+    "https://www.devdiscourse.com/article/international/4019912-graphic-take-five-2026s-last-act",
+    "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026",
+    "https://www.kitco.com/news/off-the-wire/2026-12-14/stocks-pull-back-euro-extends-decline",
+    "https://mix929.com/2026/12/14/trading-day-ai-gloom-thickens/",
+    "https://www.fxbrokertrust.com/insights/us-stocks-reverse-lower-as-dow-and-nasdaq-erase-2026-gains",
+    "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/",
+    "https://www.wptf.com/2026/12/17/the-closing-bell-sp-500-soars-3-2-and-the-dow-jumps-more-than-1000-points-after-ai-stocks-keep-rallying/",
+    "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026",
+    "https://www.bbntimes.com/financial/s-p-500-rises-to-7-196-60-as-nvidia-jumps-11-on-china-chip-hopes-ahead-of-micron-earnings",
+    "https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+    "https://finance.yahoo.com/markets/stocks/articles/micron-shares-slip-5-despite-214425369.html",
+    "https://www.timeslive.co.za/news/sci-tech/2026-12-18-asian-stocks-rise-after-us-tech-rally-yen-steady-as-boj-hikes/",
+    "https://whbl.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/",
+    "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+   ]
+  },
+  {
+   "id": "hormuz",
+   "status": "Ongoing since 28 Feb 2026 · updated 20 Dec",
+   "title": "Iran conflict and the Strait of Hormuz",
+   "summary": "Attacks are rising again. On 16–17 Dec Iran struck at least eight oil tankers in 24 hours, the most in one day since the war began, according to maritime security sources cited by Reuters: three were hit by drones off Fujairah (UAE), where one crew member was hurt, two near Basra (Iraq), one of which caught fire, and another tanker with Iraqi crude far offshore. Iran's Revolutionary Guards announced a 'new phase of management' of the Strait. Brent rose 4% to $89.66 on 17 Dec and ended the week at $90.02, up 6.2%, after a four-month low on 15 Dec. Attacks are also spreading beyond the Gulf: on 16 Dec a tanker hit by a projectile sank off Djibouti, near the Bab al-Mandab entrance to the Red Sea (UK maritime agency UKMTO). The UK maritime agency UKMTO has recorded 93 attacks on ships in the past three months. A senior Iranian official, Mohsen Rezaei, said on 16 Dec that the armed forces had orders to start breaking the US naval blockade, and Iran's foreign ministry said it would 'confront' countries helping the blockade, naming Kuwait, Bahrain, Saudi Arabia, the UAE and Jordan. Iran's foreign minister says there is no serious negotiation with Washington. Gulf oil exports are still running at roughly three-quarters or more of pre-war levels, and a 2027 oil surplus is forecast, which had pushed prices down before this week. Background: the June peace plan fell apart, the US blockades Iran's oil exports, a Qatari LNG tanker caught fire on 8 Dec, and inside Iran energy shortages have shut schools and offices and now bring two-hour daily power cuts for homes. US Treasury Secretary Bessent says China is buying 'zero' Iranian oil because of the blockade. The US Energy Secretary said on 17 Dec that the US and China are in early talks about sending US crude to China.",
+   "chain": [
+    "Strait mostly closed since March (about a fifth of world oil and gas normally passes)",
+    "Brent passed $100 within days and peaked above $125",
+    "Petrol, diesel, flights and shipping cost more everywhere",
+    "Food and goods that travel by ship get dearer; inflation rises",
+    "Central banks raise rates; borrowing costs go up"
+   ],
+   "table": {
+    "title": "Petrol price change since the war began (vs 23 Feb 2026)",
+    "source": "GlobalPetrolPrices, latest weekly data",
+    "rows": [
+     [
+      "Indonesia",
+      62.7
+     ],
+     [
+      "Australia",
+      36.9
+     ],
+     [
+      "Nigeria",
+      36.0
+     ],
+     [
+      "UAE",
+      35.6
+     ],
+     [
+      "Malaysia",
+      34.6
+     ],
+     [
+      "South Africa",
+      33.5
+     ],
+     [
+      "Kenya",
+      27.3
+     ],
+     [
+      "Pakistan",
+      22.0
+     ],
+     [
+      "UK",
+      16.6
+     ],
+     [
+      "Philippines",
+      16.5
+     ],
+     [
+      "USA",
+      15.5
+     ],
+     [
+      "China",
+      15.4
+     ],
+     [
+      "Japan",
+      9.9
+     ],
+     [
+      "India",
+      7.4
+     ],
+     [
+      "Germany",
+      5.6
+     ],
+     [
+      "Brazil",
+      2.7
+     ],
+     [
+      "Saudi Arabia",
+      0.0
+     ]
+    ],
+    "note": "Low numbers do not always mean low pain: India and Saudi Arabia hold pump prices down with public money, so the cost shows up in budgets instead."
+   },
+   "winners": "Oil and gas exporters outside the Gulf (Norway, the US, Canada, Brazil), tanker owners and energy shares.",
+   "losers": "Big importers in Asia and Africa (Indonesia, Pakistan, the Philippines, Kenya, Japan, Korea, India's budget), Gulf exporters whose ships must pass Hormuz, airlines, and anyone who ships goods by sea.",
+   "markets": [
+    [
+     "Crude oil",
+     "u"
+    ],
+    [
+     "Gold",
+     "x"
+    ],
+    [
+     "US dollar",
+     "u"
+    ],
+    [
+     "Airline shares",
+     "d"
+    ],
+    [
+     "Energy shares",
+     "u"
+    ],
+    [
+     "Indian rupee",
+     "d"
+    ]
+   ],
+   "last": "2022 (Russia-Ukraine): pump prices peaked about four to five months after the war began and were back to pre-war levels about a year later. Food prices came down more slowly than fuel.",
+   "watch": [
+    "Fujairah: the main bypass for Gulf oil was hit again on 16 Dec. If ships stop loading there, oil could jump fast",
+    "1 Jan 2027: Iran says ships that call at Israeli ports from that date will be barred from Hormuz for up to 24 months",
+    "Whether Iran acts on its threat against Gulf states it says help the US blockade (Kuwait, Bahrain, Saudi Arabia, the UAE, Jordan)",
+    "Qatar's LNG exports are running at about two-thirds of pre-war levels, which keeps gas prices high for Europe and Asia",
+    "Whether Iran's leader approves nuclear talks (not yet, as of 7 Dec)",
+    "Next month's fuel prices in each country: they follow last month's oil price"
+   ],
+   "sources": [
+    "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm",
+    "https://www.outlookindia.com/international/us-fresh-iran-sanctions-oil-tankers-strait-of-hormuz",
+    "https://www.marinelink.com/news/oil-prices-tumble-us-moves-curb-iran-war-544981",
+    "https://www.fxbrokertrust.com/insights/israel-leadership-change-and-house-war-powers-vote-send-wti-brent-down-over-5",
+    "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-12-2026",
+    "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza",
+    "https://www.yahoo.com/news/world/articles/iran-says-three-tankers-hit-083625783.html",
+    "https://qz.com/oil-climbs-four-month-lows-houthi-attacks-saudi-121426",
+    "https://www.nationthailand.com/news/world/40074764",
+    "https://thecircuitry.to/article/brent-settles-at-8966-and-wti-at-8151-as-tanker-attacks-widen-mxs2s51t",
+    "https://oilprice.com/Energy/Crude-Oil/Brent-Buckles-Under-the-Weight-of-2027-Oversupply-Fears.html",
+    "https://www.nationthailand.com/news/world/40074805",
+    "https://www.aljazeera.com/amp/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out",
+    "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like",
+    "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
+   ],
+   "regions": [
+    "Middle East",
+    "India",
+    "Pakistan",
+    "Philippines",
+    "Kenya",
+    "Nigeria",
+    "South Africa",
+    "Brazil",
+    "World"
+   ]
+  },
+  {
+   "id": "houthi-saudi",
+   "status": "Escalating · updated 13 Dec",
+   "title": "Houthi attacks on Saudi Arabia and the Red Sea route",
+   "summary": "Yemen's Houthis have hit five Riyadh office towers since November, including the Faisaliah Tower on 6 Dec, and on 9 Dec claimed new strikes in Riyadh, Jeddah and Jizan. In October a strike on Riyadh airport killed 13 people. They declared a blockade on Saudi Red Sea shipping in July and in September took Yemen's western coast overlooking the Bab el-Mandab strait. On 12 Dec Saudi-led forces shot down Houthi drones and missiles aimed at Riyadh, Houthi-run media said Saudi strikes on Saada killed 55 people, and a Houthi attack on the coast guard in Aden killed four. On 13 Dec the Houthis said a Saudi strike killed six children. The Houthis also claimed attacks on Riyadh, Jeddah port, a gas site and the East-West oil pipeline; these have not been confirmed.",
+   "chain": [
+    "Attacks reach the heart of Riyadh, Saudi Arabia's business centre",
+    "Saudi Arabia's Red Sea ports are the main way around Hormuz for its oil",
+    "A threat to Red Sea shipping hits both escape routes at once",
+    "Shipping insurance and freight costs between Asia and Europe rise",
+    "Tourism, property and investor mood in the Gulf come under pressure"
+   ],
+   "winners": "Oil producers outside the region, shipping firms that charge higher rates, defence makers, and gold as a 'worry' asset.",
+   "losers": "Saudi shares and property, Gulf tourism, Egypt (Suez Canal income), and importers in Europe and Asia who pay more for shipping.",
+   "markets": [
+    [
+     "Saudi shares (Tadawul)",
+     "d"
+    ],
+    [
+     "Crude oil",
+     "u"
+    ],
+    [
+     "Shipping costs",
+     "u"
+    ],
+    [
+     "Gold",
+     "u"
+    ],
+    [
+     "Airline shares",
+     "d"
+    ]
+   ],
+   "last": "From late 2023, Houthi attacks on Red Sea ships forced many vessels to sail around Africa, which cut Suez Canal traffic sharply and raised freight costs for more than a year.",
+   "watch": [
+    "Any hit on Saudi oil sites or Red Sea export terminals: this would matter far more than office towers",
+    "Whether Saudi Arabia responds 'firmly', as it has warned",
+    "Ship traffic through Bab el-Mandab and the Suez Canal"
+   ],
+   "regions": [
+    "Middle East",
+    "India",
+    "Pakistan",
+    "Kenya",
+    "South Africa",
+    "Eurozone",
+    "World"
+   ],
+   "sources": [
+    "https://www.al-monitor.com/originals/2026/12/attack-hits-heart-saudi-capital-first-time-houthi-war",
+    "https://scmp.com/news/world/middle-east/article/3377049/houthis-strike-landmark-saudi-skyscraper-power-plant-yemen-conflict-escalates",
+    "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
+    "https://www.khaleejtimes.com/world/gulf/saudi-arabia-houthi-attacks-wounded-react-firmly",
+    "https://investinglive.com/news/investinglive-asia-pacific-market-news-gulf-strikes-truce-doubts/",
+    "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-12-2026",
+    "https://abcnews.com/International/wireStory/houthis-saudi-strike-killed-6-children-mideast-news-138883465",
+    "https://qz.com/oil-climbs-four-month-lows-houthi-attacks-saudi-121426"
+   ]
+  },
+  {
+   "id": "ukraine-truce",
+   "status": "New · 16 Dec",
+   "title": "Russia and Ukraine: holiday ceasefires and the war's biggest prisoner swap",
+   "summary": "At the G20, Trump announced holiday ceasefires in the Russia–Ukraine war. Russia says it will stop artillery, missile, air and drone attacks across Ukraine for three 48-hour periods: 24–26 Dec, 31 Dec–2 Jan and 6–8 Jan (Orthodox Christmas). The two sides also began the largest prisoner swap of the war on 15 Dec, 3,404 people in total. There is no peace deal: Putin still demands all of the eastern Donbas region, and shorter pauses at Easter and in May this year broke down, with both sides reporting thousands of violations.",
+   "chain": [
+    "Short pauses lower the risk of attacks on energy sites and Black Sea ports for a few days",
+    "If they hold, traders may start to price in a longer peace",
+    "That could cool European gas prices and the cost of grain shipped through the Black Sea",
+    "Defence company shares, which gained from the war, could lose some support",
+    "If the pauses break down, as in April and May, these hopes fade quickly"
+   ],
+   "table": {
+    "title": "The holiday pauses",
+    "source": "Al Jazeera, Irish Times, Reuters",
+    "rows": [
+     [
+      "Pause 1",
+      "24–26 Dec (Catholic Christmas)"
+     ],
+     [
+      "Pause 2",
+      "31 Dec–2 Jan (New Year)"
+     ],
+     [
+      "Pause 3",
+      "6–8 Jan (Orthodox Christmas)"
+     ],
+     [
+      "Prisoner swap",
+      "3,404 people, 1,702 from each side; began 15 Dec"
+     ],
+     [
+      "Easter pause, April 2026",
+      "nearly 2,300 and 2,000 violations claimed by each side"
+     ],
+     [
+      "Victory Day pause, May 2026",
+      "ended with drone and artillery attacks"
+     ]
+    ]
+   },
+   "winners": "Prisoners' families and civilians near the front. If calm lasts, countries that buy Black Sea wheat and sunflower oil, many of them in Africa, the Middle East and South Asia, and European energy users.",
+   "losers": "Defence companies and anyone betting on a long war, if the pauses lead to real talks. Little changes if they break down.",
+   "markets": [
+    [
+     "European gas",
+     "x"
+    ],
+    [
+     "Wheat",
+     "x"
+    ],
+    [
+     "European defence shares",
+     "x"
+    ],
+    [
+     "Euro",
+     "x"
+    ]
+   ],
+   "last": "February–March 2022: Russia's invasion pushed gold above $2,000 an ounce and sent wheat and European gas prices to records. In 2026, short pauses at Easter and in May broke down within days.",
+   "watch": [
+    "Whether the 24–26 Dec pause holds",
+    "The rest of the prisoner swap",
+    "Any new peace talks: Putin wants all of Donbas first",
+    "Sanctions on Russian oil, including the US 'Graham Act' idea"
+   ],
+   "regions": [
+    "Eurozone",
+    "UK",
+    "World"
+   ],
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+    "https://www.irishtimes.com/world/europe/2026/12/15/ukraine-and-russia-to-begin-biggest-prisoner-swap-since-2022-invasion/",
+    "https://gsmglobalnews.com/article/d20261216-g20finale1.html",
+    "https://www.latintimes.com/russia-ukraine-holiday-truces-prisoner-exchange-602721"
+   ]
+  },
+  {
+   "id": "tariffs",
+   "status": "Proposed 25 Nov 2026 · updated 16 Dec",
+   "title": "New US tariffs on 16 countries, including China and India",
+   "summary": "The US plans new tariffs to replace the ones the Supreme Court struck down. China faces 20% on top of the existing 25%. India agreed a deal on 14 Dec that sets its rate at 17% (see the story above). Vietnam, which faced 20% or 35%, also agreed a pact on 14 Dec: it will drop tariffs on nearly all US goods, but the US rate on Vietnam has not been published. The EU, Japan, Korea, Taiwan, Switzerland and several Southeast Asian countries are also on the list. Meanwhile the EU approved signing its free trade agreement with India on 9 Dec, and the US House voted to ban Chinese cars until at least 2042. On 10 Dec Trump said the US–China trade truce, due to end on 10 Jan, will be extended, and that China is 'going to buy a lot more soybeans'. He hosted Xi for talks and a private dinner on 15 Dec as the G20 closed, their fourth meeting this year, but no truce extension was announced. China's state media said Trump is willing to export more chips to China; Washington has not confirmed this. At the summit Xi criticised protectionism, while Trump defended tariffs.",
+   "chain": [
+    "US buyers pay more for goods from those countries",
+    "Exporters there lose orders or cut prices",
+    "Factories may move to countries not on the list",
+    "Their currencies and stock markets come under pressure",
+    "US shop prices can rise, which makes the Fed's job harder"
+   ],
+   "table": {
+    "title": "Proposed rates",
+    "source": "The National, 25 Nov 2026",
+    "rows": [
+     [
+      "China",
+      "20% extra (on top of 25%); up to 40% if the truce fails"
+     ],
+     [
+      "Vietnam",
+      "20% with a deal, 35% without"
+     ],
+     [
+      "India",
+      "17% with a deal, 25% without"
+     ],
+     [
+      "EU, Japan, Korea, Taiwan, Switzerland and others",
+      "On the list; rates not yet published"
+     ],
+     [
+      "Brazil",
+      "Separate case; rate not yet published"
+     ]
+    ]
+   },
+   "winners": "Countries left off the list can win orders that move away from China and Vietnam. India gains a new opening to Europe through the EU trade deal. US makers that compete with imports.",
+   "losers": "Export-heavy industries in China, Vietnam and India (electronics, machinery, textiles), and US shoppers through higher prices.",
+   "markets": [
+    [
+     "Chinese yuan",
+     "d"
+    ],
+    [
+     "Indian rupee",
+     "d"
+    ],
+    [
+     "Hang Seng",
+     "d"
+    ],
+    [
+     "Nifty 50",
+     "d"
+    ],
+    [
+     "US500",
+     "x"
+    ],
+    [
+     "Gold",
+     "u"
+    ]
+   ],
+   "last": "April 2025: the US announced tariffs on more than 180 countries. Stocks and US bonds fell hard for days and the plan was partly reversed after the bond market turmoil.",
+   "watch": [
+    "Whether the US–China truce, which ends on 10 Jan, is extended (the US trade chief says a short extension is possible)",
+    "Final signing of the India deal, and details of the Vietnam deal",
+    "Public hearing on 25 Jan 2027, after which tariffs could start",
+    "Nvidia reportedly paused some AI chip deliveries to China"
+   ],
+   "sources": [
+    "https://www.thenationalnews.com/news/us/2026/11/25/us-proposes-tariffs-on-trade-partners-including-china-india-and-eu/",
+    "https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit",
+    "https://stocknow.ai/en/breaking-news/l8g5t5v0u8d1gp7e0bvnuom7/newsquawk-daily-asia-pac-opening-news-10th-december-2026",
+    "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
+    "https://piqmarkets.com/story/xi-and-trump-split-on-tariffs-as-g20-summit-opens-in-miami",
+    "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage",
+    "https://www.brecorder.com/news/40453687/trump-courts-xi-at-g20-as-trade-truce-nears-expiry",
+    "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here",
+    "https://gsmglobalnews.com/article/d20261216-g20finale1.html",
+    "https://cnbc.com/2026/12/16/us-export-more-chips-china.html"
+   ],
+   "regions": [
+    "India",
+    "China",
+    "USA",
+    "Eurozone",
+    "Japan",
+    "Switzerland",
+    "Brazil",
+    "World"
+   ]
+  },
+  {
+   "id": "rates",
+   "status": "Updated 18 Dec, after the Bank of Japan",
+   "title": "Interest rates rising again around the world",
+   "summary": "The Fed raised rates to 4.00–4.25% on 9 Dec, and its new forecasts show two more rises in 2027, more than markets expected. US inflation on 10 Dec came in as expected at 3.7%, with core prices a little softer than forecast, but shares and gold still fell sharply the same day. Canada also raised, to 2.75%, while Switzerland held at 0%. On 17 Dec the ECB raised to 2.75% and the Philippines to 5.75% (its fifth rise in a row), while the Bank of England surprised markets by holding at 4.00% on a 5–4 vote. India raised to 6% on 4 Dec, and Pakistan held at 12% on 14 Dec. India's inflation hit 6.17% in November, a 25-month high, and South Africa's rose to 5.4% (petrol up 45% in a year), while Nigeria's eased to 13.92%. On 18 Dec Japan raised to 1.5%, its highest since 1995 and its third rise of 2026, on a 7–2 vote; the yen barely moved and stays weak near 161 per dollar. The main reason is inflation pushed up by oil.",
+   "chain": [
+    "Higher rates make savings pay more and loans cost more",
+    "Home loan and car loan payments rise (for example, Indian EMIs)",
+    "Money flows to the US dollar, which gets stronger",
+    "Gold, which pays no interest, becomes less attractive",
+    "Expensive tech shares often fall; emerging-market currencies weaken"
+   ],
+   "winners": "Savers with bank deposits, the US dollar, banks' interest income.",
+   "losers": "Borrowers, gold holders, growth shares, and countries with big dollar debts.",
+   "markets": [
+    [
+     "US dollar",
+     "u"
+    ],
+    [
+     "Gold",
+     "d"
+    ],
+    [
+     "Silver",
+     "d"
+    ],
+    [
+     "US100",
+     "d"
+    ],
+    [
+     "Japanese yen",
+     "x"
+    ],
+    [
+     "Indian rupee",
+     "d"
+    ]
+   ],
+   "last": "On 9 Dec gold first fell about 1% to $3,718 on the Fed decision, then closed 2% higher at about $3,833, a 3-week high, as US bond yields fell. In 2022, by contrast, fast Fed rises took gold from about $2,070 to about $1,620.",
+   "watch": [
+    "Bets on another Fed rise at the next meeting (28 Jan): about 80%",
+    "Bank of Japan, 22 Jan 2027: Governor Ueda did not rule out another rise, and warned inflation could top 3% around March",
+    "US PCE inflation, 23 Dec: hot numbers would back the two extra rises",
+    "Bank of England, February 2027: it says another rise 'as soon as February is possible'"
+   ],
+   "sources": [
+    "https://www.stocktitan.net/articles/fed-rate-hike-september-16-2026",
+    "https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html",
+    "https://www.usagold.com/daily-precious-metals-market-report-december-4-2026/",
+    "https://interaksyon.philstar.com/trends-spotlights/2026/10/23/320914/bsp-larger-than-expected-50-bps-hike-inflation/",
+    "https://www.sbp.org.pk/assets/documents/press-release/PR-26-Oct-2026-Eng.pdf",
+    "https://www.fxbrokertrust.com/insights/gold-rises-2-to-threeweek-high-after-fed-hike-warshs-dovish-tone",
+    "https://stocknow.ai/en/breaking-news/l8g5t5v0u8d1gp7e0bvnuom7/newsquawk-daily-asia-pac-opening-news-10th-december-2026",
+    "https://unusualwhales.com/news/cpi-report-live-updates-november-2026",
+    "https://finscans.com/news/2026/12/10/swiss-national-bank-holds-rates-at-0-as-usdchf-rallies-048",
+    "https://www.profilenews.com/en/gold-and-oil-prices-today-december-10-2026/",
+    "https://www.fxbrokertrust.com/insights/gold-plunges-39-on-hawkish-fed-and-stronger-us-dollar",
+    "https://www.globalbankingandfinance.com/boe-hold-rates-4-00-december-17-narrow-majority-economists/",
+    "https://www.globalbankingandfinance.com/ecb-hike-rates-december-17-next-quarter-economists-say/",
+    "https://www.businesstoday.in/latest/economy/story/retail-inflation-hits-25-month-high-of-6-17-in-november-onion-prices-jump-118-573182-2026-12-14",
+    "https://www.brecorder.com/news/40453290/sbp-maintains-status-quo-in-last-mpc-of-2026",
+    "https://www.kitco.com/news/off-the-wire/2026-12-14/stocks-pull-back-euro-extends-decline",
+    "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/",
+    "https://stockanalysis.com/news/ecb-raises-rates-december-2026/",
+    "https://bworldonline.com/top-stories/2026/12/17/801912/bsp-caps-2026-with-fifth-straight-rate-hike/",
+    "https://www.ewn.co.za/2026/12/15/sa-s-annual-inflation-rate-edges-higher-to-54-in-november",
+    "https://nairametrics.com/2026/12/15/nigerias-headline-inflation-eases-to-13-92-in-november-2026/",
+    "https://www.marketpulse.com/markets/bank-of-japan-raises-interest-rates-to-their-highest-level-since-1995-yen-still-weak/",
+    "https://longbridge.com/en/news/309160932"
+   ],
+   "regions": [
+    "USA",
+    "India",
+    "Middle East",
+    "Japan",
+    "UK",
+    "Eurozone",
+    "Pakistan",
+    "Philippines",
+    "Kenya",
+    "Brazil",
+    "South Africa",
+    "Switzerland",
+    "World"
+   ]
+  }
+ ],
+ "calendar": [
+  [
+   "2026-12-09T12:00:00Z",
+   "Kenya",
+   "Interest rates",
+   "Central Bank of Kenya decision",
+   1,
+   "Result: held at 8.75%, even though November inflation rose to 7.6%, just above the 7.5% ceiling. Transport costs are up 16.9% because of fuel.",
+   "The bank has now held since 7 October. A higher rate cannot lower world fuel prices, which made this a hard call.",
+   [
+    "If it raises",
+    [
+     [
+      "Kenyan shilling",
+      "u"
+     ],
+     [
+      "Nairobi shares",
+      "d"
+     ],
+     [
+      "Kenya bond yields",
+      "u"
+     ],
+     [
+      "Loan rates",
+      "u"
+     ]
+    ]
+   ],
+   [
+    "If it holds",
+    [
+     [
+      "Kenyan shilling",
+      "x"
+     ],
+     [
+      "Nairobi shares",
+      "u"
+     ],
+     [
+      "Kenya bond yields",
+      "f"
+     ],
+     [
+      "Inflation risk",
+      "u"
+     ]
+    ]
+   ],
+   1,
+   []
+  ],
+  [
+   "2026-12-09T19:00:00Z",
+   "USA",
+   "Interest rates",
+   "US Federal Reserve decision",
+   1,
+   "A 0.25% rise to 4.00–4.25% is widely expected, and markets already price about three rises by June. President Trump has urged a cut. The new forecasts ('dot plot') may move markets more than the decision.",
+   "16 Sep rise: gold fell about $100 during the press conference, then recovered the next morning.",
+   [
+    "If he hints at more rises",
+    [
+     [
+      "US dollar",
+      "u"
+     ],
+     [
+      "Gold",
+      "d"
+     ],
+     [
+      "Silver",
+      "d"
+     ],
+     [
+      "US100",
+      "d"
+     ],
+     [
+      "USD/JPY",
+      "u"
+     ]
+    ]
+   ],
+   [
+    "If he hints it's the last",
+    [
+     [
+      "US dollar",
+      "d"
+     ],
+     [
+      "Gold",
+      "u"
+     ],
+     [
+      "Silver",
+      "u"
+     ],
+     [
+      "US100",
+      "u"
+     ],
+     [
+      "EUR/USD",
+      "u"
+     ]
+    ]
+   ],
+   0,
+   [
+    "India",
+    "Middle East",
+    "Pakistan",
+    "Philippines",
+    "Kenya",
+    "Nigeria",
+    "South Africa",
+    "Brazil"
+   ]
+  ],
+  [
+   "2026-12-09T19:30:00Z",
+   "Middle East",
+   "Interest rates",
+   "Gulf central banks follow the Fed (UAE, Saudi Arabia, Qatar, Bahrain, Oman, Kuwait)",
+   1,
+   "Gulf currencies are tied to the US dollar, so Gulf central banks usually copy a Fed move within hours. A Fed rise means higher loan and mortgage rates across the Gulf.",
+   "In past Fed moves the UAE and Saudi central banks usually changed rates the same day. Kuwait, whose currency follows a basket, sometimes moves less.",
+   [
+    "If the Fed raises",
+    [
+     [
+      "Gulf loan rates",
+      "u"
+     ],
+     [
+      "Gulf bank shares",
+      "u"
+     ],
+     [
+      "Property shares",
+      "d"
+     ],
+     [
+      "Mortgage costs",
+      "u"
+     ]
+    ]
+   ],
+   [
+    "If the Fed holds",
+    [
+     [
+      "Gulf loan rates",
+      "f"
+     ],
+     [
+      "Property shares",
+      "u"
+     ],
+     [
+      "Gulf bank shares",
+      "f"
+     ],
+     [
+      "Mortgage costs",
+      "f"
+     ]
+    ]
+   ],
+   1,
+   []
+  ],
+  [
+   "2026-12-09T21:30:00Z",
+   "Brazil",
+   "Interest rates",
+   "Brazil central bank (Copom) decision",
+   0,
+   "Result: held at 13.75%, unanimously, after five cuts this year. It warned that the Middle East conflict is keeping oil high and expectations have drifted to 5.2% inflation for 2026.",
+   "Copom has held since 4 November; its minutes name the weaker real as an inflation risk.",
+   [
+    "If it signals more rises",
+    [
+     [
+      "Brazilian real",
+      "u"
+     ],
+     [
+      "Bovespa",
+      "d"
+     ],
+     [
+      "Brazil bond yields",
+      "u"
+     ],
+     [
+      "USD/BRL",
+      "d"
+     ]
+    ]
+   ],
+   [
+    "If it hints at cuts later",
+    [
+     [
+      "Brazilian real",
+      "d"
+     ],
+     [
+      "Bovespa",
+      "u"
+     ],
+     [
+      "Brazil bond yields",
+      "d"
+     ],
+     [
+      "USD/BRL",
+      "u"
+     ]
+    ]
+   ],
+   1,
+   []
+  ],
+  [
+   "2026-12-10T08:30:00Z",
+   "Switzerland",
+   "Interest rates",
+   "Swiss National Bank decision",
+   0,
+   "Result: held at 0%, as expected. The SNB said inflation pressure has risen only slightly and should ease in 2027, but Middle East energy prices could push it higher. The franc weakened: USD/CHF rose about 0.5% to near 0.857.",
+   "January 2015: the SNB dropped its franc cap without warning and the franc jumped about 30% in minutes.",
+   [
+    "If it signals a rise",
+    [
+     [
+      "Swiss franc",
+      "u"
+     ],
+     [
+      "EUR/CHF",
+      "d"
+     ],
+     [
+      "Swiss shares",
+      "d"
+     ],
+     [
+      "Gold in CHF",
+      "d"
+     ]
+    ]
+   ],
+   [
+    "If it hints at negative rates",
+    [
+     [
+      "Swiss franc",
+      "d"
+     ],
+     [
+      "EUR/CHF",
+      "u"
+     ],
+     [
+      "Gold in CHF",
+      "u"
+     ],
+     [
+      "Swiss shares",
+      "u"
+     ]
+    ]
+   ],
+   0,
+   []
+  ],
+  [
+   "2026-12-10T13:30:00Z",
+   "USA",
+   "Inflation",
+   "US inflation (November CPI)",
+   1,
+   "Result: prices fell 0.1% in November (cheaper petrol) and are 3.7% higher than a year ago, as expected. Core prices rose 0.2%, a little softer than the 0.3% forecast (2.9% over a year). US shares still opened lower, partly because of Nvidia's filing on internal-control problems. Gold was down about 1.7% on the day, near $3,770.",
+   "October's report was never collected because of the 2025 shutdown, so recent surprises have been bigger.",
+   [
+    "If core is above 0.2%",
+    [
+     [
+      "US dollar",
+      "u"
+     ],
+     [
+      "Gold",
+      "d"
+     ],
+     [
+      "US100",
+      "d"
+     ],
+     [
+      "US30",
+      "d"
+     ],
+     [
+      "US bond yields",
+      "u"
+     ]
+    ]
+   ],
+   [
+    "If core is lower",
+    [
+     [
+      "US dollar",
+      "d"
+     ],
+     [
+      "Gold",
+      "u"
+     ],
+     [
+      "US100",
+      "u"
+     ],
+     [
+      "Silver",
+      "u"
+     ],
+     [
+      "EUR/USD",
+      "u"
+     ]
+    ]
+   ],
+   0,
+   [
+    "India",
+    "Middle East",
+    "Pakistan",
+    "Philippines",
+    "Kenya",
+    "Nigeria",
+    "South Africa",
+    "Brazil"
+   ]
+  ],
+  [
+   "2026-12-12T04:59:00Z",
+   "USA",
+   "Budget",
+   "US government funding runs out",
+   1,
+   "Result: the Senate passed the House stopgap 82–14 on Friday, hours before the midnight deadline, and sent it to President Trump, who said he would sign. Most of the government is now funded to 19 March 2027.",
+   "2025: 43 days, the longest ever. S&P 500 +2.5% during it. Gold made records, then fell 5–6% in a day.",
+   [
+    "If it shuts down for weeks",
+    [
+     [
+      "Gold",
+      "x"
+     ],
+     [
+      "US dollar",
+      "d"
+     ],
+     [
+      "US500",
+      "x"
+     ],
+     [
+      "US data delayed",
+      "x"
+     ]
+    ]
+   ],
+   [
+    "If a deal passes",
+    [
+     [
+      "US500",
+      "u"
+     ],
+     [
+      "US dollar",
+      "u"
+     ],
+     [
+      "US30",
+      "u"
+     ],
+     [
+      "Gold",
+      "f"
+     ]
+    ]
+   ],
+   0,
+   []
+  ],
+  [
+   "2026-12-14T10:30:00Z",
+   "India",
+   "Inflation",
+   "India inflation (November CPI)",
+   1,
+   "Result: 6.17%, a 25-month high and the second month above the RBI's 6% limit, though below the forecast of about 6.3%. Food prices rose 9.04%: onions were up 118% on a year earlier, garlic 66% and sugar 33%, while tomatoes and potatoes got cheaper. Prices are rising faster in villages (6.74%) than in cities (5.46%).",
+   "After October's jump, the RBI raised rates by 0.50%, its second rise since October.",
+   [
+    "If it stays above 6%",
+    [
+     [
+      "Nifty 50",
+      "d"
+     ],
+     [
+      "Indian bond yields",
+      "u"
+     ],
+     [
+      "Home-loan rates",
+      "u"
+     ],
+     [
+      "Indian rupee",
+      "x"
+     ]
+    ]
+   ],
+   [
+    "If it falls below 6%",
+    [
+     [
+      "Nifty 50",
+      "u"
+     ],
+     [
+      "Indian bond yields",
+      "d"
+     ],
+     [
+      "Indian rupee",
+      "u"
+     ],
+     [
+      "Bank shares",
+      "u"
+     ]
+    ]
+   ],
+   1,
+   []
+  ],
+  [
+   "2026-12-14T11:00:00Z",
+   "Pakistan",
+   "Interest rates",
+   "State Bank of Pakistan decision",
+   0,
+   "Result: held at 12%, unanimously, as expected. Inflation fell to 9.7% in November thanks to cheaper petrol, and core inflation eased to 7.3%. The bank says oil is lower but still above pre-war levels. Foreign reserves are about $21.8 billion.",
+   "October's rise was blamed on high energy prices from the Middle East conflict.",
+   [
+    "If it raises",
+    [
+     [
+      "Pakistani rupee",
+      "u"
+     ],
+     [
+      "KSE-100",
+      "d"
+     ],
+     [
+      "Bond yields",
+      "u"
+     ],
+     [
+      "Loan rates",
+      "u"
+     ]
+    ]
+   ],
+   [
+    "If it holds",
+    [
+     [
+      "KSE-100",
+      "u"
+     ],
+     [
+      "Pakistani rupee",
+      "f"
+     ],
+     [
+      "Bond yields",
+      "f"
+     ],
+     [
+      "Loan rates",
+      "f"
+     ]
+    ]
+   ],
+   1,
+   []
+  ],
+  [
+   "2026-12-15T02:00:00Z",
+   "China",
+   "Economy",
+   "China November data (factories, shops, property)",
+   0,
+   "Result: weaker than expected across the board. Factory output rose 4.6% from a year earlier (5.0% expected), shop sales only 0.5% (0.7% expected), and property investment is down 22.1% so far this year, with new building starts down 24.8%. Unemployment was 5.1%. Weak building means less demand for iron ore and steel, and investors are betting on more government stimulus.",
+   "September 2024: a big stimulus gave China shares their best day since 2008, but the rally faded without new spending.",
+   [
+    "If growth is stronger",
+    [
+     [
+      "Copper",
+      "u"
+     ],
+     [
+      "Crude oil",
+      "u"
+     ],
+     [
+      "Australian dollar",
+      "u"
+     ],
+     [
+      "Hang Seng",
+      "u"
+     ]
+    ]
+   ],
+   [
+    "If growth is weaker",
+    [
+     [
+      "Copper",
+      "d"
+     ],
+     [
+      "Crude oil",
+      "d"
+     ],
+     [
+      "Australian dollar",
+      "d"
+     ],
+     [
+      "Hang Seng",
+      "d"
+     ]
+    ]
+   ],
+   1,
+   [
+    "Brazil",
+    "South Africa",
+    "Philippines"
+   ]
+  ],
+  [
+   "2026-12-15T08:00:00Z",
+   "South Africa",
+   "Inflation",
+   "South Africa inflation (November)",
+   0,
+   "Result: 5.4%, up from 5.2% in October and the highest in almost three years. Transport costs are up 15.6% and fuel 45.2% on a year earlier, while food rose only 1.2%.",
+   "October's figure matched forecasts; the Reserve Bank said fuel was the main driver.",
+   [
+    "If higher than expected",
+    [
+     [
+      "Rand",
+      "u"
+     ],
+     [
+      "JSE shares",
+      "d"
+     ],
+     [
+      "SA bond yields",
+      "u"
+     ],
+     [
+      "Rate-rise bets",
+      "u"
+     ]
+    ]
+   ],
+   [
+    "If lower",
+    [
+     [
+      "Rand",
+      "d"
+     ],
+     [
+      "JSE shares",
+      "u"
+     ],
+     [
+      "SA bond yields",
+      "d"
+     ],
+     [
+      "Rate-rise bets",
+      "d"
+     ]
+    ]
+   ],
+   0,
+   []
+  ],
+  [
+   "2026-12-15T10:00:00Z",
+   "Nigeria",
+   "Inflation",
+   "Nigeria inflation (November)",
+   0,
+   "Result: 13.92%, down from 14.06% in October, the sixth fall in a row. But prices rose 1.10% in the month alone, and food inflation is 17.94%. The election is on 16 Jan.",
+   "Falling inflation this year raised hopes that the central bank can cut rates.",
+   [
+    "If inflation rises again",
+    [
+     [
+      "Naira",
+      "d"
+     ],
+     [
+      "Nigerian shares",
+      "d"
+     ],
+     [
+      "Bond yields",
+      "u"
+     ],
+     [
+      "Rate-cut hopes",
+      "d"
+     ]
+    ]
+   ],
+   [
+    "If it keeps falling",
+    [
+     [
+      "Nigerian shares",
+      "u"
+     ],
+     [
+      "Bond yields",
+      "d"
+     ],
+     [
+      "Rate-cut hopes",
+      "u"
+     ],
+     [
+      "Naira",
+      "x"
+     ]
+    ]
+   ],
+   0,
+   []
+  ],
+  [
+   "2026-12-15T13:30:00Z",
+   "USA",
+   "Inflation",
+   "US producer prices (PPI)",
+   0,
+   "Result: producer prices fell 0.1% in November and are 5.7% higher than a year ago, below the 5.9% expected. Goods prices fell 1.4% (cheaper energy), but services rose 0.5%.",
+   "Usually smaller than CPI, but a surprise in the same direction can extend the CPI move.",
+   [
+    "If higher",
+    [
+     [
+      "US dollar",
+      "u"
+     ],
+     [
+      "Gold",
+      "d"
+     ],
+     [
+      "US100",
+      "d"
+     ],
+     [
+      "US bond yields",
+      "u"
+     ]
+    ]
+   ],
+   [
+    "If lower",
+    [
+     [
+      "US dollar",
+      "d"
+     ],
+     [
+      "Gold",
+      "u"
+     ],
+     [
+      "US100",
+      "u"
+     ],
+     [
+      "US bond yields",
+      "d"
+     ]
+    ]
+   ],
+   0,
+   []
+  ],
+  [
+   "2026-12-15T16:00:00Z",
+   "World",
+   "Trade",
+   "Trump–Xi meeting at the G20 in Miami",
+   1,
+   "Result: no extension of the truce, which ends on 10 Jan, was announced after the 15 Dec dinner. China's state media said Trump is willing to export more chips to China and that both sides agreed to cooperate on chips. The day before, Trump agreed trade deals with India and Vietnam.",
+   "Earlier Trump–Xi meetings this year extended the trade truce and calmed markets.",
+   [
+    "If the truce is extended",
+    [
+     [
+      "Chinese yuan",
+      "u"
+     ],
+     [
+      "Hang Seng",
+      "u"
+     ],
+     [
+      "Copper",
+      "u"
+     ],
+     [
+      "Australian dollar",
+      "u"
+     ]
+    ]
+   ],
+   [
+    "If talks go badly",
+    [
+     [
+      "Chinese yuan",
+      "d"
+     ],
+     [
+      "Hang Seng",
+      "d"
+     ],
+     [
+      "Gold",
+      "u"
+     ],
+     [
+      "US500",
+      "d"
+     ]
+    ]
+   ],
+   1,
+   [
+    "India",
+    "China",
+    "Brazil",
+    "South Africa",
+    "Middle East"
+   ]
+  ],
+  [
+   "2026-12-16T07:00:00Z",
+   "UK",
+   "Inflation",
+   "UK inflation (November)",
+   0,
+   "Result: held at 3.6%, below forecasts. Core inflation stayed at 2.8% and services at 3.7%. Cheaper fuel (petrol about 166p a litre) offset higher food and clothing prices. It comes the day before the Bank of England decision.",
+   "In November the Bank of England raised rates for the first time since 2023.",
+   [
+    "If inflation is higher than expected",
+    [
+     [
+      "British pound",
+      "u"
+     ],
+     [
+      "GBP/USD",
+      "u"
+     ],
+     [
+      "FTSE 100",
+      "d"
+     ],
+     [
+      "UK bond yields",
+      "u"
+     ]
+    ]
+   ],
+   [
+    "If it is lower",
+    [
+     [
+      "British pound",
+      "d"
+     ],
+     [
+      "GBP/USD",
+      "d"
+     ],
+     [
+      "FTSE 100",
+      "u"
+     ],
+     [
+      "UK bond yields",
+      "d"
+     ]
+    ]
+   ],
+   0,
+   []
+  ],
+  [
+   "2026-12-16T13:30:00Z",
+   "USA",
+   "Spending",
+   "US retail sales (November)",
+   0,
+   "Result: flat in November, as expected, with broad gains outside petrol. Shares rose on the day, led by chip makers.",
+   "A weak number after weak jobs would add to slowdown worries.",
+   [
+    "If strong",
+    [
+     [
+      "US dollar",
+      "u"
+     ],
+     [
+      "US30",
+      "u"
+     ],
+     [
+      "Gold",
+      "d"
+     ],
+     [
+      "US bond yields",
+      "u"
+     ]
+    ]
+   ],
+   [
+    "If weak",
+    [
+     [
+      "US dollar",
+      "d"
+     ],
+     [
+      "US30",
+      "d"
+     ],
+     [
+      "Gold",
+      "u"
+     ],
+     [
+      "US bond yields",
+      "d"
+     ]
+    ]
+   ],
+   0,
+   []
+  ],
+  [
+   "2026-12-17T08:00:00Z",
+   "Philippines",
+   "Interest rates",
+   "Philippine central bank (BSP) decision",
+   0,
+   "Result: raised by 0.25% to 5.75%, the fifth rise in a row, as most economists expected. Inflation eased to 7.4% in November from a 7.8% peak, but growth slowed to 2.1% in July–September, the weakest since the pandemic.",
+   "October's bigger-than-expected rise was blamed on oil prices and the El Niño risk to food.",
+   [
+    "If it raises again",
+    [
+     [
+      "Philippine peso",
+      "u"
+     ],
+     [
+      "PSEi shares",
+      "d"
+     ],
+     [
+      "Loan rates",
+      "u"
+     ],
+     [
+      "Bond yields",
+      "u"
+     ]
+    ]
+   ],
+   [
+    "If it holds",
+    [
+     [
+      "Philippine peso",
+      "d"
+     ],
+     [
+      "PSEi shares",
+      "u"
+     ],
+     [
+      "Loan rates",
+      "f"
+     ],
+     [
+      "Bond yields",
+      "f"
+     ]
+    ]
+   ],
+   1,
+   []
+  ],
+  [
+   "2026-12-17T12:00:00Z",
+   "UK",
+   "Interest rates",
+   "Bank of England decision",
+   1,
+   "Result: held at 4.00%, a surprise for markets that had priced a rise. The vote was 5–4, with four members wanting 4.25%. The Bank says a further rise 'as soon as February is possible', and now expects inflation to peak at about 4% in mid-2027.",
+   "November 2026: the first rise since 2023 passed 8 votes to 1, and one member wanted a bigger 0.50% rise.",
+   [
+    "If it sounds tough",
+    [
+     [
+      "British pound",
+      "u"
+     ],
+     [
+      "FTSE 100",
+      "d"
+     ],
+     [
+      "GBP/JPY",
+      "u"
+     ],
+     [
+      "UK bond yields",
+      "u"
+     ]
+    ]
+   ],
+   [
+    "If it sounds softer",
+    [
+     [
+      "British pound",
+      "d"
+     ],
+     [
+      "FTSE 100",
+      "u"
+     ],
+     [
+      "GBP/JPY",
+      "d"
+     ],
+     [
+      "UK bond yields",
+      "d"
+     ]
+    ]
+   ],
+   0,
+   []
+  ],
+  [
+   "2026-12-17T13:15:00Z",
+   "Eurozone",
+   "Interest rates",
+   "European Central Bank decision + new forecasts",
+   1,
+   "Result: raised by 0.25% to 2.75%, as expected, the third rise this year and the highest since March 2025. New forecasts see inflation at 3.1% in both 2026 and 2027 (up from 2.5% for 2027), as the energy shock from the Iran war 'has proved more persistent'. No promise about further rises; next meeting 4 Feb.",
+   "When the US raises and Europe holds, the euro usually weakens against the dollar.",
+   [
+    "If it sounds tough",
+    [
+     [
+      "EUR/USD",
+      "u"
+     ],
+     [
+      "German DAX",
+      "d"
+     ],
+     [
+      "Gold",
+      "u"
+     ],
+     [
+      "US dollar",
+      "d"
+     ]
+    ]
+   ],
+   [
+    "If it sounds soft",
+    [
+     [
+      "EUR/USD",
+      "d"
+     ],
+     [
+      "German DAX",
+      "u"
+     ],
+     [
+      "Gold",
+      "d"
+     ],
+     [
+      "US dollar",
+      "u"
+     ]
+    ]
+   ],
+   0,
+   []
+  ],
+  [
+   "2026-12-18T03:00:00Z",
+   "Japan",
+   "Interest rates",
+   "Bank of Japan decision",
+   1,
+   "Result: raised by 0.25% to 1.5%, the highest since 1995 and the third rise this year. Two of nine members voted to hold. The yen rose about 0.5% at first, then gave most of it back (about 161.2 per dollar). Governor Ueda did not rule out another rise in January and warned inflation could pass 3% around March 2027. Japan's Nikkei rose 1.2%.",
+   "July 2024: a small rise led to the Nikkei falling 12.4% on 5 Aug, its worst day since 1987. It bounced about 10% the next day.",
+   [
+    "If it raises and hints at more",
+    [
+     [
+      "Japanese yen",
+      "u"
+     ],
+     [
+      "USD/JPY",
+      "d"
+     ],
+     [
+      "Nikkei",
+      "d"
+     ],
+     [
+      "US100",
+      "d"
+     ],
+     [
+      "Gold",
+      "u"
+     ]
+    ]
+   ],
+   [
+    "If it holds",
+    [
+     [
+      "Japanese yen",
+      "d"
+     ],
+     [
+      "USD/JPY",
+      "u"
+     ],
+     [
+      "Nikkei",
+      "u"
+     ],
+     [
+      "US100",
+      "u"
+     ]
+    ]
+   ],
+   0,
+   [
+    "India",
+    "Philippines",
+    "Brazil"
+   ]
+  ],
+  [
+   "2026-12-18T12:00:00Z",
+   "India",
+   "Interest rates",
+   "RBI meeting minutes (from 4 Dec)",
+   0,
+   "Shows how many committee members want more rises after the move to 6%. Not yet found by 5:47 PM Dubai on 18 Dec.",
+   "The minutes come out two weeks after each meeting and can shift expectations for February.",
+   [
+    "If most want more rises",
+    [
+     [
+      "Indian rupee",
+      "u"
+     ],
+     [
+      "Nifty 50",
+      "d"
+     ],
+     [
+      "Indian bond yields",
+      "u"
+     ],
+     [
+      "Home-loan rates",
+      "u"
+     ]
+    ]
+   ],
+   [
+    "If they sound done",
+    [
+     [
+      "Indian rupee",
+      "d"
+     ],
+     [
+      "Nifty 50",
+      "u"
+     ],
+     [
+      "Indian bond yields",
+      "d"
+     ],
+     [
+      "Home-loan rates",
+      "f"
+     ]
+    ]
+   ],
+   1,
+   []
+  ],
+  [
+   "2026-12-18T21:00:00Z",
+   "USA",
+   "Markets",
+   "Quarterly options expiry ('triple witching')",
+   0,
+   "Result: a record expiry (about $8.3 trillion of share options). Volume was a third above normal, and the S&P 500 still rose 1.5% for a third day of gains.",
+   "A regular event on the third Friday of Mar, Jun, Sep and Dec.",
+   [
+    "Typical",
+    [
+     [
+      "US500",
+      "x"
+     ],
+     [
+      "US100",
+      "x"
+     ],
+     [
+      "US30",
+      "x"
+     ],
+     [
+      "Volume",
+      "u"
+     ]
+    ]
+   ],
+   [
+    "After it",
+    [
+     [
+      "Thin holiday trading",
+      "x"
+     ],
+     [
+      "Wider spreads",
+      "u"
+     ]
+    ]
+   ],
+   1,
+   []
+  ],
+  [
+   "2026-12-21T01:15:00Z",
+   "China",
+   "Interest rates",
+   "China loan rates (LPR)",
+   0,
+   "Set monthly around the 20th. A cut is China's way of supporting its economy.",
+   "Cuts helped China shares in 2024, but only lasted when government spending followed.",
+   [
+    "If China cuts",
+    [
+     [
+      "Chinese yuan",
+      "d"
+     ],
+     [
+      "Hang Seng",
+      "u"
+     ],
+     [
+      "Copper",
+      "u"
+     ],
+     [
+      "Australian dollar",
+      "u"
+     ]
+    ]
+   ],
+   [
+    "If no change",
+    [
+     [
+      "Hang Seng",
+      "f"
+     ],
+     [
+      "Copper",
+      "f"
+     ],
+     [
+      "Chinese yuan",
+      "f"
+     ],
+     [
+      "Australian dollar",
+      "f"
+     ]
+    ]
+   ],
+   1,
+   []
+  ],
+  [
+   "2026-12-22T07:00:00Z",
+   "UK",
+   "Economy",
+   "UK growth, July–September (final figures)",
+   0,
+   "The first estimate showed growth of 0.7%, the fastest in about two and a half years (ONS, 12 Nov), helped by AI and defence spending. The Bank of England held rates at 4.00% on 17 Dec on a 5–4 vote.",
+   "Final figures usually change the first estimate only a little, so big market moves are rare.",
+   [
+    "If revised up",
+    [
+     [
+      "British pound",
+      "u"
+     ],
+     [
+      "UK bond yields",
+      "u"
+     ],
+     [
+      "FTSE 250",
+      "u"
+     ],
+     [
+      "Rate-rise bets",
+      "u"
+     ]
+    ]
+   ],
+   [
+    "If revised down",
+    [
+     [
+      "British pound",
+      "d"
+     ],
+     [
+      "UK bond yields",
+      "d"
+     ],
+     [
+      "FTSE 250",
+      "d"
+     ],
+     [
+      "Rate-rise bets",
+      "d"
+     ]
+    ]
+   ],
+   0,
+   []
+  ],
+  [
+   "2026-12-23T13:30:00Z",
+   "USA",
+   "Inflation",
+   "US PCE inflation + Q3 growth (final)",
+   0,
+   "The Fed's favourite inflation measure, and the last big US release before Christmas.",
+   "With fewer traders around before holidays, surprises can cause bigger, faster moves.",
+   [
+    "If inflation is higher",
+    [
+     [
+      "US dollar",
+      "u"
+     ],
+     [
+      "Gold",
+      "d"
+     ],
+     [
+      "US100",
+      "d"
+     ],
+     [
+      "Silver",
+      "d"
+     ]
+    ]
+   ],
+   [
+    "If lower",
+    [
+     [
+      "US dollar",
+      "d"
+     ],
+     [
+      "Gold",
+      "u"
+     ],
+     [
+      "US100",
+      "u"
+     ],
+     [
+      "Silver",
+      "u"
+     ]
+    ]
+   ],
+   0,
+   [
+    "India",
+    "Middle East",
+    "Brazil"
+   ]
+  ],
+  [
+   "2026-12-23T21:00:00Z",
+   "World",
+   "War / peace",
+   "Russia–Ukraine 48-hour Christmas pause begins (to 26 Dec)",
+   0,
+   "Russia says it will stop artillery, missile, air and drone attacks across Ukraine. It is the first of three holiday pauses announced at the G20.",
+   "Pauses at Easter and in May 2026 broke down within days, with thousands of violations claimed by each side.",
+   [
+    "If it holds",
+    [
+     [
+      "European gas",
+      "d"
+     ],
+     [
+      "Wheat",
+      "d"
+     ],
+     [
+      "European defence shares",
+      "d"
+     ],
+     [
+      "Euro",
+      "u"
+     ]
+    ]
+   ],
+   [
+    "If it breaks down",
+    [
+     [
+      "European gas",
+      "u"
+     ],
+     [
+      "Wheat",
+      "u"
+     ],
+     [
+      "Gold",
+      "u"
+     ],
+     [
+      "European defence shares",
+      "u"
+     ]
+    ]
+   ],
+   1,
+   [
+    "Eurozone",
+    "UK"
+   ]
+  ],
+  [
+   "2026-12-24T18:00:00Z",
+   "USA",
+   "Holiday",
+   "US markets close early for Christmas Eve, then shut on 25 Dec",
+   0,
+   "Trading is thin around Christmas, so prices can jump on small news. Most Western markets are also closed on 25 Dec, and US markets shut again on 1 Jan.",
+   "Christmas Eve 2025: US shares drifted to new records in a quiet, shortened session.",
+   [
+    "If big news hits in thin trading",
+    [
+     [
+      "US500",
+      "x"
+     ],
+     [
+      "US100",
+      "x"
+     ],
+     [
+      "Gold",
+      "x"
+     ],
+     [
+      "US dollar",
+      "x"
+     ]
+    ]
+   ],
+   [
+    "If it stays quiet",
+    [
+     [
+      "US500",
+      "f"
+     ],
+     [
+      "US100",
+      "f"
+     ],
+     [
+      "Gold",
+      "f"
+     ],
+     [
+      "US dollar",
+      "f"
+     ]
+    ]
+   ],
+   0,
+   []
+  ],
+  [
+   "2026-12-30T21:00:00Z",
+   "World",
+   "War / peace",
+   "Russia–Ukraine New Year pause begins (to 2 Jan)",
+   0,
+   "The second of three 48-hour holiday pauses. Whether the Christmas pause held will shape how much markets trust this one.",
+   "Earlier pauses this year did not lead to lasting calm.",
+   [
+    "If both pauses hold",
+    [
+     [
+      "European gas",
+      "d"
+     ],
+     [
+      "Wheat",
+      "d"
+     ],
+     [
+      "Euro",
+      "u"
+     ],
+     [
+      "European defence shares",
+      "d"
+     ]
+    ]
+   ],
+   [
+    "If fighting resumes",
+    [
+     [
+      "European gas",
+      "u"
+     ],
+     [
+      "Wheat",
+      "u"
+     ],
+     [
+      "Gold",
+      "u"
+     ],
+     [
+      "European defence shares",
+      "u"
+     ]
+    ]
+   ],
+   1,
+   [
+    "Eurozone",
+    "UK"
+   ]
+  ],
+  [
+   "2026-12-31T01:30:00Z",
+   "China",
+   "Economy",
+   "China factory survey (official PMI, December)",
+   0,
+   "November was 49.4, below 50, which means factories shrank for another month. China's November data (15 Dec) were weak across the board.",
+   "A reading back above 50 has lifted Hong Kong shares and copper in the past, but weak property keeps rebounds short.",
+   [
+    "If above 50",
+    [
+     [
+      "Hang Seng",
+      "u"
+     ],
+     [
+      "Copper",
+      "u"
+     ],
+     [
+      "Australian dollar",
+      "u"
+     ],
+     [
+      "Crude oil",
+      "u"
+     ]
+    ]
+   ],
+   [
+    "If below 49",
+    [
+     [
+      "Hang Seng",
+      "d"
+     ],
+     [
+      "Copper",
+      "d"
+     ],
+     [
+      "Chinese yuan",
+      "d"
+     ],
+     [
+      "Iron ore",
+      "d"
+     ]
+    ]
+   ],
+   1,
+   [
+    "World"
+   ]
+  ],
+  [
+   "2026-12-31T08:00:00Z",
+   "Kenya",
+   "Inflation",
+   "Kenya inflation (December)",
+   0,
+   "November was 7.6%, just above the central bank's 7.5% ceiling, with transport up 16.9% because of fuel. Brent's jump this week may show up in January pump prices.",
+   "On 9 Dec the central bank held at 8.75% despite November's rise.",
+   [
+    "If above 7.5% again",
+    [
+     [
+      "Kenyan shilling",
+      "x"
+     ],
+     [
+      "Kenya bond yields",
+      "u"
+     ],
+     [
+      "Loan rates",
+      "u"
+     ],
+     [
+      "Nairobi shares",
+      "d"
+     ]
+    ]
+   ],
+   [
+    "If back inside the range",
+    [
+     [
+      "Kenya bond yields",
+      "d"
+     ],
+     [
+      "Nairobi shares",
+      "u"
+     ],
+     [
+      "Kenyan shilling",
+      "f"
+     ],
+     [
+      "Loan rates",
+      "f"
+     ]
+    ]
+   ],
+   1,
+   []
+  ],
+  [
+   "2027-01-01T00:00:00Z",
+   "Middle East",
+   "War / shipping",
+   "Iran Hormuz ban on ships that call at Israeli ports begins",
+   0,
+   "Iran's Gulf Strait Authority says any ship that stops at an Israeli port from 1 Jan 2027 will be barred from Hormuz for up to 24 months. Ships with Israeli owners or charterers are already barred. It is not clear how Iran would enforce it.",
+   "Iran's earlier limits on Hormuz shipping pushed costs up: by November, transit fees and insurance for Iraq's crude were about $20 a barrel (Oilprice.com, 15 Dec).",
+   [
+    "If Iran enforces it",
+    [
+     [
+      "Crude oil",
+      "u"
+     ],
+     [
+      "Tanker rates",
+      "u"
+     ],
+     [
+      "Shipping insurance",
+      "u"
+     ],
+     [
+      "Israeli shekel",
+      "d"
+     ]
+    ]
+   ],
+   [
+    "If it is ignored without incidents",
+    [
+     [
+      "Crude oil",
+      "f"
+     ],
+     [
+      "Tanker rates",
+      "f"
+     ],
+     [
+      "Gold",
+      "f"
+     ],
+     [
+      "Shipping shares",
+      "f"
+     ]
+    ]
+   ],
+   0,
+   [
+    "India",
+    "Pakistan",
+    "World"
+   ]
+  ],
+  [
+   "2027-01-01T11:00:00Z",
+   "Pakistan",
+   "Inflation",
+   "Pakistan inflation (December)",
+   0,
+   "November was 9.7%, down thanks to cheaper petrol. Usually published on the first working day of the month, so it may come on 1 or 2 Jan.",
+   "The State Bank held at 12% on 14 Dec; a fall would keep cut hopes alive for 2027.",
+   [
+    "If it rises",
+    [
+     [
+      "KSE-100",
+      "d"
+     ],
+     [
+      "Pakistani rupee",
+      "x"
+     ],
+     [
+      "Bond yields",
+      "u"
+     ],
+     [
+      "Petrol prices",
+      "u"
+     ]
+    ]
+   ],
+   [
+    "If it falls",
+    [
+     [
+      "KSE-100",
+      "u"
+     ],
+     [
+      "Bond yields",
+      "d"
+     ],
+     [
+      "Pakistani rupee",
+      "f"
+     ],
+     [
+      "Loan rates",
+      "d"
+     ]
+    ]
+   ],
+   1,
+   []
+  ]
+ ],
+ "ahead": [
+  {
+   "date": "2027-01-03",
+   "kind": "Politics",
+   "country": "USA",
+   "title": "New US Congress, led by Democrats in both chambers",
+   "text": "Democrats won the House and Senate on 3 Nov 2026. Budget, tariff and spending fights change shape from January.",
+   "last": "Gold fell 0.7% on election day and about 7% over the following month, as rate-rise worries outweighed politics.",
+   "markets": [
+    [
+     "US dollar",
+     "x"
+    ],
+    [
+     "US500",
+     "x"
+    ],
+    [
+     "Gold",
+     "x"
+    ],
+    [
+     "Defence shares",
+     "x"
+    ]
+   ],
+   "src": "https://goldprice.corgano.com/market-history/gold/2026"
+  },
+  {
+   "date": "2027-01-10",
+   "kind": "Trade",
+   "country": "China",
+   "title": "US–China trade truce ends unless extended",
+   "text": "The truce that paused higher tariffs between the two countries runs out on 10 Jan. Trump said on 10 Dec it would be extended, but no extension was announced after his 15 Dec dinner with Xi.",
+   "last": "September 2026: the truce was extended by only two months instead of the hoped-for three to six, and China's CSI 300 fell 1.7% and the Hang Seng 1.7% to a two-month low.",
+   "markets": [
+    [
+     "Chinese yuan",
+     "x"
+    ],
+    [
+     "Hang Seng",
+     "x"
+    ],
+    [
+     "US100",
+     "x"
+    ],
+    [
+     "Soybeans",
+     "x"
+    ]
+   ],
+   "src": "https://oilprice.com/Energy/Energy-General/Two-Month-Trade-Truce-Extension-Leaves-Markets-Cold-After-Trump-Xi-Summit.html"
+  },
+  {
+   "date": "2027-01-16",
+   "kind": "Election",
+   "country": "Nigeria",
+   "title": "Nigeria presidential and parliament election",
+   "text": "Moved forward from 20 Feb 2027. Africa's largest population; the naira, local shares and oil output policy are in focus.",
+   "last": "We will add measured naira and share moves from past Nigerian elections before this goes live.",
+   "markets": [
+    [
+     "Nigerian naira",
+     "x"
+    ],
+    [
+     "Nigerian shares",
+     "x"
+    ],
+    [
+     "Crude oil",
+     "f"
+    ]
+   ],
+   "src": "https://saharareporters.com/2026/02/26/inec-shifts-nigerian-presidential-election-january-16-2027-after-earlier-clash-ramadan"
+  },
+  {
+   "date": "2027-01-25",
+   "kind": "Trade",
+   "country": "USA",
+   "title": "Public hearing on the new US tariffs",
+   "text": "After this, the tariffs on China, India, Vietnam and others could start.",
+   "last": "April 2025: broad tariffs caused days of falling stocks and bonds before a partial reversal.",
+   "markets": [
+    [
+     "Chinese yuan",
+     "x"
+    ],
+    [
+     "Indian rupee",
+     "x"
+    ],
+    [
+     "Hang Seng",
+     "x"
+    ],
+    [
+     "Gold",
+     "x"
+    ]
+   ],
+   "src": "https://www.thenationalnews.com/news/us/2026/11/25/us-proposes-tariffs-on-trade-partners-including-china-india-and-eu/"
+  },
+  {
+   "date": "2027-02-01",
+   "kind": "Budget",
+   "country": "India",
+   "title": "India Union Budget 2027–28",
+   "text": "Watch trading taxes (STT), capital-gains tax, the deficit target, fuel support costs and gold import duty.",
+   "last": "1 Feb 2026: Sensex -1.9% and Nifty -2.0% on budget day after a surprise rise in tax on futures and options trading. Markets bounced about 1% the next day. Infrastructure, defence, semiconductors and clean energy got support.",
+   "markets": [
+    [
+     "Nifty 50",
+     "x"
+    ],
+    [
+     "Indian rupee",
+     "x"
+    ],
+    [
+     "Broker shares",
+     "x"
+    ],
+    [
+     "Gold in India",
+     "x"
+    ]
+   ],
+   "src": "https://www.businesstoday.in/markets/stocks/story/stock-market-selloff-3-key-reasons-behind-nifty-sensex-fall-analysts-decode-budget-2026-513996-2026-02-01"
+  },
+  {
+   "date": "2027-03-05",
+   "approx": 1,
+   "kind": "Budget",
+   "country": "China",
+   "title": "China's National People's Congress (growth target and budget)",
+   "text": "China sets its yearly growth target and spending plans each March. The exact opening date is announced nearer the time.",
+   "last": "Big promises lift China shares quickly, but rallies have faded when spending did not follow (2024).",
+   "markets": [
+    [
+     "Hang Seng",
+     "x"
+    ],
+    [
+     "Copper",
+     "x"
+    ],
+    [
+     "Iron ore",
+     "x"
+    ],
+    [
+     "Australian dollar",
+     "x"
+    ]
+   ],
+   "src": "https://www.thenationalnews.com/business/markets/2024/09/30/chinese-stocks-post-biggest-single-day-rally-since-2008-on-stimulus-boost"
+  },
+  {
+   "date": "2027-03-19",
+   "kind": "Budget",
+   "country": "USA",
+   "title": "US government funding runs out again",
+   "text": "The stopgap passed on 11 Dec (Senate 82–14) funds most agencies only to 19 March. Most of the 12 yearly budget bills are still open, and Democrats control Congress from January.",
+   "last": "December 2026: the deal came only hours before the deadline. In late 2025 a 43-day shutdown, the longest ever, delayed US data, and gold made records and then fell 5–6% in a day.",
+   "markets": [
+    [
+     "US500",
+     "x"
+    ],
+    [
+     "US dollar",
+     "x"
+    ],
+    [
+     "Gold",
+     "x"
+    ],
+    [
+     "US data delayed",
+     "x"
+    ]
+   ],
+   "src": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump"
+  },
+  {
+   "date": "2027-04-18",
+   "kind": "Election",
+   "country": "France",
+   "title": "French presidential election (run-off 2 May)",
+   "text": "Polls put the far-right National Rally in the lead. Markets watch French borrowing costs against Germany's, the euro and French banks.",
+   "last": "June 2024: when a snap French election was called, the CAC 40 had its worst week in about two years and French bond yields jumped.",
+   "markets": [
+    [
+     "EUR/USD",
+     "x"
+    ],
+    [
+     "CAC 40",
+     "x"
+    ],
+    [
+     "French banks",
+     "x"
+    ],
+    [
+     "German bonds",
+     "u"
+    ]
+   ],
+   "src": "https://www.arabnews.pk/world/france-sets-presidential-election-dates-2649250"
+  },
+  {
+   "date": "2027-08-10",
+   "kind": "Election",
+   "country": "Kenya",
+   "title": "Kenya general election",
+   "text": "East Africa's biggest economy. The shilling and Nairobi shares are watched closely around voting.",
+   "last": "We will add measured shilling and share moves from past Kenyan elections before this goes live.",
+   "markets": [
+    [
+     "Kenyan shilling",
+     "x"
+    ],
+    [
+     "Nairobi shares",
+     "x"
+    ]
+   ],
+   "src": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar"
+  }
+ ],
+ "tabs": [
+  "India",
+  "Middle East",
+  "Nigeria",
+  "South Africa",
+  "Kenya",
+  "Pakistan",
+  "Philippines",
+  "Brazil",
+  "USA",
+  "Eurozone",
+  "UK",
+  "Japan",
+  "China",
+  "Switzerland",
+  "World"
+ ]
+}
