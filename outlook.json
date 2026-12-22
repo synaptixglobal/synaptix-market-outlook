@@ -1,25 +1,25 @@
 {
  "version": "outlook-1",
- "updated_utc": "2026-12-21T14:00:00Z",
- "next_update_utc": "2026-12-22T01:47:00Z",
+ "updated_utc": "2026-12-22T02:10:00Z",
+ "next_update_utc": "2026-12-22T13:47:00Z",
  "note": "Research and education only. History shows what happened before, not what will happen next.",
  "kpis": [
   {
    "label": "US shares (S&P 500)",
-   "value": "7,301",
-   "change": "+3.3% this week after three days of gains; about 6.6% below its record",
+   "value": "7,349",
+   "change": "+0.7% on 21 Dec, a fourth day of gains; about 6% below its record",
    "dir": "u"
   },
   {
    "label": "Brent crude oil",
-   "value": "≈ $90",
-   "change": "+6.2% this week after a wave of tanker attacks; briefly $126 on 30 Apr",
+   "value": "≈ $91",
+   "change": "Steady near $90 after a 6% jump last week on tanker attacks; briefly $126 on 30 Apr",
    "dir": "u"
   },
   {
    "label": "Gold",
-   "value": "≈ $3,670",
-   "change": "-1.7% on 18 Dec as US bond yields stayed near 5%; -31% from the record",
+   "value": "≈ $3,630",
+   "change": "-1% on 21 Dec as the 10-year US bond yield rose above 5%; -32% from the record",
    "dir": "d"
   },
   {
@@ -37,7 +37,7 @@
   {
    "label": "US interest rate",
    "value": "4.00–4.25%",
-   "change": "Raised 9 Dec; markets see about an 80% chance of another rise in January",
+   "change": "Raised 9 Dec; markets see about an 80–85% chance of another rise on 27 Jan",
    "dir": "u"
   }
  ],
@@ -225,9 +225,9 @@
   },
   {
    "id": "ai-selloff",
-   "status": "Rebound · three days up to 18 Dec",
+   "status": "Rebound · four days up to 21 Dec",
    "title": "US shares climb out of their 'correction' after a three-day chip-led rally",
-   "summary": "US shares rose for a third day on 18 Dec: the S&P 500 gained 1.5% to 7,301.33 and ended the week up 3.3%, the Nasdaq up 5.5%. The S&P 500 is now about 6.6% below its 6 Oct record of 7,818.93, so it is out of 'correction' (10% or more below a record), and the VIX 'fear gauge' fell to its lowest since 4 Nov. The big day was 17 Dec: the S&P 500 jumped 3.2%, its second-best day of 2026, as chip shares rose 8.7% (Nvidia about +12%) on bets of more US chip sales to China, while senators questioned Commerce Secretary Lutnick about Nvidia chips smuggled into China. Two warnings remain. The 10-year US bond yield is near 5% (4.98%). And Micron fell 6.2% on 18 Dec even though its sales more than quadrupled to a record $63.6 billion, after warning about US export controls, weak China demand and stricter data-centre rules; chip shares stalled that day. How it started: on 10 Dec the S&P 500 fell 2.9% after Nscale, an Nvidia-backed builder, paused a big AI data-centre campus over funding, a day after the Fed raised rates and signalled two more rises in 2027. By 14 Dec the S&P 500 and the Dow were more than 10% below their records, and the low came on 15 Dec. Safe-haven money went to the US dollar, not gold.",
+   "summary": "US shares rose for a fourth day on 21 Dec: the S&P 500 gained 0.7% to 7,349.16, about 6% below its 6 Oct record of 7,818.93, so it is out of 'correction' (10% or more below a record). Last week the S&P 500 rose 3.3% and the Nasdaq 5.5%, and the VIX 'fear gauge' fell to its lowest since 4 Nov. The big day was 17 Dec: the S&P 500 jumped 3.2%, its second-best day of 2026, as chip shares rose 8.7% (Nvidia about +12%) on bets of more US chip sales to China, while senators questioned Commerce Secretary Lutnick about Nvidia chips smuggled into China. Warnings remain. The 10-year US bond yield closed above 5% on 21 Dec (5.02%) for the first time since 8 Dec. Congress passed a bill to tighten AI chip exports to China (the Senate unanimously on 20 Dec, the House 331–0 on 21 Dec); it puts Nvidia's newest Blackwell chips in a 'restricted' group and older H200 chips in a 'covered' group, and now goes to President Trump. And Micron fell 6.2% on 18 Dec even though its sales more than quadrupled to a record $63.6 billion, after warning about US export controls, weak China demand and stricter data-centre rules; chip shares stalled that day. How it started: on 10 Dec the S&P 500 fell 2.9% after Nscale, an Nvidia-backed builder, paused a big AI data-centre campus over funding, a day after the Fed raised rates and signalled two more rises in 2027. By 14 Dec the S&P 500 and the Dow were more than 10% below their records, and the low came on 15 Dec. Safe-haven money went to the US dollar, not gold.",
    "chain": [
     "A big AI data-centre project pauses for lack of money, and investors fear others could stall too",
     "Chip, cloud and power-equipment shares fall first (Nvidia -5.5%, Caterpillar -7.8%)",
@@ -237,8 +237,12 @@
    ],
    "table": {
     "title": "How markets moved",
-    "source": "AP via WPTF, The Company Chronicle, BBN Times, Reuters, FXBrokerTrust",
+    "source": "AP via WPTF, The Company Chronicle, Eurasia Business News, BBN Times, Reuters",
     "rows": [
+     [
+      "S&P 500 (US), 21 Dec",
+      "7,349: +0.7%, fourth day up, about 6% below its record"
+     ],
      [
       "S&P 500 (US), 18 Dec",
       "7,301: +1.5%, +3.3% for the week, about 6.6% below its record"
@@ -252,10 +256,6 @@
       "7,197: +3.2%, about 8% below its record"
      ],
      [
-      "Nasdaq (US), 17 Dec",
-      "24,420: +4.1%"
-     ],
-     [
       "Chip shares (SOX index), 17 Dec",
       "+8.7%; Nvidia +11.8%, AMD +11.6%, Broadcom +7.9%"
      ],
@@ -264,8 +264,8 @@
       "-6.2%, despite record sales of $63.6bn (+366% in a year)"
      ],
      [
-      "US 10-year bond yield, 17 Dec",
-      "4.99%, up from 4.90%"
+      "US 10-year bond yield, 21 Dec",
+      "5.02%, above 5% for the first time since 8 Dec"
      ],
      [
       "Japan Nikkei 225, 18 Dec",
@@ -325,8 +325,8 @@
    "watch": [
     "Thin holiday trading from 21 Dec: fewer traders can mean bigger moves on small news",
     "Whether chip shares hold up after Micron's warning about export rules and China",
-    "The 10-year US yield near 5%: above that, borrowing for homes and data centres gets dearer",
-    "Whether the US actually allows more chip sales to China (no rule change announced yet)",
+    "The 10-year US yield is above 5%: if it stays there, borrowing for homes and data centres gets dearer",
+    "Whether President Trump signs the chip export bill Congress passed on 21 Dec (tighter limits on Nvidia chips for China)",
     "US PCE inflation on 23 Dec",
     "New York Fed's John Williams said on 18 Dec that changing inflation drivers call for tighter policy"
    ],
@@ -350,7 +350,9 @@
     "https://finance.yahoo.com/markets/stocks/articles/micron-shares-slip-5-despite-214425369.html",
     "https://www.timeslive.co.za/news/sci-tech/2026-12-18-asian-stocks-rise-after-us-tech-rally-yen-steady-as-boj-hikes/",
     "https://whbl.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/",
-    "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+    "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026",
+    "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/",
+    "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
    ]
   },
   {
@@ -651,9 +653,9 @@
   },
   {
    "id": "tariffs",
-   "status": "Proposed 25 Nov 2026 · updated 16 Dec",
+   "status": "Proposed 25 Nov 2026 · updated 22 Dec",
    "title": "New US tariffs on 16 countries, including China and India",
-   "summary": "The US plans new tariffs to replace the ones the Supreme Court struck down. China faces 20% on top of the existing 25%. India agreed a deal on 14 Dec that sets its rate at 17% (see the story above). Vietnam, which faced 20% or 35%, also agreed a pact on 14 Dec: it will drop tariffs on nearly all US goods, but the US rate on Vietnam has not been published. The EU, Japan, Korea, Taiwan, Switzerland and several Southeast Asian countries are also on the list. Meanwhile the EU approved signing its free trade agreement with India on 9 Dec, and the US House voted to ban Chinese cars until at least 2042. On 10 Dec Trump said the US–China trade truce, due to end on 10 Jan, will be extended, and that China is 'going to buy a lot more soybeans'. He hosted Xi for talks and a private dinner on 15 Dec as the G20 closed, their fourth meeting this year, but no truce extension was announced. China's state media said Trump is willing to export more chips to China; Washington has not confirmed this. At the summit Xi criticised protectionism, while Trump defended tariffs.",
+   "summary": "The US plans new tariffs to replace the ones the Supreme Court struck down. China faces 20% on top of the existing 25%. India agreed a deal on 14 Dec that sets its rate at 17% (see the story above). Vietnam, which faced 20% or 35%, also agreed a pact on 14 Dec: it will drop tariffs on nearly all US goods, but the US rate on Vietnam has not been published. The EU, Japan, Korea, Taiwan, Switzerland and several Southeast Asian countries are also on the list. Meanwhile the EU approved signing its free trade agreement with India on 9 Dec, and the US House voted to ban Chinese cars until at least 2042. On 10 Dec Trump said the US–China trade truce, due to end on 10 Jan, will be extended, and that China is 'going to buy a lot more soybeans'. He hosted Xi for talks and a private dinner on 15 Dec as the G20 closed, their fourth meeting this year, but no truce extension was announced. China's state media said Trump is willing to export more chips to China; Washington has not confirmed this. At the summit Xi criticised protectionism, while Trump defended tariffs. On 21 Dec Congress sent President Trump a bill that tightens exports of advanced AI chips to China (Senate unanimous, House 331–0), after hearings on Nvidia chips smuggled into China.",
    "chain": [
     "US buyers pay more for goods from those countries",
     "Exporters there lose orders or cut prices",
@@ -720,7 +722,7 @@
     "Whether the US–China truce, which ends on 10 Jan, is extended (the US trade chief says a short extension is possible)",
     "Final signing of the India deal, and details of the Vietnam deal",
     "Public hearing on 25 Jan 2027, after which tariffs could start",
-    "Nvidia reportedly paused some AI chip deliveries to China"
+    "Whether Trump signs the chip export bill, and how China responds"
    ],
    "sources": [
     "https://www.thenationalnews.com/news/us/2026/11/25/us-proposes-tariffs-on-trade-partners-including-china-india-and-eu/",
@@ -732,7 +734,8 @@
     "https://www.brecorder.com/news/40453687/trump-courts-xi-at-g20-as-trade-truce-nears-expiry",
     "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here",
     "https://gsmglobalnews.com/article/d20261216-g20finale1.html",
-    "https://cnbc.com/2026/12/16/us-export-more-chips-china.html"
+    "https://cnbc.com/2026/12/16/us-export-more-chips-china.html",
+    "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
    ],
    "regions": [
     "India",
@@ -787,7 +790,7 @@
    ],
    "last": "On 9 Dec gold first fell about 1% to $3,718 on the Fed decision, then closed 2% higher at about $3,833, a 3-week high, as US bond yields fell. In 2022, by contrast, fast Fed rises took gold from about $2,070 to about $1,620.",
    "watch": [
-    "Bets on another Fed rise at the next meeting (28 Jan): about 80%",
+    "Bets on another Fed rise at the next meeting (27 Jan): about 80–85%",
     "Bank of Japan, 22 Jan 2027: Governor Ueda did not rule out another rise, and warned inflation could top 3% around March",
     "US PCE inflation, 23 Dec: hot numbers would back the two extra rises",
     "Bank of England, February 2027: it says another rise 'as soon as February is possible'"
