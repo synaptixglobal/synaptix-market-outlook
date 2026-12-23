@@ -1,25 +1,25 @@
 {
  "version": "outlook-1",
- "updated_utc": "2026-12-22T14:00:00Z",
- "next_update_utc": "2026-12-23T01:47:00Z",
+ "updated_utc": "2026-12-23T02:20:00Z",
+ "next_update_utc": "2026-12-23T13:47:00Z",
  "note": "Research and education only. History shows what happened before, not what will happen next.",
  "kpis": [
   {
    "label": "US shares (S&P 500)",
-   "value": "7,349",
-   "change": "+0.7% on 21 Dec, a fourth day of gains; about 6% below its record",
-   "dir": "u"
+   "value": "7,318",
+   "change": "-0.4% on 22 Dec as chip shares fell, ending a four-day rally; about 6% below its record",
+   "dir": "d"
   },
   {
    "label": "Brent crude oil",
-   "value": "≈ $91",
-   "change": "Steady near $90 after a 6% jump last week on tanker attacks; briefly $126 on 30 Apr",
+   "value": "≈ $94",
+   "change": "+3.6% on 22 Dec, a fifth day up (about +13% in five days) as attacks reached UAE and Iraqi waters; briefly $126 on 30 Apr",
    "dir": "u"
   },
   {
    "label": "Gold",
-   "value": "≈ $3,630",
-   "change": "-1% on 21 Dec as the 10-year US bond yield rose above 5%; -32% from the record",
+   "value": "≈ $3,600",
+   "change": "-0.6% on 22 Dec, with the 10-year US bond yield still above 5%; -32% from the record",
    "dir": "d"
   },
   {
@@ -225,9 +225,9 @@
   },
   {
    "id": "ai-selloff",
-   "status": "Rebound · four days up to 21 Dec",
-   "title": "US shares climb out of their 'correction' after a three-day chip-led rally",
-   "summary": "US shares rose for a fourth day on 21 Dec: the S&P 500 gained 0.7% to 7,349.16, about 6% below its 6 Oct record of 7,818.93, so it is out of 'correction' (10% or more below a record). Last week the S&P 500 rose 3.3% and the Nasdaq 5.5%, and the VIX 'fear gauge' fell to its lowest since 4 Nov. The big day was 17 Dec: the S&P 500 jumped 3.2%, its second-best day of 2026, as chip shares rose 8.7% (Nvidia about +12%) on bets of more US chip sales to China, while senators questioned Commerce Secretary Lutnick about Nvidia chips smuggled into China. Warnings remain. The 10-year US bond yield closed above 5% on 21 Dec (5.02%) for the first time since 8 Dec. Congress passed a bill to tighten AI chip exports to China (the Senate unanimously on 20 Dec, the House 331–0 on 21 Dec); it puts Nvidia's newest Blackwell chips in a 'restricted' group and older H200 chips in a 'covered' group, and now goes to President Trump. And Micron fell 6.2% on 18 Dec even though its sales more than quadrupled to a record $63.6 billion, after warning about US export controls, weak China demand and stricter data-centre rules; chip shares stalled that day. How it started: on 10 Dec the S&P 500 fell 2.9% after Nscale, an Nvidia-backed builder, paused a big AI data-centre campus over funding, a day after the Fed raised rates and signalled two more rises in 2027. By 14 Dec the S&P 500 and the Dow were more than 10% below their records, and the low came on 15 Dec. Safe-haven money went to the US dollar, not gold.",
+   "status": "Rally pauses · chip shares fall on 22 Dec",
+   "title": "US shares out of their 'correction', but chip curbs and an Nvidia downgrade end a four-day rally",
+   "summary": "The four-day rally ended on 22 Dec: the S&P 500 fell 0.4% to 7,318.07 (about 6% below its 6 Oct record of 7,818.93) and the Nasdaq 1.1% to 24,745.98, while the Dow was flat at 49,781. Tech shares fell 2.1% after S&P Global cut Nvidia's credit rating one step to AA- with a negative outlook, citing possible export-control violations and investigations; Nvidia fell about 4% during the day. Most shares still rose, and energy gained 1.5% with oil. US consumer confidence dropped to 92.2 in December from 102.4, well below forecasts. On 21 Dec the S&P 500 had gained 0.7% to 7,349.16 for a fourth day up, which took it out of 'correction' (10% or more below a record). Last week the S&P 500 rose 3.3% and the Nasdaq 5.5%, and the VIX 'fear gauge' fell to its lowest since 4 Nov. The big day was 17 Dec: the S&P 500 jumped 3.2%, its second-best day of 2026, as chip shares rose 8.7% (Nvidia about +12%) on bets of more US chip sales to China, while senators questioned Commerce Secretary Lutnick about Nvidia chips smuggled into China. Warnings remain. The 10-year US bond yield closed above 5% on 21 Dec (5.02%) for the first time since 8 Dec. Congress passed a bill to tighten AI chip exports to China (the Senate unanimously on 20 Dec, the House 331–0 on 21 Dec); it puts Nvidia's newest Blackwell chips in a 'restricted' group and older H200 chips in a 'covered' group, and now goes to President Trump. And Micron fell 6.2% on 18 Dec even though its sales more than quadrupled to a record $63.6 billion, after warning about US export controls, weak China demand and stricter data-centre rules; chip shares stalled that day. How it started: on 10 Dec the S&P 500 fell 2.9% after Nscale, an Nvidia-backed builder, paused a big AI data-centre campus over funding, a day after the Fed raised rates and signalled two more rises in 2027. By 14 Dec the S&P 500 and the Dow were more than 10% below their records, and the low came on 15 Dec. Safe-haven money went to the US dollar, not gold.",
    "chain": [
     "A big AI data-centre project pauses for lack of money, and investors fear others could stall too",
     "Chip, cloud and power-equipment shares fall first (Nvidia -5.5%, Caterpillar -7.8%)",
@@ -237,8 +237,16 @@
    ],
    "table": {
     "title": "How markets moved",
-    "source": "AP via WPTF, The Company Chronicle, Eurasia Business News, BBN Times, Reuters",
+    "source": "AP via WPTF, The Company Chronicle, Eurasia Business News, BBN Times, Reuters, Xinhua, Yahoo Finance",
     "rows": [
+     [
+      "S&P 500 (US), 22 Dec",
+      "7,318: -0.4%, rally ends; Nasdaq -1.1%, Dow flat"
+     ],
+     [
+      "Nvidia, 22 Dec",
+      "About -4% during the day after S&P Global cut its credit rating to AA-"
+     ],
      [
       "S&P 500 (US), 21 Dec",
       "7,349: +0.7%, fourth day up, about 6% below its record"
@@ -268,14 +276,6 @@
       "5.02%, above 5% for the first time since 8 Dec"
      ],
      [
-      "Japan Nikkei 225, 18 Dec",
-      "+1.2% (Korea Kospi +0.2%)"
-     ],
-     [
-      "S&P 500, 16 Dec",
-      "6,974: +1.2%, first bounce"
-     ],
-     [
       "S&P 500, 15 Dec",
       "6,893: -1.3%, the low point, about 12% below its record"
      ],
@@ -290,7 +290,7 @@
     ]
    },
    "winners": "In the sell-off: the US dollar (highest since March 2025) and US government bonds, where safe-haven money went, and savers earning higher interest. In the 17 Dec rebound: chip makers (Nvidia, AMD, Broadcom, Micron before its results), tech-heavy markets such as Japan (Nikkei +3%), and Europe's main markets (Germany +1.4%).",
-   "losers": "In the sell-off: chip and AI-cloud shares, power-equipment makers (Caterpillar), gold and silver, bitcoin (below $50,000), and tech-heavy markets like Korea and Taiwan. Still under pressure: US home builders (Lennar -5.5% on 17 Dec on weaker profit) and borrowers, because the 10-year US yield is near 5% and the average 30-year US mortgage rate is 7.15%.",
+   "losers": "In the sell-off: chip and AI-cloud shares, power-equipment makers (Caterpillar), gold and silver, bitcoin (below $50,000), and tech-heavy markets like Korea and Taiwan. Still under pressure: US home builders (Lennar -5.5% on 17 Dec on weaker profit) and borrowers, because the 10-year US yield is near 5% and the average 30-year US mortgage rate is 7.15%. On 22 Dec: Nvidia and other tech shares, after the credit-rating cut and the chip export bill.",
    "markets": [
     [
      "US100",
@@ -326,8 +326,9 @@
     "Thin holiday trading from 21 Dec: fewer traders can mean bigger moves on small news",
     "Whether chip shares hold up after Micron's warning about export rules and China",
     "The 10-year US yield is above 5%: if it stays there, borrowing for homes and data centres gets dearer",
+    "US PCE inflation and final Q3 growth on 23 Dec: core prices are expected to rise 0.2% in November",
+    "Whether the drop in consumer confidence (92.2 in December) shows up in holiday spending",
     "Whether President Trump signs the chip export bill Congress passed on 21 Dec (tighter limits on Nvidia chips for China)",
-    "US PCE inflation on 23 Dec",
     "New York Fed's John Williams said on 18 Dec that changing inflation drivers call for tighter policy"
    ],
    "regions": [
@@ -352,14 +353,16 @@
     "https://whbl.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/",
     "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026",
     "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/",
-    "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+    "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+    "https://english.news.cn/northamerica/20261223/61ca983e9d3845b9bd493ece4668c210/c.html",
+    "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html"
    ]
   },
   {
    "id": "hormuz",
-   "status": "Ongoing since 28 Feb 2026 · updated 20 Dec",
+   "status": "Ongoing since 28 Feb 2026 · updated 23 Dec",
    "title": "Iran conflict and the Strait of Hormuz",
-   "summary": "Attacks are rising again. On 16–17 Dec Iran struck at least eight oil tankers in 24 hours, the most in one day since the war began, according to maritime security sources cited by Reuters: three were hit by drones off Fujairah (UAE), where one crew member was hurt, two near Basra (Iraq), one of which caught fire, and another tanker with Iraqi crude far offshore. Iran's Revolutionary Guards announced a 'new phase of management' of the Strait. Brent rose 4% to $89.66 on 17 Dec and ended the week at $90.02, up 6.2%, after a four-month low on 15 Dec. Attacks are also spreading beyond the Gulf: on 16 Dec a tanker hit by a projectile sank off Djibouti, near the Bab al-Mandab entrance to the Red Sea (UK maritime agency UKMTO). The UK maritime agency UKMTO has recorded 93 attacks on ships in the past three months. A senior Iranian official, Mohsen Rezaei, said on 16 Dec that the armed forces had orders to start breaking the US naval blockade, and Iran's foreign ministry said it would 'confront' countries helping the blockade, naming Kuwait, Bahrain, Saudi Arabia, the UAE and Jordan. Iran's foreign minister says there is no serious negotiation with Washington. Gulf oil exports are still running at roughly three-quarters or more of pre-war levels, and a 2027 oil surplus is forecast, which had pushed prices down before this week. Background: the June peace plan fell apart, the US blockades Iran's oil exports, a Qatari LNG tanker caught fire on 8 Dec, and inside Iran energy shortages have shut schools and offices and now bring two-hour daily power cuts for homes. US Treasury Secretary Bessent says China is buying 'zero' Iranian oil because of the blockade. The US Energy Secretary said on 17 Dec that the US and China are in early talks about sending US crude to China.",
+   "summary": "The attacks are spreading along the UAE and Iraqi coasts. On 22 Dec an LNG tanker was hit by a projectile about 7 nautical miles from Khor Fakkan, on the UAE's east coast outside Hormuz, and a cargo ship was hit nearby; the fire was put out and all crews are safe (UK maritime agency UKMTO). In Iraqi waters a tanker was hit at Basra and a drone struck another, the Trident 9. Iran's Revolutionary Guards also said four tankers caught fire near Hormuz, which has not been confirmed. The same day Iran fired missiles at a US air-defence site at Ali Al Salem air base in Kuwait (Kuwait reported no damage or casualties), its fourth attack on Kuwait since mid-November, and Iran vowed 'painful revenge' after a US strike in southern Iraq that it says killed three Iranians. Brent rose 3.6% to $93.90, its fifth day up in a row and about 13% higher in five days. After meeting Israel's new prime minister Eisenkot on 22 Dec, President Trump said the US has 'no immediate plan at all' for new strikes on Iran and prefers economic pressure. Earlier: on 16–17 Dec Iran struck at least eight tankers in 24 hours, the most in one day since the war began (Reuters), off Fujairah (UAE), near Basra (Iraq) and far offshore, and announced a 'new phase of management' of the Strait. On 16 Dec a tanker sank off Djibouti, near the Red Sea entrance. UKMTO has recorded 93 attacks on ships in the past three months. Iran says it will break the US naval blockade and will 'confront' Kuwait, Bahrain, Saudi Arabia, the UAE and Jordan for helping it. Gulf oil exports are still running at roughly three-quarters or more of pre-war levels, and a 2027 oil surplus is forecast, which had pushed Brent to a four-month low on 15 Dec. Background: the June peace plan fell apart, the US blockades Iran's oil exports, and inside Iran energy shortages bring daily power cuts for homes. US Treasury Secretary Bessent says China is buying 'zero' Iranian oil because of the blockade.",
    "chain": [
     "Strait mostly closed since March (about a fifth of world oil and gas normally passes)",
     "Brent passed $100 within days and peaked above $125",
@@ -472,8 +475,9 @@
    ],
    "last": "2022 (Russia-Ukraine): pump prices peaked about four to five months after the war began and were back to pre-war levels about a year later. Food prices came down more slowly than fuel.",
    "watch": [
-    "Fujairah: the main bypass for Gulf oil was hit again on 16 Dec. If ships stop loading there, oil could jump fast",
+    "Khor Fakkan and Fujairah, on the UAE's east coast outside Hormuz, have both been hit this month: they are the main bypass for Gulf oil. If ships stop loading there, oil could jump fast",
     "1 Jan 2027: Iran says ships that call at Israeli ports from that date will be barred from Hormuz for up to 24 months",
+    "Iran's promised 'painful revenge' for the three Iranians it says a US strike killed in Iraq on 22 Dec",
     "Whether Iran acts on its threat against Gulf states it says help the US blockade (Kuwait, Bahrain, Saudi Arabia, the UAE, Jordan)",
     "Qatar's LNG exports are running at about two-thirds of pre-war levels, which keeps gas prices high for Europe and Asia",
     "Whether Iran's leader approves nuclear talks (not yet, as of 7 Dec)",
@@ -494,7 +498,11 @@
     "https://www.nationthailand.com/news/world/40074805",
     "https://www.aljazeera.com/amp/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out",
     "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like",
-    "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
+    "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
+    "https://globaloilshock.com/en/news/brent-crude-price-tankers-hit-iraq-uae-22-december-2026/",
+    "https://www.rigzone.com/news/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article",
+    "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
+    "https://www.al-monitor.com/originals/2026/12/trump-hosts-eisenkot-says-no-immediate-plan-attack-iran"
    ],
    "regions": [
     "Middle East",
@@ -2160,7 +2168,7 @@
    "Inflation",
    "US PCE inflation + Q3 growth (final)",
    0,
-   "The Fed's favourite inflation measure, and the last big US release before Christmas.",
+   "Forecasts: core prices up 0.2% in November (3.2–3.3% over a year, from 3.3%) and all prices about 3.7% over a year (from 3.8%) because petrol got cheaper. Q3 growth is expected to stay at 4.3% (annual rate). It is the Fed's favourite inflation measure and the last big US release before Christmas.",
    "With fewer traders around before holidays, surprises can cause bigger, faster moves.",
    [
     "If inflation is higher",
