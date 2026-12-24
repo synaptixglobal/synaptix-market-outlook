@@ -7,38 +7,44 @@
   {
    "label": "US shares (S&P 500)",
    "value": "7,376",
-   "change": "+0.7% on 23 Dec after the US inflation and growth data; about 6% below its record",
-   "dir": "u"
+   "change": "+0.7% on 23 Dec",
+   "dir": "u",
+   "note": "After the US inflation and growth data. About 6% below its record."
   },
   {
    "label": "Brent crude oil",
    "value": "≈ $91",
-   "change": "-3.5% on 23 Dec after President Trump said there is no immediate plan to strike Iran and US crude stocks rose; briefly $126 on 30 Apr",
-   "dir": "d"
+   "change": "-3.5% on 23 Dec",
+   "dir": "d",
+   "note": "President Trump said there is no immediate plan to strike Iran, and US crude stocks rose. Briefly $126 on 30 Apr."
   },
   {
    "label": "Gold",
    "value": "≈ $3,620",
-   "change": "+0.6% on 23 Dec after the US inflation data, with the 10-year US bond yield still about 5.02%; -32% from the record",
-   "dir": "u"
+   "change": "+0.6% on 23 Dec",
+   "dir": "u",
+   "note": "After the US inflation data. 32% below its January record."
   },
   {
    "label": "US dollar index",
    "value": "≈ 106.4",
-   "change": "+0.2% on 23 Dec as firm inflation kept bets on another Fed rise alive; up about 8% in 2026; yen weak near 162",
-   "dir": "u"
+   "change": "+0.2% on 23 Dec",
+   "dir": "u",
+   "note": "Firm inflation kept bets on another Fed rise alive. Up about 8% in 2026."
   },
   {
    "label": "Petrol since the war began",
    "value": "+5% to +63%",
-   "change": "Depends on the country (see below)",
-   "dir": "d"
+   "change": "Depends on the country",
+   "dir": "d",
+   "note": "Country table in the Iran & Hormuz tab."
   },
   {
    "label": "US interest rate",
    "value": "4.00–4.25%",
-   "change": "Raised 9 Dec; markets see about an 80–85% chance of another rise on 27 Jan",
-   "dir": "u"
+   "change": "Raised 9 Dec",
+   "dir": "u",
+   "note": "Markets see about an 80–85% chance of another rise on 27 Jan."
   }
  ],
  "stories": [
@@ -129,7 +135,9 @@
     "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here",
     "https://gulfnews.com/business/india-and-us-lock-in-500b-trade-deal-at-g20-in-miami-1.500784122",
     "https://www.brecorder.com/news/40453687/trump-courts-xi-at-g20-as-trade-truce-nears-expiry"
-   ]
+   ],
+   "short": "US–India deal",
+   "brief": "On 14 Dec the US and India agreed an interim deal: a 17% US tariff on Indian goods instead of 25%, and India buys about $500 billion of US goods over five years. It still has to be signed."
   },
   {
    "id": "israel-oil",
@@ -221,7 +229,9 @@
     "https://www.ajc.com/news/2026/12/asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/",
     "https://abc7news.com/post/gas-prices-oil-briefly-touches-126-highest-price-years/19004912/",
     "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
-   ]
+   ],
+   "short": "Israel & oil",
+   "brief": "Gadi Eisenkot replaced Netanyahu as Israel's prime minister on 10 Dec and sees no urgent need for new strikes on Iran. Oil fell to a four-month low as markets priced in a chance of calm."
   },
   {
    "id": "ai-selloff",
@@ -356,7 +366,9 @@
     "https://english.news.cn/northamerica/20261223/61ca983e9d3845b9bd493ece4668c210/c.html",
     "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html",
     "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"
-   ]
+   ],
+   "short": "US & AI shares",
+   "brief": "US shares fell into a 'correction' in mid-December on fears about AI data-centre funding, then bounced back. New chip-export curbs and Nvidia's credit-rating cut keep tech shares nervous."
   },
   {
    "id": "hormuz",
@@ -515,7 +527,9 @@
     "South Africa",
     "Brazil",
     "World"
-   ]
+   ],
+   "short": "Iran & Hormuz",
+   "brief": "Iran has attacked ships in and around the Strait of Hormuz since the war began on 28 Feb, and in December the attacks spread to the UAE's east coast and Iraq's oil port. Oil swings on each attack and on any sign of US strikes or talks."
   },
   {
    "id": "houthi-saudi",
@@ -577,7 +591,9 @@
     "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-12-2026",
     "https://abcnews.com/International/wireStory/houthis-saudi-strike-killed-6-children-mideast-news-138883465",
     "https://qz.com/oil-climbs-four-month-lows-houthi-attacks-saudi-121426"
-   ]
+   ],
+   "short": "Houthis & Saudi",
+   "brief": "Yemen's Houthis keep striking Saudi cities and threaten Red Sea shipping, and Saudi-led forces strike back. Attacks on Saudi oil sites would add to the oil risk."
   },
   {
    "id": "ukraine-truce",
@@ -658,7 +674,9 @@
     "https://www.irishtimes.com/world/europe/2026/12/15/ukraine-and-russia-to-begin-biggest-prisoner-swap-since-2022-invasion/",
     "https://gsmglobalnews.com/article/d20261216-g20finale1.html",
     "https://www.latintimes.com/russia-ukraine-holiday-truces-prisoner-exchange-602721"
-   ]
+   ],
+   "short": "Russia–Ukraine",
+   "brief": "Russia says it will pause attacks for three 48-hour holidays (24–26 Dec, 31 Dec–2 Jan, 6–8 Jan), and the war's biggest prisoner swap began on 15 Dec. There is no peace deal."
   },
   {
    "id": "tariffs",
@@ -755,7 +773,9 @@
     "Switzerland",
     "Brazil",
     "World"
-   ]
+   ],
+   "short": "US tariffs",
+   "brief": "The US plans new tariffs on 16 countries; China faces 20% on top of 25%. India and Vietnam agreed deals on 14 Dec, and the US–China truce ends on 10 Jan unless it is extended."
   },
   {
    "id": "rates",
@@ -845,7 +865,9 @@
     "South Africa",
     "Switzerland",
     "World"
-   ]
+   ],
+   "short": "Interest rates",
+   "brief": "Central banks are raising rates again because oil has pushed inflation up: the Fed raised to 4.00–4.25% on 9 Dec and pencils in two more rises in 2027. Higher rates support the dollar and weigh on gold and tech shares."
   }
  ],
  "calendar": [
@@ -1597,5 +1619,353 @@
   "China",
   "Switzerland",
   "World"
+ ],
+ "news": [
+  {
+   "date": "2026-12-23",
+   "title": "US inflation stays at 3.8%",
+   "text": "Core prices rose 0.2% in November, as forecast, but all prices were up 3.8% over a year, above the 3.7% expected. Growth in July–September stayed at 4.3%.",
+   "story": "rates",
+   "regions": [
+    "USA",
+    "World",
+    "India",
+    "Middle East",
+    "Brazil"
+   ],
+   "moves": [
+    [
+     "US dollar",
+     "u",
+     "+0.2%"
+    ],
+    [
+     "Gold",
+     "u",
+     "+0.6%"
+    ],
+    [
+     "Bond yields",
+     "f",
+     "5.02%, flat"
+    ]
+   ],
+   "source": "BEA; Babypips",
+   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Oil gives back the 22 Dec jump",
+   "text": "Brent fell to $90.65 after President Trump said there is no immediate plan to strike Iran, and US crude stocks rose for the sixth time in seven weeks.",
+   "story": "hormuz",
+   "regions": [
+    "Middle East",
+    "India",
+    "Pakistan",
+    "Philippines",
+    "Kenya",
+    "Nigeria",
+    "South Africa",
+    "Brazil",
+    "World"
+   ],
+   "moves": [
+    [
+     "Oil",
+     "d",
+     "-3.5%"
+    ]
+   ],
+   "source": "Bloomberg, via Rigzone",
+   "url": "https://rigzone.com/news/wire/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "US shares rise after the inflation data",
+   "text": "The S&P 500 closed at about 7,376 as the figures came in close to forecasts.",
+   "story": "ai-selloff",
+   "regions": [
+    "USA",
+    "World"
+   ],
+   "moves": [
+    [
+     "US500",
+     "u",
+     "+0.7%"
+    ]
+   ],
+   "source": "Babypips",
+   "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Attacks reach the UAE coast and Iraq's oil port",
+   "text": "An LNG tanker and a cargo ship were hit off Khor Fakkan (UAE), tankers were hit at Basra, and Iran fired missiles at a US air-defence site in Kuwait. Brent closed at $93.90, a fifth day up.",
+   "story": "hormuz",
+   "regions": [
+    "Middle East",
+    "India",
+    "Pakistan",
+    "Philippines",
+    "Kenya",
+    "Nigeria",
+    "South Africa",
+    "Brazil",
+    "World"
+   ],
+   "moves": [
+    [
+     "Oil",
+     "u",
+     "+3.6%"
+    ]
+   ],
+   "source": "UKMTO and Iraq's military, via Rigzone",
+   "url": "https://www.rigzone.com/news/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Trump: no immediate plan to strike Iran",
+   "text": "After meeting Israel's new prime minister Eisenkot, the president said the US prefers economic pressure for now.",
+   "story": "hormuz",
+   "regions": [
+    "Middle East",
+    "India",
+    "Pakistan",
+    "Philippines",
+    "Kenya",
+    "Nigeria",
+    "South Africa",
+    "Brazil",
+    "World"
+   ],
+   "moves": [],
+   "source": "Al-Monitor",
+   "url": "https://www.al-monitor.com/originals/2026/12/trump-hosts-eisenkot-says-no-immediate-plan-attack-iran"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Nvidia's credit rating is cut; chip shares fall",
+   "text": "S&P Global cut Nvidia one step to AA-, citing possible export-control violations. The S&P 500 closed at 7,318.",
+   "story": "ai-selloff",
+   "regions": [
+    "USA",
+    "Japan",
+    "World"
+   ],
+   "moves": [
+    [
+     "US500",
+     "d",
+     "-0.4%"
+    ],
+    [
+     "US100",
+     "d",
+     "-1.1%"
+    ]
+   ],
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Gold slips with bond yields above 5%",
+   "text": "Gold fell while the dollar index was almost unchanged.",
+   "story": "rates",
+   "regions": [
+    "USA",
+    "World",
+    "India",
+    "Middle East",
+    "Brazil"
+   ],
+   "moves": [
+    [
+     "Gold",
+     "d",
+     "-0.6%"
+    ],
+    [
+     "US dollar",
+     "f",
+     "-0.04%"
+    ]
+   ],
+   "source": "Babypips",
+   "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Congress passes AI-chip export curbs",
+   "text": "The House passed it 331–0 after the Senate approved it unanimously on 20 Dec. It tightens exports of advanced AI chips to China and now goes to President Trump.",
+   "story": "tariffs",
+   "regions": [
+    "USA",
+    "China",
+    "World"
+   ],
+   "moves": [],
+   "source": "ABC News",
+   "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "US shares out of their 'correction'",
+   "text": "The S&P 500 closed at 7,349, a fourth day up, and the 10-year US bond yield closed above 5% for the first time since 8 Dec.",
+   "story": "ai-selloff",
+   "regions": [
+    "USA",
+    "World"
+   ],
+   "moves": [
+    [
+     "US500",
+     "u",
+     "+0.7%"
+    ],
+    [
+     "Bond yields",
+     "u",
+     "5.02%"
+    ]
+   ],
+   "source": "Eurasia Business News",
+   "url": "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Japan raises rates to 1.5%, the highest since 1995",
+   "text": "Its third rise of 2026, on a 7–2 vote. The yen barely moved and stays weak near 161 per dollar.",
+   "story": "rates",
+   "regions": [
+    "Japan",
+    "World"
+   ],
+   "moves": [
+    [
+     "Yen",
+     "f",
+     "near 161"
+    ]
+   ],
+   "source": "MarketPulse",
+   "url": "https://www.marketpulse.com/markets/bank-of-japan-raises-interest-rates-to-their-highest-level-since-1995-yen-still-weak/"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Micron falls despite record sales",
+   "text": "Sales more than quadrupled to $63.6 billion, but the company warned about US export controls and weak China demand.",
+   "story": "ai-selloff",
+   "regions": [
+    "USA",
+    "World"
+   ],
+   "moves": [],
+   "source": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Iran hits at least eight tankers in a day",
+   "text": "The most in one day since the war began. Brent closed at $89.66.",
+   "story": "hormuz",
+   "regions": [
+    "Middle East",
+    "India",
+    "Pakistan",
+    "Philippines",
+    "Kenya",
+    "Nigeria",
+    "South Africa",
+    "Brazil",
+    "World"
+   ],
+   "moves": [
+    [
+     "Oil",
+     "u",
+     "+4.0%"
+    ]
+   ],
+   "source": "Reuters, via The Circuitry",
+   "url": "https://thecircuitry.to/article/brent-settles-at-8966-and-wti-at-8151-as-tanker-attacks-widen-mxs2s51t"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "US shares jump 3.2%",
+   "text": "The S&P 500's second-best day of 2026, as chip shares rose on bets of more US chip sales to China.",
+   "story": "ai-selloff",
+   "regions": [
+    "USA",
+    "Japan",
+    "World"
+   ],
+   "moves": [
+    [
+     "US500",
+     "u",
+     "+3.2%"
+    ]
+   ],
+   "source": "WPTF",
+   "url": "https://www.wptf.com/2026/12/17/the-closing-bell-sp-500-soars-3-2-and-the-dow-jumps-more-than-1000-points-after-ai-stocks-keep-rallying/"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "ECB raises to 2.75%; Bank of England holds at 4.00%",
+   "text": "The Bank of England surprised markets with a 5–4 vote to hold. The Philippines raised to 5.75%, its fifth rise in a row.",
+   "story": "rates",
+   "regions": [
+    "Eurozone",
+    "UK",
+    "Philippines",
+    "World"
+   ],
+   "moves": [],
+   "source": "StockAnalysis; BusinessWorld",
+   "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Three holiday pauses in the Ukraine war",
+   "text": "Russia says it will stop attacks on 24–26 Dec, 31 Dec–2 Jan and 6–8 Jan. The biggest prisoner swap of the war, 3,404 people, began on 15 Dec.",
+   "story": "ukraine-truce",
+   "regions": [
+    "Eurozone",
+    "UK",
+    "World"
+   ],
+   "moves": [],
+   "source": "GSM Global News; Irish Times",
+   "url": "https://gsmglobalnews.com/article/d20261216-g20finale1.html"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "US and India agree a trade deal",
+   "text": "The US tariff on Indian goods is set at 17% instead of 25%, and India plans to buy about $500 billion of US goods over five years. It still has to be signed.",
+   "story": "us-india-deal",
+   "regions": [
+    "India",
+    "USA",
+    "World"
+   ],
+   "moves": [],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "India's inflation hits 6.17%, a 25-month high",
+   "text": "Food prices led the rise, with onions up sharply.",
+   "story": "rates",
+   "regions": [
+    "India"
+   ],
+   "moves": [],
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/latest/economy/story/retail-inflation-hits-25-month-high-of-6-17-in-november-onion-prices-jump-118-573182-2026-12-14"
+  }
  ]
 }
