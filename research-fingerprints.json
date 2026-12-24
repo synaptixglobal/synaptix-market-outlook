@@ -1,0 +1,28 @@
+{
+ "note": "Fingerprints of Synaptix research forecasts. Each code is made from a forecast at the moment it was locked. The forecasts stay private to clients; the codes reveal nothing about them, but anyone holding a forecast can recompute its code and compare. The time this file was saved in the GitHub history shows the code existed by then.",
+ "how_to_check": "Version 1: SHA-256 of the study's locked fields as JSON (keys sorted, UTF-8, Python json.dumps with ensure_ascii=False). Later versions: SHA-256 of that update entry without its sha256 field, same encoding.",
+ "started": "This file started on 24 Dec 2026. The us-pce-2026-11 entry was added after its event (23 Dec), so it does not prove timing on its own; every later entry is saved here before its check date.",
+ "fingerprints": [
+  {
+   "study": "us-pce-2026-11",
+   "version": 1,
+   "written_utc": "2026-12-23T09:55:00Z",
+   "sha256": "e8f3ccde23893ce07b74021d564350c0f7f23943f5f5956938d7c55fc8b9becc",
+   "published_utc": "2026-12-24T07:24:29Z"
+  },
+  {
+   "study": "gulf-attacks-2026-12",
+   "version": 1,
+   "written_utc": "2026-12-23T14:26:00Z",
+   "sha256": "f72113525d0e02a09fe5bb3d6eca081100e8a2ab3de34ded3d3e90dbde04d1a2",
+   "published_utc": "2026-12-24T07:24:29Z"
+  },
+  {
+   "study": "gulf-attacks-2026-12",
+   "version": 2,
+   "written_utc": "2026-12-24T01:45:00Z",
+   "sha256": "75c6ab756819d415839154543db456c5b5096f0b10f83604aa58774c20e91524",
+   "published_utc": "2026-12-24T07:24:29Z"
+  }
+ ]
+}
