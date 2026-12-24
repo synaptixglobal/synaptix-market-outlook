@@ -1,32 +1,32 @@
 {
  "version": "outlook-1",
- "updated_utc": "2026-12-23T14:05:00Z",
- "next_update_utc": "2026-12-24T01:47:00Z",
+ "updated_utc": "2026-12-24T01:47:00Z",
+ "next_update_utc": "2026-12-24T13:47:00Z",
  "note": "Research and education only. History shows what happened before, not what will happen next.",
  "kpis": [
   {
    "label": "US shares (S&P 500)",
-   "value": "7,318",
-   "change": "-0.4% on 22 Dec as chip shares fell, ending a four-day rally; about 6% below its record",
-   "dir": "d"
-  },
-  {
-   "label": "Brent crude oil",
-   "value": "≈ $94",
-   "change": "+3.6% on 22 Dec, a fifth day up (about +13% in five days) as attacks reached UAE and Iraqi waters; briefly $126 on 30 Apr",
+   "value": "7,376",
+   "change": "+0.7% on 23 Dec after the US inflation and growth data; about 6% below its record",
    "dir": "u"
   },
   {
-   "label": "Gold",
-   "value": "≈ $3,600",
-   "change": "-0.6% on 22 Dec, with the 10-year US bond yield still above 5%; -32% from the record",
+   "label": "Brent crude oil",
+   "value": "≈ $91",
+   "change": "-3.5% on 23 Dec after President Trump said there is no immediate plan to strike Iran and US crude stocks rose; briefly $126 on 30 Apr",
    "dir": "d"
   },
   {
+   "label": "Gold",
+   "value": "≈ $3,620",
+   "change": "+0.6% on 23 Dec after the US inflation data, with the 10-year US bond yield still about 5.02%; -32% from the record",
+   "dir": "u"
+  },
+  {
    "label": "US dollar index",
-   "value": "≈ 106",
-   "change": "Up about 8% in 2026; yen weak near 161 even after Japan raised rates",
-   "dir": "f"
+   "value": "≈ 106.4",
+   "change": "+0.2% on 23 Dec as firm inflation kept bets on another Fed rise alive; up about 8% in 2026; yen weak near 162",
+   "dir": "u"
   },
   {
    "label": "Petrol since the war began",
@@ -225,9 +225,9 @@
   },
   {
    "id": "ai-selloff",
-   "status": "Rally pauses · chip shares fall on 22 Dec",
+   "status": "Updated 23 Dec · S&P 500 up 0.7%",
    "title": "US shares out of their 'correction', but chip curbs and an Nvidia downgrade end a four-day rally",
-   "summary": "The four-day rally ended on 22 Dec: the S&P 500 fell 0.4% to 7,318.07 (about 6% below its 6 Oct record of 7,818.93) and the Nasdaq 1.1% to 24,745.98, while the Dow was flat at 49,781. Tech shares fell 2.1% after S&P Global cut Nvidia's credit rating one step to AA- with a negative outlook, citing possible export-control violations and investigations; Nvidia fell about 4% during the day. Most shares still rose, and energy gained 1.5% with oil. US consumer confidence dropped to 92.2 in December from 102.4, well below forecasts. On 21 Dec the S&P 500 had gained 0.7% to 7,349.16 for a fourth day up, which took it out of 'correction' (10% or more below a record). Last week the S&P 500 rose 3.3% and the Nasdaq 5.5%, and the VIX 'fear gauge' fell to its lowest since 4 Nov. The big day was 17 Dec: the S&P 500 jumped 3.2%, its second-best day of 2026, as chip shares rose 8.7% (Nvidia about +12%) on bets of more US chip sales to China, while senators questioned Commerce Secretary Lutnick about Nvidia chips smuggled into China. Warnings remain. The 10-year US bond yield closed above 5% on 21 Dec (5.02%) for the first time since 8 Dec. Congress passed a bill to tighten AI chip exports to China (the Senate unanimously on 20 Dec, the House 331–0 on 21 Dec); it puts Nvidia's newest Blackwell chips in a 'restricted' group and older H200 chips in a 'covered' group, and now goes to President Trump. And Micron fell 6.2% on 18 Dec even though its sales more than quadrupled to a record $63.6 billion, after warning about US export controls, weak China demand and stricter data-centre rules; chip shares stalled that day. How it started: on 10 Dec the S&P 500 fell 2.9% after Nscale, an Nvidia-backed builder, paused a big AI data-centre campus over funding, a day after the Fed raised rates and signalled two more rises in 2027. By 14 Dec the S&P 500 and the Dow were more than 10% below their records, and the low came on 15 Dec. Safe-haven money went to the US dollar, not gold.",
+   "summary": "On 23 Dec the S&P 500 rose 0.7% to about 7,376 as US inflation came in close to forecasts. The four-day rally ended on 22 Dec: the S&P 500 fell 0.4% to 7,318.07 (about 6% below its 6 Oct record of 7,818.93) and the Nasdaq 1.1% to 24,745.98, while the Dow was flat at 49,781. Tech shares fell 2.1% after S&P Global cut Nvidia's credit rating one step to AA- with a negative outlook, citing possible export-control violations and investigations; Nvidia fell about 4% during the day. Most shares still rose, and energy gained 1.5% with oil. US consumer confidence dropped to 92.2 in December from 102.4, well below forecasts. On 21 Dec the S&P 500 had gained 0.7% to 7,349.16 for a fourth day up, which took it out of 'correction' (10% or more below a record). Last week the S&P 500 rose 3.3% and the Nasdaq 5.5%, and the VIX 'fear gauge' fell to its lowest since 4 Nov. The big day was 17 Dec: the S&P 500 jumped 3.2%, its second-best day of 2026, as chip shares rose 8.7% (Nvidia about +12%) on bets of more US chip sales to China, while senators questioned Commerce Secretary Lutnick about Nvidia chips smuggled into China. Warnings remain. The 10-year US bond yield closed above 5% on 21 Dec (5.02%) for the first time since 8 Dec. Congress passed a bill to tighten AI chip exports to China (the Senate unanimously on 20 Dec, the House 331–0 on 21 Dec); it puts Nvidia's newest Blackwell chips in a 'restricted' group and older H200 chips in a 'covered' group, and now goes to President Trump. And Micron fell 6.2% on 18 Dec even though its sales more than quadrupled to a record $63.6 billion, after warning about US export controls, weak China demand and stricter data-centre rules; chip shares stalled that day. How it started: on 10 Dec the S&P 500 fell 2.9% after Nscale, an Nvidia-backed builder, paused a big AI data-centre campus over funding, a day after the Fed raised rates and signalled two more rises in 2027. By 14 Dec the S&P 500 and the Dow were more than 10% below their records, and the low came on 15 Dec. Safe-haven money went to the US dollar, not gold.",
    "chain": [
     "A big AI data-centre project pauses for lack of money, and investors fear others could stall too",
     "Chip, cloud and power-equipment shares fall first (Nvidia -5.5%, Caterpillar -7.8%)",
@@ -354,14 +354,15 @@
     "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/",
     "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
     "https://english.news.cn/northamerica/20261223/61ca983e9d3845b9bd493ece4668c210/c.html",
-    "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html"
+    "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html",
+    "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"
    ]
   },
   {
    "id": "hormuz",
-   "status": "Ongoing since 28 Feb 2026 · updated 23 Dec",
+   "status": "Ongoing since 28 Feb 2026 · updated 24 Dec",
    "title": "Iran conflict and the Strait of Hormuz",
-   "summary": "The attacks are spreading along the UAE and Iraqi coasts. On 22 Dec an LNG tanker was hit by a projectile about 7 nautical miles from Khor Fakkan, on the UAE's east coast outside Hormuz, and a cargo ship was hit nearby; the fire was put out and all crews are safe (UK maritime agency UKMTO). In Iraqi waters a tanker was hit at Basra and a drone struck another, the Trident 9. Iran's Revolutionary Guards also said four tankers caught fire near Hormuz, which has not been confirmed. The same day Iran fired missiles at a US air-defence site at Ali Al Salem air base in Kuwait (Kuwait reported no damage or casualties), its fourth attack on Kuwait since mid-November, and Iran vowed 'painful revenge' after a US strike in southern Iraq that it says killed three Iranians. Brent rose 3.6% to $93.90, its fifth day up in a row and about 13% higher in five days. After meeting Israel's new prime minister Eisenkot on 22 Dec, President Trump said the US has 'no immediate plan at all' for new strikes on Iran and prefers economic pressure. Earlier: on 16–17 Dec Iran struck at least eight tankers in 24 hours, the most in one day since the war began (Reuters), off Fujairah (UAE), near Basra (Iraq) and far offshore, and announced a 'new phase of management' of the Strait. On 16 Dec a tanker sank off Djibouti, near the Red Sea entrance. UKMTO has recorded 93 attacks on ships in the past three months. Iran says it will break the US naval blockade and will 'confront' Kuwait, Bahrain, Saudi Arabia, the UAE and Jordan for helping it. Gulf oil exports are still running at roughly three-quarters or more of pre-war levels, and a 2027 oil surplus is forecast, which had pushed Brent to a four-month low on 15 Dec. Background: the June peace plan fell apart, the US blockades Iran's oil exports, and inside Iran energy shortages bring daily power cuts for homes. US Treasury Secretary Bessent says China is buying 'zero' Iranian oil because of the blockade.",
+   "summary": "Oil fell back on 23 Dec: Brent dropped 3.5% to $90.65, giving back most of the 22 Dec jump, after President Trump said the US has no immediate plan to strike Iran and US crude stocks rose for the sixth time in seven weeks (Bloomberg). Iran's Revolutionary Guards said more tankers caught fire near Hormuz, which has not been confirmed. The attacks are spreading along the UAE and Iraqi coasts. On 22 Dec an LNG tanker was hit by a projectile about 7 nautical miles from Khor Fakkan, on the UAE's east coast outside Hormuz, and a cargo ship was hit nearby; the fire was put out and all crews are safe (UK maritime agency UKMTO). In Iraqi waters a tanker was hit at Basra and a drone struck another, the Trident 9. Iran's Revolutionary Guards also said four tankers caught fire near Hormuz, which has not been confirmed. The same day Iran fired missiles at a US air-defence site at Ali Al Salem air base in Kuwait (Kuwait reported no damage or casualties), its fourth attack on Kuwait since mid-November, and Iran vowed 'painful revenge' after a US strike in southern Iraq that it says killed three Iranians. Brent rose 3.6% to $93.90, its fifth day up in a row and about 13% higher in five days. After meeting Israel's new prime minister Eisenkot on 22 Dec, President Trump said the US has 'no immediate plan at all' for new strikes on Iran and prefers economic pressure. Earlier: on 16–17 Dec Iran struck at least eight tankers in 24 hours, the most in one day since the war began (Reuters), off Fujairah (UAE), near Basra (Iraq) and far offshore, and announced a 'new phase of management' of the Strait. On 16 Dec a tanker sank off Djibouti, near the Red Sea entrance. UKMTO has recorded 93 attacks on ships in the past three months. Iran says it will break the US naval blockade and will 'confront' Kuwait, Bahrain, Saudi Arabia, the UAE and Jordan for helping it. Gulf oil exports are still running at roughly three-quarters or more of pre-war levels, and a 2027 oil surplus is forecast, which had pushed Brent to a four-month low on 15 Dec. Background: the June peace plan fell apart, the US blockades Iran's oil exports, and inside Iran energy shortages bring daily power cuts for homes. US Treasury Secretary Bessent says China is buying 'zero' Iranian oil because of the blockade.",
    "chain": [
     "Strait mostly closed since March (about a fifth of world oil and gas normally passes)",
     "Brent passed $100 within days and peaked above $125",
@@ -501,7 +502,8 @@
     "https://globaloilshock.com/en/news/brent-crude-price-tankers-hit-iraq-uae-22-december-2026/",
     "https://www.rigzone.com/news/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article",
     "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
-    "https://www.al-monitor.com/originals/2026/12/trump-hosts-eisenkot-says-no-immediate-plan-attack-iran"
+    "https://www.al-monitor.com/originals/2026/12/trump-hosts-eisenkot-says-no-immediate-plan-attack-iran",
+    "https://rigzone.com/news/wire/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article"
    ],
    "regions": [
     "Middle East",
@@ -757,9 +759,9 @@
   },
   {
    "id": "rates",
-   "status": "Updated 23 Dec, after US PCE inflation",
+   "status": "Updated 24 Dec, after US PCE inflation",
    "title": "Interest rates rising again around the world",
-   "summary": "The Fed raised rates to 4.00–4.25% on 9 Dec, and its new forecasts show two more rises in 2027, more than markets expected. US inflation on 10 Dec came in as expected at 3.7%, with core prices a little softer than forecast, but shares and gold still fell sharply the same day. Canada also raised, to 2.75%, while Switzerland held at 0%. On 17 Dec the ECB raised to 2.75% and the Philippines to 5.75% (its fifth rise in a row), while the Bank of England surprised markets by holding at 4.00% on a 5–4 vote. India raised to 6% on 4 Dec, and Pakistan held at 12% on 14 Dec. India's inflation hit 6.17% in November, a 25-month high, and South Africa's rose to 5.4% (petrol up 45% in a year), while Nigeria's eased to 13.92%. On 18 Dec Japan raised to 1.5%, its highest since 1995 and its third rise of 2026, on a 7–2 vote; the yen barely moved and stays weak near 161 per dollar. US PCE inflation on 23 Dec was mixed: core prices rose 0.2% in November as forecast, but all prices were up 3.8% over a year, above the 3.7% forecast and no lower than October, so inflation is not yet falling. The main reason is inflation pushed up by oil.",
+   "summary": "The Fed raised rates to 4.00–4.25% on 9 Dec, and its new forecasts show two more rises in 2027, more than markets expected. US inflation on 10 Dec came in as expected at 3.7%, with core prices a little softer than forecast, but shares and gold still fell sharply the same day. Canada also raised, to 2.75%, while Switzerland held at 0%. On 17 Dec the ECB raised to 2.75% and the Philippines to 5.75% (its fifth rise in a row), while the Bank of England surprised markets by holding at 4.00% on a 5–4 vote. India raised to 6% on 4 Dec, and Pakistan held at 12% on 14 Dec. India's inflation hit 6.17% in November, a 25-month high, and South Africa's rose to 5.4% (petrol up 45% in a year), while Nigeria's eased to 13.92%. On 18 Dec Japan raised to 1.5%, its highest since 1995 and its third rise of 2026, on a 7–2 vote; the yen barely moved and stays weak near 161 per dollar. US PCE inflation on 23 Dec was mixed: core prices rose 0.2% in November as forecast, but all prices were up 3.8% over a year, above the 3.7% forecast and no lower than October, so inflation is not yet falling. The main reason is inflation pushed up by oil. After the data, the dollar index rose 0.2% and the 10-year US bond yield held at about 5.02% (Babypips).",
    "chain": [
     "Higher rates make savings pay more and loans cost more",
     "Home loan and car loan payments rise (for example, Indian EMIs)",
@@ -826,7 +828,8 @@
     "https://nairametrics.com/2026/12/15/nigerias-headline-inflation-eases-to-13-92-in-november-2026/",
     "https://www.marketpulse.com/markets/bank-of-japan-raises-interest-rates-to-their-highest-level-since-1995-yen-still-weak/",
     "https://longbridge.com/en/news/309160932",
-    "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+    "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"
    ],
    "regions": [
     "USA",
@@ -846,119 +849,6 @@
   }
  ],
  "calendar": [
-  [
-   "2026-12-23T13:30:00Z",
-   "USA",
-   "Inflation",
-   "US PCE inflation + Q3 growth (final)",
-   0,
-   "Result: core prices rose 0.2% in November, as forecast (3.4% over a year, against 3.3% forecast). All prices rose 0.1% in the month and 3.8% over a year, the same as October and above the 3.7% forecast. Spending rose 0.4% and Q3 growth stayed at 4.3% (annual rate). Source: BEA, 23 Dec.",
-   "With fewer traders around before holidays, surprises can cause bigger, faster moves.",
-   [
-    "If inflation is higher",
-    [
-     [
-      "US dollar",
-      "u"
-     ],
-     [
-      "Gold",
-      "d"
-     ],
-     [
-      "US100",
-      "d"
-     ],
-     [
-      "Silver",
-      "d"
-     ]
-    ]
-   ],
-   [
-    "If lower",
-    [
-     [
-      "US dollar",
-      "d"
-     ],
-     [
-      "Gold",
-      "u"
-     ],
-     [
-      "US100",
-      "u"
-     ],
-     [
-      "Silver",
-      "u"
-     ]
-    ]
-   ],
-   0,
-   [
-    "India",
-    "Middle East",
-    "Brazil"
-   ]
-  ],
-  [
-   "2026-12-23T21:00:00Z",
-   "World",
-   "War / peace",
-   "Russia–Ukraine 48-hour Christmas pause begins (to 26 Dec)",
-   0,
-   "Russia says it will stop artillery, missile, air and drone attacks across Ukraine. It is the first of three holiday pauses announced at the G20.",
-   "Pauses at Easter and in May 2026 broke down within days, with thousands of violations claimed by each side.",
-   [
-    "If it holds",
-    [
-     [
-      "European gas",
-      "d"
-     ],
-     [
-      "Wheat",
-      "d"
-     ],
-     [
-      "European defence shares",
-      "d"
-     ],
-     [
-      "Euro",
-      "u"
-     ]
-    ]
-   ],
-   [
-    "If it breaks down",
-    [
-     [
-      "European gas",
-      "u"
-     ],
-     [
-      "Wheat",
-      "u"
-     ],
-     [
-      "Gold",
-      "u"
-     ],
-     [
-      "European defence shares",
-      "u"
-     ]
-    ]
-   ],
-   1,
-   [
-    "Eurozone",
-    "UK"
-   ]
-  ],
   [
    "2026-12-24T18:00:00Z",
    "USA",
@@ -1342,6 +1232,119 @@
    ],
    1,
    []
+  ],
+  [
+   "2027-01-05T21:00:00Z",
+   "World",
+   "War / peace",
+   "Russia–Ukraine Orthodox Christmas pause begins (to 8 Jan)",
+   0,
+   "The third of three 48-hour holiday pauses announced at the G20, covering Orthodox Christmas on 7 Jan.",
+   "Earlier pauses this year did not lead to lasting calm.",
+   [
+    "If all three pauses hold",
+    [
+     [
+      "European gas",
+      "d"
+     ],
+     [
+      "Wheat",
+      "d"
+     ],
+     [
+      "Euro",
+      "u"
+     ],
+     [
+      "European defence shares",
+      "d"
+     ]
+    ]
+   ],
+   [
+    "If fighting resumes",
+    [
+     [
+      "European gas",
+      "u"
+     ],
+     [
+      "Wheat",
+      "u"
+     ],
+     [
+      "Gold",
+      "u"
+     ],
+     [
+      "European defence shares",
+      "u"
+     ]
+    ]
+   ],
+   1,
+   [
+    "Eurozone",
+    "UK"
+   ]
+  ],
+  [
+   "2027-01-08T13:30:00Z",
+   "USA",
+   "Jobs",
+   "US jobs report (December)",
+   1,
+   "The last jobs report before the Fed meets on 26–27 Jan, where markets see an 80–85% chance of another rise. In November employers shed 6,000 jobs against +90,000 expected, but unemployment fell to 4.0% and pay rose 3% over a year (BLS, via Fox Business).",
+   "November (4 Dec) was mixed: jobs fell for the month while unemployment went down, and September and October were revised 78,000 lower.",
+   [
+    "If hiring is strong",
+    [
+     [
+      "US dollar",
+      "u"
+     ],
+     [
+      "US bond yields",
+      "u"
+     ],
+     [
+      "Gold",
+      "d"
+     ],
+     [
+      "US100",
+      "d"
+     ]
+    ]
+   ],
+   [
+    "If jobs fall again",
+    [
+     [
+      "US dollar",
+      "d"
+     ],
+     [
+      "US bond yields",
+      "d"
+     ],
+     [
+      "Gold",
+      "u"
+     ],
+     [
+      "US100",
+      "u"
+     ]
+    ]
+   ],
+   0,
+   [
+    "India",
+    "Middle East",
+    "Brazil"
+   ]
   ]
  ],
  "ahead": [
