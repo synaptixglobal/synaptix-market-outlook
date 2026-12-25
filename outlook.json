@@ -1,7 +1,7 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-25T01:48:00Z",
-  "next_update_utc": "2026-12-25T13:47:00Z",
+  "updated_utc": "2026-12-25T13:49:00Z",
+  "next_update_utc": "2026-12-26T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
     {
@@ -13,10 +13,10 @@
     },
     {
       "label": "Brent crude oil",
-      "value": "≈ $91",
-      "change": "-3.5% on 23 Dec",
-      "dir": "d",
-      "note": "President Trump said there is no immediate plan to strike Iran, and US crude stocks rose. Briefly $126 on 30 Apr."
+      "value": "$90.80",
+      "change": "+0.2% on 24 Dec",
+      "dir": "f",
+      "note": "Iran's tanker attacks have not slowed Hormuz oil flows much, says tracker Vortexa. Briefly $126 on 30 Apr."
     },
     {
       "label": "Gold",
@@ -369,7 +369,7 @@
     },
     {
       "id": "hormuz",
-      "status": "Ongoing since 28 Feb 2026 · updated 24 Dec",
+      "status": "Ongoing since 28 Feb 2026 · updated 25 Dec",
       "title": "Iran conflict and the Strait of Hormuz",
       "summary": "Oil fell back on 23 Dec: Brent dropped 3.5% to $90.65, giving back most of the 22 Dec jump, after President Trump said the US has no immediate plan to strike Iran and US crude stocks rose for the sixth time in seven weeks (Bloomberg). Iran's Revolutionary Guards said more tankers caught fire near Hormuz, which has not been confirmed. The attacks are spreading along the UAE and Iraqi coasts. On 22 Dec an LNG tanker was hit by a projectile about 7 nautical miles from Khor Fakkan, on the UAE's east coast outside Hormuz, and a cargo ship was hit nearby; the fire was put out and all crews are safe (UK maritime agency UKMTO). In Iraqi waters a tanker was hit at Basra and a drone struck another, the Trident 9. Iran's Revolutionary Guards also said four tankers caught fire near Hormuz, which has not been confirmed. The same day Iran fired missiles at a US air-defence site at Ali Al Salem air base in Kuwait (Kuwait reported no damage or casualties), its fourth attack on Kuwait since mid-November, and Iran vowed 'painful revenge' after a US strike in southern Iraq that it says killed three Iranians. Brent rose 3.6% to $93.90, its fifth day up in a row and about 13% higher in five days. After meeting Israel's new prime minister Eisenkot on 22 Dec, President Trump said the US has 'no immediate plan at all' for new strikes on Iran and prefers economic pressure. Earlier: on 16–17 Dec Iran struck at least eight tankers in 24 hours, the most in one day since the war began (Reuters), off Fujairah (UAE), near Basra (Iraq) and far offshore, and announced a 'new phase of management' of the Strait. On 16 Dec a tanker sank off Djibouti, near the Red Sea entrance. UKMTO has recorded 93 attacks on ships in the past three months. Iran says it will break the US naval blockade and will 'confront' Kuwait, Bahrain, Saudi Arabia, the UAE and Jordan for helping it. Gulf oil exports are still running at roughly three-quarters or more of pre-war levels, and a 2027 oil surplus is forecast, which had pushed Brent to a four-month low on 15 Dec. Background: the June peace plan fell apart, the US blockades Iran's oil exports, and inside Iran energy shortages bring daily power cuts for homes. US Treasury Secretary Bessent says China is buying 'zero' Iranian oil because of the blockade.",
       "chain": [
@@ -484,6 +484,7 @@
       ],
       "last": "2022 (Russia-Ukraine): pump prices peaked about four to five months after the war began and were back to pre-war levels about a year later. Food prices came down more slowly than fuel.",
       "watch": [
+        "Iran's sea-mine claims: Iran says 12 ships have hit mines east of Hormuz since 23 Dec, the US says this is false. If shipping data or insurers confirm it, oil could jump fast",
         "Khor Fakkan and Fujairah, on the UAE's east coast outside Hormuz, have both been hit this month: they are the main bypass for Gulf oil. If ships stop loading there, oil could jump fast",
         "1 Jan 2027: Iran says ships that call at Israeli ports from that date will be barred from Hormuz for up to 24 months",
         "Iran's promised 'painful revenge' for the three Iranians it says a US strike killed in Iraq on 22 Dec",
@@ -512,7 +513,10 @@
         "https://www.rigzone.com/news/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article",
         "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
         "https://www.al-monitor.com/originals/2026/12/trump-hosts-eisenkot-says-no-immediate-plan-attack-iran",
-        "https://rigzone.com/news/wire/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article"
+        "https://rigzone.com/news/wire/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article",
+        "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz",
+        "https://www.rigzone.com/news/wire/oil_wavers_as_hormuz_flows_hold_steady-24-dec-2026-185405-article/",
+        "https://thedefensepost.com/2026/12/25/us-says-iran-is-lying-about-tankers-hitting-mines-in-strait-of-hormuz/"
       ],
       "regions": [
         "Middle East",
@@ -1566,6 +1570,56 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-25-us-calls-iran-mine-claims-false",
+      "added_utc": "2026-12-25T13:49:00Z",
+      "date": "2026-12-25",
+      "title": "US says Iran's tanker mine claims are false",
+      "text": "Iran's Revolutionary Guards said two more tankers hit sea mines north of Ghanam island early on 25 Dec, taking Iran's count to 12 ships in recent days. US Treasury Secretary Bessent said the Guards are lying and the Strait is open to everyone but them. Oil markets are shut for Christmas.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "India",
+        "Pakistan",
+        "Philippines",
+        "Kenya",
+        "Nigeria",
+        "South Africa",
+        "Brazil",
+        "World"
+      ],
+      "moves": [],
+      "source": "The Defense Post; DPA, via A News",
+      "url": "https://thedefensepost.com/2026/12/25/us-says-iran-is-lying-about-tankers-hitting-mines-in-strait-of-hormuz/"
+    },
+    {
+      "id": "2026-12-24-iran-says-tankers-hit-mines",
+      "added_utc": "2026-12-25T13:49:00Z",
+      "date": "2026-12-24",
+      "title": "Iran says four more tankers hit mines",
+      "text": "Iran said four tankers caught fire after hitting sea mines east of Hormuz overnight into 24 Dec; nobody has confirmed it independently. Brent still closed 0.2% higher at $90.80, as tracker Vortexa sees Hormuz oil flows at pre-war levels.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "India",
+        "Pakistan",
+        "Philippines",
+        "Kenya",
+        "Nigeria",
+        "South Africa",
+        "Brazil",
+        "World"
+      ],
+      "moves": [
+        [
+          "Oil",
+          "f",
+          "+0.2%"
+        ]
+      ],
+      "source": "Euronews; Bloomberg, via Rigzone",
+      "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
+    },
     {
       "date": "2026-12-24",
       "title": "US shares rise in short Christmas Eve session",
