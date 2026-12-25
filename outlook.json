@@ -599,7 +599,7 @@
     },
     {
       "id": "ukraine-truce",
-      "status": "New · 16 Dec",
+      "status": "New · 16 Dec · updated 25 Dec",
       "title": "Russia and Ukraine: holiday ceasefires and the war's biggest prisoner swap",
       "summary": "At the G20, Trump announced holiday ceasefires in the Russia–Ukraine war. Russia says it will stop artillery, missile, air and drone attacks across Ukraine for three 48-hour periods: 24–26 Dec, 31 Dec–2 Jan and 6–8 Jan (Orthodox Christmas). The two sides also began the largest prisoner swap of the war on 15 Dec, 3,404 people in total. There is no peace deal: Putin still demands all of the eastern Donbas region, and shorter pauses at Easter and in May this year broke down, with both sides reporting thousands of violations.",
       "chain": [
@@ -661,7 +661,7 @@
       ],
       "last": "February–March 2022: Russia's invasion pushed gold above $2,000 an ounce and sent wheat and European gas prices to records. In 2026, short pauses at Easter and in May broke down within days.",
       "watch": [
-        "Whether the 24–26 Dec pause holds",
+        "Whether the three pauses become one ceasefire to 8 Jan: Zelensky and European leaders asked on 24 Dec, Putin says no proposal yet. The Christmas pause mostly held",
         "The rest of the prisoner swap",
         "Any new peace talks: Putin wants all of Donbas first",
         "Sanctions on Russian oil, including the US 'Graham Act' idea"
@@ -675,7 +675,9 @@
         "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
         "https://www.irishtimes.com/world/europe/2026/12/15/ukraine-and-russia-to-begin-biggest-prisoner-swap-since-2022-invasion/",
         "https://euronews.com/2026/12/11/trump-says-putin-has-agreed-to-festive-truces-in-ukraine-and-a-prisoner-swap",
-        "https://www.timesfreepress.com/news/2026/dec/11/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-and-finalized-a-prisoner-exchange/"
+        "https://www.timesfreepress.com/news/2026/dec/11/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-and-finalized-a-prisoner-exchange/",
+        "https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120",
+        "https://meduza.io/en/feature/2026/12/25/the-christmas-ceasefire-enters-its-second-day-russia-and-ukraine-accuse-each-other-of-violations-but-there-have-been-no-large-scale-strikes"
       ],
       "short": "Russia–Ukraine",
       "brief": "Russia says it will pause attacks for three 48-hour holidays (24–26 Dec, 31 Dec–2 Jan, 6–8 Jan), and the war's biggest prisoner swap began on 15 Dec. There is no peace deal."
@@ -1571,6 +1573,22 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-25-ukraine-christmas-pause-holds",
+      "added_utc": "2026-12-25T16:35:00Z",
+      "date": "2026-12-25",
+      "title": "Ukraine's Christmas pause mostly holds",
+      "text": "No large strikes since the 48-hour pause began, though both sides report small breaches. Zelensky and European leaders want one ceasefire to 8 Jan; Putin says Russia has had no such proposal. The next pause starts 30 Dec.",
+      "story": "ukraine-truce",
+      "regions": [
+        "Eurozone",
+        "UK",
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters, via ABC News; Meduza",
+      "url": "https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120"
+    },
     {
       "id": "2026-12-25-us-calls-iran-mine-claims-false",
       "added_utc": "2026-12-25T13:49:00Z",
