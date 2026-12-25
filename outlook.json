@@ -677,7 +677,8 @@
         "https://euronews.com/2026/12/11/trump-says-putin-has-agreed-to-festive-truces-in-ukraine-and-a-prisoner-swap",
         "https://www.timesfreepress.com/news/2026/dec/11/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-and-finalized-a-prisoner-exchange/",
         "https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120",
-        "https://meduza.io/en/feature/2026/12/25/the-christmas-ceasefire-enters-its-second-day-russia-and-ukraine-accuse-each-other-of-violations-but-there-have-been-no-large-scale-strikes"
+        "https://meduza.io/en/feature/2026/12/25/the-christmas-ceasefire-enters-its-second-day-russia-and-ukraine-accuse-each-other-of-violations-but-there-have-been-no-large-scale-strikes",
+        "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
       ],
       "short": "Russia–Ukraine",
       "brief": "Russia says it will pause attacks for three 48-hour holidays (24–26 Dec, 31 Dec–2 Jan, 6–8 Jan), and the war's biggest prisoner swap began on 15 Dec. There is no peace deal."
@@ -1573,6 +1574,22 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-25-missiles-on-kyiv-after-pause",
+      "added_utc": "2026-12-25T23:35:00Z",
+      "date": "2026-12-25",
+      "title": "Missiles fired at Kyiv as the pause ends",
+      "text": "Russia fired missiles at Kyiv just after midnight local time (22:05 UTC), about an hour after the 48-hour Christmas pause ended; no damage was known at first. The next pause is due 30 Dec–1 Jan.",
+      "story": "ukraine-truce",
+      "regions": [
+        "Eurozone",
+        "UK",
+        "World"
+      ],
+      "moves": [],
+      "source": "Kyiv Independent",
+      "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+    },
     {
       "id": "2026-12-25-ukraine-christmas-pause-holds",
       "added_utc": "2026-12-25T16:35:00Z",
