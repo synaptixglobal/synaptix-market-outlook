@@ -23,6 +23,13 @@
    "written_utc": "2026-12-24T01:45:00Z",
    "sha256": "75c6ab756819d415839154543db456c5b5096f0b10f83604aa58774c20e91524",
    "published_utc": "2026-12-24T07:24:29Z"
+  },
+  {
+   "study": "gulf-attacks-2026-12",
+   "version": 3,
+   "written_utc": "2026-12-25T13:50:00Z",
+   "sha256": "dc54c28e7f7bb060c782a2234fe168e64940bcd84b01fb528f1b15678f4189fa",
+   "published_utc": "2026-12-25T13:51:16Z"
   }
  ]
 }
