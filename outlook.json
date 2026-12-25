@@ -516,7 +516,8 @@
         "https://rigzone.com/news/wire/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article",
         "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz",
         "https://www.rigzone.com/news/wire/oil_wavers_as_hormuz_flows_hold_steady-24-dec-2026-185405-article/",
-        "https://thedefensepost.com/2026/12/25/us-says-iran-is-lying-about-tankers-hitting-mines-in-strait-of-hormuz/"
+        "https://thedefensepost.com/2026/12/25/us-says-iran-is-lying-about-tankers-hitting-mines-in-strait-of-hormuz/",
+        "https://www.thenationalnews.com/news/mena/2026/12/24/three-indian-sailors-injured-in-attack-on-tanker-off-oman/"
       ],
       "regions": [
         "Middle East",
@@ -1591,6 +1592,22 @@
       "moves": [],
       "source": "The Defense Post; DPA, via A News",
       "url": "https://thedefensepost.com/2026/12/25/us-says-iran-is-lying-about-tankers-hitting-mines-in-strait-of-hormuz/"
+    },
+    {
+      "id": "2026-12-24-tanker-hit-off-oman-indian-crew",
+      "added_utc": "2026-12-25T15:35:00Z",
+      "date": "2026-12-24",
+      "title": "Tanker hit off Oman; two Indian sailors missing",
+      "text": "A projectile hit the tanker Al Tarf at anchor off Shinas, Oman, on 24 Dec: two Indian sailors are missing and three are hurt, India's shipping minister said. A second ship north of Sohar had several casualties, UK maritime agency UKMTO said.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "India",
+        "World"
+      ],
+      "moves": [],
+      "source": "The National; Gulf News",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/24/three-indian-sailors-injured-in-attack-on-tanker-off-oman/"
     },
     {
       "id": "2026-12-24-iran-says-tankers-hit-mines",
