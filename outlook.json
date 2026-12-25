@@ -1,15 +1,15 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-24T13:49:00Z",
-  "next_update_utc": "2026-12-25T01:47:00Z",
+  "updated_utc": "2026-12-25T01:48:00Z",
+  "next_update_utc": "2026-12-25T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
     {
       "label": "US shares (S&P 500)",
-      "value": "7,376",
-      "change": "+0.7% on 23 Dec",
+      "value": "7,431",
+      "change": "+0.7% on 24 Dec",
       "dir": "u",
-      "note": "After the US inflation and growth data. About 6% below its record."
+      "note": "After the US–China trade truce was extended. About 5% below its record."
     },
     {
       "label": "Brent crude oil",
@@ -20,10 +20,10 @@
     },
     {
       "label": "Gold",
-      "value": "≈ $3,620",
-      "change": "+0.6% on 23 Dec",
+      "value": "≈ $3,656",
+      "change": "+1.0% on 24 Dec",
       "dir": "u",
-      "note": "After the US inflation data. 32% below its January record."
+      "note": "Rose in thin holiday trade. About 31% below its January record."
     },
     {
       "label": "US dollar index",
@@ -870,59 +870,6 @@
   ],
   "calendar": [
     [
-      "2026-12-24T18:00:00Z",
-      "USA",
-      "Holiday",
-      "US markets close early for Christmas Eve, then shut on 25 Dec",
-      0,
-      "Trading is thin around Christmas, so prices can jump on small news. Most Western markets are also closed on 25 Dec, and US markets shut again on 1 Jan.",
-      "Christmas Eve 2025: US shares drifted to new records in a quiet, shortened session.",
-      [
-        "If big news hits in thin trading",
-        [
-          [
-            "US500",
-            "x"
-          ],
-          [
-            "US100",
-            "x"
-          ],
-          [
-            "Gold",
-            "x"
-          ],
-          [
-            "US dollar",
-            "x"
-          ]
-        ]
-      ],
-      [
-        "If it stays quiet",
-        [
-          [
-            "US500",
-            "f"
-          ],
-          [
-            "US100",
-            "f"
-          ],
-          [
-            "Gold",
-            "f"
-          ],
-          [
-            "US dollar",
-            "f"
-          ]
-        ]
-      ],
-      0,
-      []
-    ],
-    [
       "2026-12-30T19:00:00Z",
       "USA",
       "Central bank",
@@ -1619,6 +1566,32 @@
     "World"
   ],
   "news": [
+    {
+      "date": "2026-12-24",
+      "title": "US shares rise in short Christmas Eve session",
+      "text": "The S&P 500 rose 0.7% to 7,431 and the Dow 0.9% to 50,539 after the US–China truce extension; Meta, Alphabet and Nvidia gained. Markets are shut on 25 Dec.",
+      "story": "ai-selloff",
+      "regions": [
+        "USA",
+        "World"
+      ],
+      "moves": [
+        [
+          "US500",
+          "u",
+          "+0.7%"
+        ],
+        [
+          "US30",
+          "u",
+          "+0.9%"
+        ]
+      ],
+      "source": "Reuters, via Business Recorder",
+      "url": "https://www.brecorder.com/news/40455269/wall-street-ends-higher-on-christmas-eve-on-trade-optimism",
+      "id": "2026-12-24-us-shares-rise-christmas-eve",
+      "added_utc": "2026-12-25T01:48:00Z"
+    },
     {
       "date": "2026-12-24",
       "title": "US–China trade truce extended to 10 July",
