@@ -519,7 +519,9 @@
         "https://thedefensepost.com/2026/12/25/us-says-iran-is-lying-about-tankers-hitting-mines-in-strait-of-hormuz/",
         "https://www.thenationalnews.com/news/mena/2026/12/24/three-indian-sailors-injured-in-attack-on-tanker-off-oman/",
         "https://gulfnews.com/world/mena/middle-east-war-6-things-uae-residents-need-to-know-this-evening-december-26-1.500796902",
-        "https://www.dawn.com/news/2053297/qatar-slams-iranian-attack-on-lng-tanker"
+        "https://www.dawn.com/news/2053297/qatar-slams-iranian-attack-on-lng-tanker",
+        "https://www.rferl.org/a/iraq-delegation-iran-kuwait-tanker-attack/33928245.html",
+        "https://gulfnews.com/world/mena/iraq-sends-top-delegation-to-iran-over-tanker-attacks-1.500796710"
       ],
       "regions": [
         "Middle East",
@@ -1687,6 +1689,22 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-26-iraq-delegation-tehran-tanker-attacks",
+      "added_utc": "2026-12-26T20:35:00Z",
+      "date": "2026-12-26",
+      "title": "Iraq sends top team to Tehran over tanker attacks",
+      "text": "The attacks on tankers off Basra used 13 drones and cost $700 million, an Iraqi government spokesman said; Iraq has not blamed Iran. Kuwait says a 24 Dec drone attack on a US base there was launched from Iraq.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "India",
+        "World"
+      ],
+      "moves": [],
+      "source": "RFE/RL; Gulf News",
+      "url": "https://www.rferl.org/a/iraq-delegation-iran-kuwait-tanker-attack/33928245.html"
+    },
     {
       "id": "2026-12-26-qatar-un-complaint-lng-carrier",
       "added_utc": "2026-12-26T17:36:00Z",
