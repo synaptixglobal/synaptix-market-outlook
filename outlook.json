@@ -1,7 +1,7 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-26T01:49:00Z",
-  "next_update_utc": "2026-12-26T13:47:00Z",
+  "updated_utc": "2026-12-26T13:48:00Z",
+  "next_update_utc": "2026-12-27T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
     {
@@ -599,7 +599,7 @@
     },
     {
       "id": "ukraine-truce",
-      "status": "New · 16 Dec · updated 25 Dec",
+      "status": "New · 16 Dec · updated 26 Dec",
       "title": "Russia and Ukraine: holiday ceasefires and the war's biggest prisoner swap",
       "summary": "At the G20, Trump announced holiday ceasefires in the Russia–Ukraine war. Russia says it will stop artillery, missile, air and drone attacks across Ukraine for three 48-hour periods: 24–26 Dec, 31 Dec–2 Jan and 6–8 Jan (Orthodox Christmas). The two sides also began the largest prisoner swap of the war on 15 Dec, 3,404 people in total. There is no peace deal: Putin still demands all of the eastern Donbas region, and shorter pauses at Easter and in May this year broke down, with both sides reporting thousands of violations.",
       "chain": [
@@ -678,7 +678,9 @@
         "https://www.timesfreepress.com/news/2026/dec/11/trump-says-putin-agreed-to-2-holiday-ceasefires-with-ukraine-and-finalized-a-prisoner-exchange/",
         "https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120",
         "https://meduza.io/en/feature/2026/12/25/the-christmas-ceasefire-enters-its-second-day-russia-and-ukraine-accuse-each-other-of-violations-but-there-have-been-no-large-scale-strikes",
-        "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+        "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+        "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256",
+        "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
       ],
       "short": "Russia–Ukraine",
       "brief": "Russia says it will pause attacks for three 48-hour holidays (24–26 Dec, 31 Dec–2 Jan, 6–8 Jan), and the war's biggest prisoner swap began on 15 Dec. There is no peace deal."
@@ -1683,6 +1685,22 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-26-kyiv-strike-toll",
+      "added_utc": "2026-12-26T13:48:00Z",
+      "date": "2026-12-26",
+      "title": "Kyiv strike after the pause: one dead, 13 hurt",
+      "text": "The missile attack that came just after the Christmas pause ended hit Kyiv's energy network, killing one person, injuring 13 and cutting water and power in parts of the city. The Kremlin says it has had no concrete proposal to extend the pauses.",
+      "story": "ukraine-truce",
+      "regions": [
+        "Eurozone",
+        "UK",
+        "World"
+      ],
+      "moves": [],
+      "source": "Kyiv Independent; Reuters, via ABC News; Al Jazeera",
+      "url": "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256"
+    },
     {
       "id": "2026-12-25-missiles-on-kyiv-after-pause",
       "added_utc": "2026-12-25T23:35:00Z",
