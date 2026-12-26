@@ -1,7 +1,7 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-25T13:49:00Z",
-  "next_update_utc": "2026-12-26T01:47:00Z",
+  "updated_utc": "2026-12-26T01:49:00Z",
+  "next_update_utc": "2026-12-26T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
     {
@@ -940,7 +940,7 @@
       "War / peace",
       "Russia–Ukraine New Year pause begins (to 2 Jan)",
       0,
-      "The second of three 48-hour holiday pauses. Whether the Christmas pause held will shape how much markets trust this one.",
+      "The second of three 48-hour holiday pauses. The Christmas pause mostly held, with small breaches on both sides, but Russia fired missiles at Kyiv about an hour after it ended. Putin has turned down calls to join the pauses into one ceasefire to 8 Jan.",
       "Earlier pauses this year did not lead to lasting calm.",
       [
         "If both pauses hold",
@@ -1209,6 +1209,59 @@
       []
     ],
     [
+      "2027-01-05T01:00:00Z",
+      "Philippines",
+      "Data",
+      "Philippines inflation (December)",
+      0,
+      "November was 7.4%, down from 7.8%, as petrol and diesel price rises slowed (transport +16.1% over a year). The year's average so far is 5.8%, well above the 2–4% target. The central bank raised its rate to 5.75% on 17 Dec, its fifth rise in a row. Usually published in the first week of the month.",
+      "October's 7.8% followed months of fuel-led rises; petrol was up 32% and diesel 50% over a year in November (Philippine Statistics Authority, via GMA News).",
+      [
+        "If it keeps falling",
+        [
+          [
+            "Philippine peso",
+            "u"
+          ],
+          [
+            "Philippine shares",
+            "u"
+          ],
+          [
+            "Bond yields",
+            "d"
+          ],
+          [
+            "Loan rates",
+            "f"
+          ]
+        ]
+      ],
+      [
+        "If it rises again",
+        [
+          [
+            "Philippine peso",
+            "d"
+          ],
+          [
+            "Bond yields",
+            "u"
+          ],
+          [
+            "Loan rates",
+            "u"
+          ],
+          [
+            "Philippine shares",
+            "d"
+          ]
+        ]
+      ],
+      1,
+      []
+    ],
+    [
       "2027-01-05T21:00:00Z",
       "World",
       "War / peace",
@@ -1262,6 +1315,62 @@
       [
         "Eurozone",
         "UK"
+      ]
+    ],
+    [
+      "2027-01-07T10:00:00Z",
+      "Eurozone",
+      "Data",
+      "Eurozone inflation, first estimate (December)",
+      1,
+      "November was 3.7%, down from 4.0% and below the 3.9% expected; energy prices were still 18.1% higher than a year ago. The ECB raised its deposit rate to 2.75% on 17 Dec, so a lower figure would ease talk of more rises. Eurostat usually publishes in the first week of the month, so the date is approximate.",
+      "Core inflation, without energy and food, was 2.4% in November (Eurostat, via Euronews).",
+      [
+        "If it falls again",
+        [
+          [
+            "Euro",
+            "d"
+          ],
+          [
+            "European bond yields",
+            "d"
+          ],
+          [
+            "European shares",
+            "u"
+          ],
+          [
+            "Gold",
+            "u"
+          ]
+        ]
+      ],
+      [
+        "If it rises",
+        [
+          [
+            "Euro",
+            "u"
+          ],
+          [
+            "European bond yields",
+            "u"
+          ],
+          [
+            "European shares",
+            "d"
+          ],
+          [
+            "Gold",
+            "d"
+          ]
+        ]
+      ],
+      1,
+      [
+        "UK",
+        "World"
       ]
     ],
     [
