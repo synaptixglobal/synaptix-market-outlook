@@ -1,7 +1,7 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-27T01:48:00Z",
-  "next_update_utc": "2026-12-27T13:47:00Z",
+  "updated_utc": "2026-12-27T13:50:00Z",
+  "next_update_utc": "2026-12-28T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
     {
@@ -141,9 +141,9 @@
     },
     {
       "id": "israel-oil",
-      "status": "New · 11 Dec · updated 12 Dec",
+      "status": "New · 11 Dec · updated 27 Dec",
       "title": "Israel's new prime minister and a US vote against the Iran war pull oil down",
-      "summary": "On 10 Dec former army chief Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister, after parliament approved his minority government 58–50. He says the war fronts are still open but sees no urgent need to restart US–Israeli strikes on Iran, which Netanyahu had pushed for. The same day the US House voted 213–208 to stop the Iran war unless Congress approves it; the vote is mostly symbolic and the Senate has not acted. On 11 Dec Brent fell about 5% to around $85, its lowest since August, and is down about 7% this week. Attacks on ships near Hormuz have not stopped, so analysts say markets are pricing the chance of peace, not peace itself.",
+      "summary": "On 10 Dec former army chief Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister, after parliament approved his minority government 58–50. He says the war fronts are still open but sees no urgent need to restart US–Israeli strikes on Iran, which Netanyahu had pushed for. The same day the US House voted 213–208 to stop the Iran war unless Congress approves it; the vote is mostly symbolic and the Senate has not acted. On 11 Dec Brent fell about 5% to around $85, its lowest since August, and is down about 7% this week. Attacks on ships near Hormuz have not stopped, so analysts say markets are pricing the chance of peace, not peace itself. On 26 Dec Israel killed Hezbollah's military chief near Beirut, its first strike on a senior Hezbollah figure since Eisenkot took office; Hezbollah confirmed his death on 27 Dec.",
       "chain": [
         "Less risk of new Israeli or US strikes on Iran",
         "Traders take some of the 'war premium' out of oil prices",
@@ -203,6 +203,7 @@
       ],
       "last": "Since the war began in February, Brent has swung between about $72 and $114 at the daily close (briefly $126 on 30 Apr), rising on each escalation and falling on each peace hope. The June peace plan later fell apart, so falls based on hope alone have not always lasted.",
       "watch": [
+        "Whether Hezbollah hits back after Israel killed its military chief on 26 Dec",
         "Whether ship attacks near Hormuz slow down after the change in Israel",
         "Whether Eisenkot's minority government holds: it depends on outside support, and Netanyahu has vowed to return",
         "Any US Senate move on the Iran war vote (it has rejected similar ones before)",
@@ -228,7 +229,8 @@
         "https://qz.com/house-passes-iran-war-powers-measure-trump-121026",
         "https://www.ajc.com/news/2026/12/asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/",
         "https://abc7news.com/post/gas-prices-oil-briefly-touches-126-highest-price-years/19004912/",
-        "https://www.timesfreepress.com/news/2026/dec/11/wall-street-halts-a-global-sell-off-after-oil-prices-drop-and-ai-stocks-stabilize/"
+        "https://www.timesfreepress.com/news/2026/dec/11/wall-street-halts-a-global-sell-off-after-oil-prices-drop-and-ai-stocks-stabilize/",
+        "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut"
       ],
       "short": "Israel & oil",
       "brief": "Gadi Eisenkot replaced Netanyahu as Israel's prime minister on 10 Dec and sees no urgent need for new strikes on Iran. Oil fell to a four-month low as markets priced in a chance of calm."
@@ -369,7 +371,7 @@
     },
     {
       "id": "hormuz",
-      "status": "Ongoing since 28 Feb 2026 · updated 26 Dec",
+      "status": "Ongoing since 28 Feb 2026 · updated 27 Dec",
       "title": "Iran conflict and the Strait of Hormuz",
       "summary": "Oil fell back on 23 Dec: Brent dropped 3.5% to $90.65, giving back most of the 22 Dec jump, after President Trump said the US has no immediate plan to strike Iran and US crude stocks rose for the sixth time in seven weeks (Bloomberg). Iran's Revolutionary Guards said more tankers caught fire near Hormuz, which has not been confirmed. The attacks are spreading along the UAE and Iraqi coasts. On 22 Dec an LNG tanker was hit by a projectile about 7 nautical miles from Khor Fakkan, on the UAE's east coast outside Hormuz, and a cargo ship was hit nearby; the fire was put out and all crews are safe (UK maritime agency UKMTO). In Iraqi waters a tanker was hit at Basra and a drone struck another, the Trident 9. Iran's Revolutionary Guards also said four tankers caught fire near Hormuz, which has not been confirmed. The same day Iran fired missiles at a US air-defence site at Ali Al Salem air base in Kuwait (Kuwait reported no damage or casualties), its fourth attack on Kuwait since mid-November, and Iran vowed 'painful revenge' after a US strike in southern Iraq that it says killed three Iranians. Brent rose 3.6% to $93.90, its fifth day up in a row and about 13% higher in five days. After meeting Israel's new prime minister Eisenkot on 22 Dec, President Trump said the US has 'no immediate plan at all' for new strikes on Iran and prefers economic pressure. Earlier: on 16–17 Dec Iran struck at least eight tankers in 24 hours, the most in one day since the war began (Reuters), off Fujairah (UAE), near Basra (Iraq) and far offshore, and announced a 'new phase of management' of the Strait. On 16 Dec a tanker sank off Djibouti, near the Red Sea entrance. UKMTO has recorded 93 attacks on ships in the past three months. Iran says it will break the US naval blockade and will 'confront' Kuwait, Bahrain, Saudi Arabia, the UAE and Jordan for helping it. Gulf oil exports are still running at roughly three-quarters or more of pre-war levels, and a 2027 oil surplus is forecast, which had pushed Brent to a four-month low on 15 Dec. Background: the June peace plan fell apart, the US blockades Iran's oil exports, and inside Iran energy shortages bring daily power cuts for homes. US Treasury Secretary Bessent says China is buying 'zero' Iranian oil because of the blockade.",
       "chain": [
@@ -539,9 +541,9 @@
     },
     {
       "id": "houthi-saudi",
-      "status": "Escalating · updated 26 Dec",
+      "status": "Escalating · updated 27 Dec",
       "title": "Houthi attacks on Saudi Arabia and the Red Sea route",
-      "summary": "Yemen's Houthis have hit five Riyadh office towers since November, including the Faisaliah Tower on 6 Dec, and on 9 Dec claimed new strikes in Riyadh, Jeddah and Jizan. In October a strike on Riyadh airport killed 13 people. They declared a blockade on Saudi Red Sea shipping in July and in September took Yemen's western coast overlooking the Bab el-Mandab strait. On 12 Dec Saudi-led forces shot down Houthi drones and missiles aimed at Riyadh, Houthi-run media said Saudi strikes on Saada killed 55 people, and a Houthi attack on the coast guard in Aden killed four. On 13 Dec the Houthis said a Saudi strike killed six children. The Houthis also claimed attacks on Riyadh, Jeddah port, a gas site and the East-West oil pipeline; these have not been confirmed.",
+      "summary": "Yemen's Houthis have hit five Riyadh office towers since November, including the Faisaliah Tower on 6 Dec, and on 9 Dec claimed new strikes in Riyadh, Jeddah and Jizan. In October a strike on Riyadh airport killed 13 people. They declared a blockade on Saudi Red Sea shipping in July and in September took Yemen's western coast overlooking the Bab el-Mandab strait. On 12 Dec Saudi-led forces shot down Houthi drones and missiles aimed at Riyadh, Houthi-run media said Saudi strikes on Saada killed 55 people, and a Houthi attack on the coast guard in Aden killed four. On 13 Dec the Houthis said a Saudi strike killed six children. The Houthis also claimed attacks on Riyadh, Jeddah port, a gas site and the East-West oil pipeline; these have not been confirmed. On 19 and 24 Dec the Houthis claimed hits on Saudi power stations and on refineries in Yanbu and Riyadh; Saudi Arabia said it shot down the missile and drones, and no damage has been confirmed. On 26 Dec debris from an intercepted Houthi missile killed two women and injured 24 people in Riyadh, the first deaths there since October.",
       "chain": [
         "Attacks reach the heart of Riyadh, Saudi Arabia's business centre",
         "Saudi Arabia's Red Sea ports are the main way around Hormuz for its oil",
@@ -575,8 +577,9 @@
       ],
       "last": "From late 2023, Houthi attacks on Red Sea ships forced many vessels to sail around Africa, which cut Suez Canal traffic sharply and raised freight costs for more than a year.",
       "watch": [
-        "Any hit on Saudi oil sites or Red Sea export terminals: this would matter far more than office towers",
-        "Whether Saudi Arabia responds 'firmly', as it has warned",
+        "Any confirmed hit on Saudi oil sites or Red Sea export terminals such as Yanbu: this would matter far more than office towers",
+        "Whether Saudi Arabia responds 'firmly' after the Riyadh deaths",
+        "Saudi shares (Tadawul) and Aramco when markets trade",
         "Ship traffic through Bab el-Mandab and the Suez Canal"
       ],
       "regions": [
@@ -597,10 +600,13 @@
         "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-12-2026",
         "https://abcnews.com/International/wireStory/houthis-saudi-strike-killed-6-children-mideast-news-138883465",
         "https://qz.com/oil-climbs-four-month-lows-houthi-attacks-saudi-121426",
-        "https://gulfnews.com/uae/middle-east-war-5-things-uae-residents-need-to-know-today-3-1.500797224"
+        "https://gulfnews.com/uae/middle-east-war-5-things-uae-residents-need-to-know-today-3-1.500797224",
+        "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites",
+        "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations",
+        "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-066-5104193"
       ],
       "short": "Houthis & Saudi",
-      "brief": "Yemen's Houthis keep striking Saudi cities and threaten Red Sea shipping, and Saudi-led forces strike back. Attacks on Saudi oil sites would add to the oil risk."
+      "brief": "Yemen's Houthis keep firing missiles and drones at Saudi cities and energy sites, and Saudi-led forces strike back. Missile debris killed two in Riyadh on 26 Dec, and Saudi shares fell 0.66% the next day."
     },
     {
       "id": "ukraine-truce",
@@ -1802,6 +1808,89 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-27-tanker-hit-off-jubail",
+      "added_utc": "2026-12-27T13:50:00Z",
+      "date": "2026-12-27",
+      "title": "Tanker hit off Saudi Arabia's Gulf coast",
+      "text": "A projectile hit a tanker's engine room 69 nautical miles north-east of Saudi Arabia's Jubail port, starting a fire; all crew are safe, the UK agency UKMTO said. No one has claimed the attack.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "India",
+        "Pakistan",
+        "Philippines",
+        "World"
+      ],
+      "moves": [],
+      "source": "UKMTO, via The New Arab; The National",
+      "url": "https://www.newarab.com/news/tanker-struck-unknown-projectile-saudi-arabia"
+    },
+    {
+      "id": "2026-12-27-saudi-shares-fall",
+      "added_utc": "2026-12-27T13:50:00Z",
+      "date": "2026-12-27",
+      "title": "Saudi shares fall after weekend attacks",
+      "text": "Saudi Arabia's main index fell 0.66% on Sunday, with 200 shares down and 124 up. Reuters linked the fall to the Saudi–Houthi fighting and the tanker attacks.",
+      "story": "houthi-saudi",
+      "regions": [
+        "Middle East"
+      ],
+      "moves": [
+        [
+          "Saudi shares",
+          "d",
+          "-0.66%"
+        ]
+      ],
+      "source": "Investing.com; Reuters, via Business Upturn",
+      "url": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-066-5104193"
+    },
+    {
+      "id": "2026-12-27-china-industrial-profits-slow",
+      "added_utc": "2026-12-27T13:50:00Z",
+      "date": "2026-12-27",
+      "title": "China factory profit growth slows to 4.9%",
+      "text": "Chinese industrial profits rose 4.9% from a year earlier in November, down from 20.1% in October. Electronics makers' profits doubled this year on AI demand, while car makers' fell 28.5%.",
+      "story": "",
+      "regions": [
+        "China",
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters, via Free Malaysia Today; Xinhua",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/27/china-s-industrial-profit-growth-slows-to-3-month-low-in-november"
+    },
+    {
+      "id": "2026-12-26-israel-kills-hezbollah-military-chief",
+      "added_utc": "2026-12-27T13:50:00Z",
+      "date": "2026-12-26",
+      "title": "Israel kills Hezbollah's military chief near Beirut",
+      "text": "Israel killed Hezbollah chief of staff Mohammad Ali Sharaf (Abu Issa) south of Beirut; Hezbollah confirmed it on 27 Dec. It is the first such strike since Eisenkot took office on 10 Dec, and Lebanon's president called it a dangerous escalation.",
+      "story": "israel-oil",
+      "regions": [
+        "Middle East",
+        "World"
+      ],
+      "moves": [],
+      "source": "Al Jazeera; ABC News",
+      "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut"
+    },
+    {
+      "id": "2026-12-26-iraq-militia-claims-kuwait-attack",
+      "added_utc": "2026-12-27T13:50:00Z",
+      "date": "2026-12-26",
+      "title": "Iraqi militia claims Kuwait drone attack",
+      "text": "Iran-backed Kataib Hezbollah claimed the 24 Dec drone attack on Kuwait and told people living near the US embassy in Baghdad to leave. Iraq raised its forces to the highest level of readiness.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "World"
+      ],
+      "moves": [],
+      "source": "Gulf News; ABC News",
+      "url": "https://gulfnews.com/world/mena/middle-east-war-iran-backed-militia-claims-kuwait-attack-as-yemen-port-hit-1.500796422"
+    },
     {
       "id": "2026-12-26-houthi-missile-debris-kills-two-riyadh",
       "added_utc": "2026-12-27T08:35:00Z",
