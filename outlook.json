@@ -1,7 +1,7 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-26T13:48:00Z",
-  "next_update_utc": "2026-12-27T01:47:00Z",
+  "updated_utc": "2026-12-27T01:48:00Z",
+  "next_update_utc": "2026-12-27T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
     {
@@ -1215,6 +1215,63 @@
       []
     ],
     [
+      "2027-01-04T15:00:00Z",
+      "USA",
+      "Data",
+      "US factory survey (ISM manufacturing, December)",
+      0,
+      "November was 55.4, the 11th month in a row above 50, with new orders up to 56.9. The prices index fell to 70.2 from 75.2, so factory cost pressure eased a little. A strong figure adds to the case for another Fed rise on 27 Jan. ISM publishes on the first working day of the month.",
+      "October was 55.5 (ISM report of 1 Dec, via Textile World).",
+      [
+        "If it stays strong with high prices",
+        [
+          [
+            "US dollar",
+            "u"
+          ],
+          [
+            "US bond yields",
+            "u"
+          ],
+          [
+            "Gold",
+            "d"
+          ],
+          [
+            "US100",
+            "d"
+          ]
+        ]
+      ],
+      [
+        "If it slows sharply",
+        [
+          [
+            "US dollar",
+            "d"
+          ],
+          [
+            "US bond yields",
+            "d"
+          ],
+          [
+            "Gold",
+            "u"
+          ],
+          [
+            "Copper",
+            "d"
+          ]
+        ]
+      ],
+      0,
+      [
+        "India",
+        "Middle East",
+        "Brazil"
+      ]
+    ],
+    [
       "2027-01-05T01:00:00Z",
       "Philippines",
       "Data",
@@ -1434,6 +1491,61 @@
         "India",
         "Middle East",
         "Brazil"
+      ]
+    ],
+    [
+      "2027-01-09T01:30:00Z",
+      "China",
+      "Data",
+      "China consumer and factory prices (December)",
+      0,
+      "Consumer prices rose 0.6% over a year in November and fell 0.2% in the month; food was 3.7% cheaper while transport fuel was 21.2% dearer. Core prices, without food and energy, rose 0.8%. Weak prices point to soft demand at home and keep pressure on Beijing for more support. The date is approximate.",
+      "China's statistics bureau published November's figures on 9 Dec (National Bureau of Statistics).",
+      [
+        "If prices pick up",
+        [
+          [
+            "Hang Seng",
+            "u"
+          ],
+          [
+            "Chinese yuan",
+            "u"
+          ],
+          [
+            "Copper",
+            "u"
+          ],
+          [
+            "Crude oil",
+            "u"
+          ]
+        ]
+      ],
+      [
+        "If prices fall again",
+        [
+          [
+            "Hang Seng",
+            "d"
+          ],
+          [
+            "Chinese yuan",
+            "d"
+          ],
+          [
+            "Copper",
+            "d"
+          ],
+          [
+            "Iron ore",
+            "d"
+          ]
+        ]
+      ],
+      1,
+      [
+        "World"
       ]
     ]
   ],
