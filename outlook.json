@@ -1809,6 +1809,39 @@
   ],
   "news": [
     {
+      "id": "2026-12-27-houthis-hit-jeddah-power-station",
+      "added_utc": "2026-12-27T17:36:00Z",
+      "date": "2026-12-27",
+      "title": "Houthis hit a Jeddah power station",
+      "text": "A Houthi attack damaged an electricity transformer at a power transmission station in Jeddah, the Saudi-led coalition said, and its spokesman vowed a 'firm response'. No power cuts have been reported.",
+      "story": "houthi-saudi",
+      "regions": [
+        "Middle East",
+        "World"
+      ],
+      "moves": [],
+      "source": "Arab News; Gulf News",
+      "url": "https://www.arabnews.com/saudi-arabia/houthis-target-power-substation-in-jeddah-coalition-says-3017944"
+    },
+    {
+      "id": "2026-12-27-iran-says-two-more-tankers-hit-mines",
+      "added_utc": "2026-12-27T17:36:00Z",
+      "date": "2026-12-27",
+      "title": "Iran says two more tankers hit mines",
+      "text": "Iran's navy said two oil tankers caught fire after hitting sea mines east of the Strait of Hormuz, saying they had entered a banned zone. No one else has confirmed it.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "India",
+        "Pakistan",
+        "Philippines",
+        "World"
+      ],
+      "moves": [],
+      "source": "Gulf News; Al Jazeera",
+      "url": "https://gulfnews.com/world/mena/middle-east-war-10-key-updates-for-uae-residents-this-evening-december-27-1.500797551"
+    },
+    {
       "id": "2026-12-27-tanker-hit-off-jubail",
       "added_utc": "2026-12-27T13:50:00Z",
       "date": "2026-12-27",
