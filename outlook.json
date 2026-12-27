@@ -539,7 +539,7 @@
     },
     {
       "id": "houthi-saudi",
-      "status": "Escalating · updated 13 Dec",
+      "status": "Escalating · updated 26 Dec",
       "title": "Houthi attacks on Saudi Arabia and the Red Sea route",
       "summary": "Yemen's Houthis have hit five Riyadh office towers since November, including the Faisaliah Tower on 6 Dec, and on 9 Dec claimed new strikes in Riyadh, Jeddah and Jizan. In October a strike on Riyadh airport killed 13 people. They declared a blockade on Saudi Red Sea shipping in July and in September took Yemen's western coast overlooking the Bab el-Mandab strait. On 12 Dec Saudi-led forces shot down Houthi drones and missiles aimed at Riyadh, Houthi-run media said Saudi strikes on Saada killed 55 people, and a Houthi attack on the coast guard in Aden killed four. On 13 Dec the Houthis said a Saudi strike killed six children. The Houthis also claimed attacks on Riyadh, Jeddah port, a gas site and the East-West oil pipeline; these have not been confirmed.",
       "chain": [
@@ -596,7 +596,8 @@
         "https://investinglive.com/news/investinglive-asia-pacific-market-news-gulf-strikes-truce-doubts/",
         "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-12-2026",
         "https://abcnews.com/International/wireStory/houthis-saudi-strike-killed-6-children-mideast-news-138883465",
-        "https://qz.com/oil-climbs-four-month-lows-houthi-attacks-saudi-121426"
+        "https://qz.com/oil-climbs-four-month-lows-houthi-attacks-saudi-121426",
+        "https://gulfnews.com/uae/middle-east-war-5-things-uae-residents-need-to-know-today-3-1.500797224"
       ],
       "short": "Houthis & Saudi",
       "brief": "Yemen's Houthis keep striking Saudi cities and threaten Red Sea shipping, and Saudi-led forces strike back. Attacks on Saudi oil sites would add to the oil risk."
@@ -1801,6 +1802,26 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-26-houthi-missile-debris-kills-two-riyadh",
+      "added_utc": "2026-12-27T08:35:00Z",
+      "date": "2026-12-26",
+      "title": "Houthi missile debris kills two in Riyadh",
+      "text": "Debris from an intercepted Houthi cruise missile killed two women and injured 24 people in Riyadh, the first deaths there from such attacks since October, AP reported. The UAE condemned the attack.",
+      "story": "houthi-saudi",
+      "regions": [
+        "Middle East",
+        "India",
+        "Pakistan",
+        "Kenya",
+        "South Africa",
+        "Eurozone",
+        "World"
+      ],
+      "moves": [],
+      "source": "AP, via Gulf News",
+      "url": "https://gulfnews.com/uae/middle-east-war-5-things-uae-residents-need-to-know-today-3-1.500797224"
+    },
     {
       "id": "2026-12-26-iraq-delegation-tehran-tanker-attacks",
       "added_utc": "2026-12-26T20:35:00Z",
