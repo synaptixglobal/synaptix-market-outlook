@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-28T03:35:00Z",
+  "updated_utc": "2026-12-28T04:35:00Z",
   "next_update_utc": "2026-12-28T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -20,10 +20,10 @@
     },
     {
       "label": "Gold",
-      "value": "≈ $3,656",
-      "change": "+1.0% on 24 Dec",
-      "dir": "u",
-      "note": "Rose in thin holiday trade. About 31% below its January record."
+      "value": "≈ $3,602",
+      "change": "-1.0% early on 28 Dec",
+      "dir": "d",
+      "note": "A firm dollar and bets on a January Fed rate rise weighed. About 32% below its January record."
     },
     {
       "label": "US dollar index",
@@ -1812,6 +1812,29 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-28-gold-falls-on-fed-bets",
+      "added_utc": "2026-12-28T04:35:00Z",
+      "date": "2026-12-28",
+      "title": "Gold falls 1% on Fed rate-rise bets",
+      "text": "Spot gold fell 1% to $3,602 an ounce early Monday as a firm dollar and bets on a January Fed rate rise (about an 85% chance, says CME FedWatch) weighed in thin holiday trade. Fed minutes are due on Wednesday.",
+      "story": "rates",
+      "regions": [
+        "India",
+        "Middle East",
+        "Pakistan",
+        "World"
+      ],
+      "moves": [
+        [
+          "Gold",
+          "d",
+          "-1.0%"
+        ]
+      ],
+      "source": "Reuters, via Business Recorder",
+      "url": "https://www.brecorder.com/news/40455588/gold-slips-as-firm-dollar-fed-rate-hike-bets-weigh"
+    },
     {
       "id": "2026-12-28-tech-futures-dip-on-chip-law",
       "added_utc": "2026-12-28T03:35:00Z",
