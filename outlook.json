@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-28T21:36:00Z",
+  "updated_utc": "2026-12-28T23:35:00Z",
   "next_update_utc": "2026-12-29T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -2086,6 +2086,20 @@
       ],
       "source": "Investing.com; Middle East Eye",
       "url": "https://www.investing.com/news/commodities-news/oil-slips-below-90-as-iran-rules-out-talks-hormuz-attacks-persist-5104226"
+    },
+    {
+      "id": "2026-12-27-taiz-market-strike-kills-18",
+      "added_utc": "2026-12-28T23:35:00Z",
+      "date": "2026-12-27",
+      "title": "Strike on a Yemen market kills at least 18",
+      "text": "At least 18 people were killed when a strike hit the Mafraq Sharab market in Yemen's Taiz province on Sunday. Yemen's government blamed a Houthi ballistic missile; Houthi TV called it a Saudi strike. Saudi Arabia did not comment at first.",
+      "story": "houthi-saudi",
+      "regions": [
+        "Middle East"
+      ],
+      "moves": [],
+      "source": "The National",
+      "url": "https://www.thenationalnews.com/news/gulf/2026/12/28/houthis-and-yemen-government-forces-trade-blame-over-deadly-market-strike/"
     },
     {
       "id": "2026-12-27-hormuz-traffic-quarter-of-normal",
