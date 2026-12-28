@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-28T11:35:00Z",
+  "updated_utc": "2026-12-28T12:35:00Z",
   "next_update_utc": "2026-12-28T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -13,23 +13,23 @@
     },
     {
       "label": "Brent crude oil",
-      "value": "$89.98",
-      "change": "-0.9% early on 28 Dec",
-      "dir": "d",
-      "note": "Fell in the first trade after Christmas despite weekend tanker attacks off Saudi Arabia. Briefly $126 on 30 Apr."
+      "value": "$91.01",
+      "change": "+0.2% midday 28 Dec",
+      "dir": "f",
+      "note": "Barely moved after the weekend tanker attacks and the US strike on Cuba, which buys oil rather than sells it. Briefly $126 on 30 Apr."
     },
     {
       "label": "Gold",
-      "value": "≈ $3,602",
-      "change": "-1.0% early on 28 Dec",
+      "value": "≈ $3,601",
+      "change": "-1.1% midday 28 Dec",
       "dir": "d",
       "note": "A firm dollar and bets on a January Fed rate rise weighed. About 32% below its January record."
     },
     {
       "label": "US dollar index",
-      "value": "≈ 106.1",
-      "change": "Steady early on 28 Dec",
-      "dir": "f",
+      "value": "≈ 106.4",
+      "change": "+0.2% midday 28 Dec",
+      "dir": "u",
       "note": "Firm inflation kept bets on another Fed rise alive. Up about 8% in 2026."
     },
     {
@@ -1812,6 +1812,47 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-28-futures-slide-after-cuba-strike",
+      "added_utc": "2026-12-28T12:35:00Z",
+      "date": "2026-12-28",
+      "title": "US futures slide after the Cuba strike",
+      "text": "By midday, Nasdaq-100 futures were down almost 1% and S&P 500 futures 0.5% as the Cuba strike and the chip law weighed. The dollar rose 0.2% to 106.37 and gold fell 1.1% to $3,601. Brent was up 0.2% at $91.01 after dipping below $90 early: Cuba buys oil, so supply is barely affected.",
+      "story": "",
+      "regions": [
+        "USA",
+        "World"
+      ],
+      "moves": [
+        [
+          "US100",
+          "d",
+          "≈ -1%"
+        ],
+        [
+          "US500",
+          "d",
+          "-0.5%"
+        ],
+        [
+          "US dollar",
+          "u",
+          "+0.2%"
+        ],
+        [
+          "Gold",
+          "d",
+          "-1.1%"
+        ],
+        [
+          "Oil",
+          "f",
+          "+0.2%"
+        ]
+      ],
+      "source": "The National",
+      "url": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/"
+    },
     {
       "id": "2026-12-28-us-strikes-cuba-drone-sites",
       "added_utc": "2026-12-28T11:35:00Z",
