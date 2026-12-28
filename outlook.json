@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-28T13:48:00Z",
+  "updated_utc": "2026-12-28T14:34:00Z",
   "next_update_utc": "2026-12-29T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -1816,6 +1816,32 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-28-chip-and-cruise-shares-slide-premarket",
+      "added_utc": "2026-12-28T14:34:00Z",
+      "date": "2026-12-28",
+      "title": "Chip and cruise shares slide before the open",
+      "text": "Before Wall Street opened, Nvidia was down 2%, Micron 3.2% and cruise lines more than 3% after the Havana strike, while US rare-earth miners rose (MP Materials +4%).",
+      "story": "ai-selloff",
+      "regions": [
+        "USA",
+        "World"
+      ],
+      "moves": [
+        [
+          "US100",
+          "d",
+          "-0.99%"
+        ],
+        [
+          "US500",
+          "d",
+          "-0.6%"
+        ]
+      ],
+      "source": "Reuters, via Kitco",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-28/wall-st-set-lower-open-china-ai-chip-bill-cuba-strikes-rattle"
+    },
     {
       "id": "2026-12-28-china-russia-condemn-cuba-strike",
       "added_utc": "2026-12-28T13:48:00Z",
