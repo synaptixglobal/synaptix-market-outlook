@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-28T05:35:00Z",
+  "updated_utc": "2026-12-28T06:35:00Z",
   "next_update_utc": "2026-12-28T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -1892,6 +1892,21 @@
       ],
       "source": "Investing.com; Middle East Eye",
       "url": "https://www.investing.com/news/commodities-news/oil-slips-below-90-as-iran-rules-out-talks-hormuz-attacks-persist-5104226"
+    },
+    {
+      "id": "2026-12-27-iran-says-it-downed-us-drone",
+      "added_utc": "2026-12-28T06:35:00Z",
+      "date": "2026-12-27",
+      "title": "Iran says it downed a US drone",
+      "text": "Iran's army said it took control of a US MQM-170 drone with electronic jamming and shot it down south of Qeshm Island, west of the Strait. The US has not commented.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "World"
+      ],
+      "moves": [],
+      "source": "Anadolu, via A News; Mehr",
+      "url": "https://www.anews.com.tr/middle-east/2026/12/28/iranian-army-says-it-downed-us-drone-near-strait-of-hormuz"
     },
     {
       "id": "2026-12-27-us-offered-iran-direct-talks",
