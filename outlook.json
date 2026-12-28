@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-28T08:34:00Z",
+  "updated_utc": "2026-12-28T11:35:00Z",
   "next_update_utc": "2026-12-28T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -1813,6 +1813,39 @@
   ],
   "news": [
     {
+      "id": "2026-12-28-us-strikes-cuba-drone-sites",
+      "added_utc": "2026-12-28T11:35:00Z",
+      "date": "2026-12-28",
+      "title": "US strikes Cuba's drone and missile sites",
+      "text": "Trump said the US dropped 32 precision bombs on military sites and a naval shipyard in Havana to stop Cuba's attack-drone and missile programme; US F-35s hit the shipyard, Defense Secretary Hegseth said. Cuba vowed to resist, Iran and Russia condemned the strike, and some US lawmakers say Congress should have approved it.",
+      "story": "",
+      "regions": [
+        "USA",
+        "Brazil",
+        "World"
+      ],
+      "moves": [],
+      "source": "ABC News; CNBC",
+      "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
+    },
+    {
+      "id": "2026-12-28-iran-sets-conditions-for-us-talks",
+      "added_utc": "2026-12-28T11:35:00Z",
+      "date": "2026-12-28",
+      "title": "Iran sets conditions for any US talks",
+      "text": "Iran's foreign ministry spokesman Baghaei said there will be no talks with the US unless sanctions are lifted, the US naval blockade ends and the war ends on all fronts. He said the US wants direct talks but will not discuss the blockade or sanctions.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "India",
+        "Pakistan",
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters, via Deccan Herald; Khaleej Times",
+      "url": "https://www.deccanherald.com/world/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-4269991"
+    },
+    {
       "id": "2026-12-28-iran-says-three-more-tankers-hit-mines",
       "added_utc": "2026-12-28T08:34:00Z",
       "date": "2026-12-28",
@@ -1910,6 +1943,24 @@
       ],
       "source": "Investing.com; Middle East Eye",
       "url": "https://www.investing.com/news/commodities-news/oil-slips-below-90-as-iran-rules-out-talks-hormuz-attacks-persist-5104226"
+    },
+    {
+      "id": "2026-12-27-hormuz-traffic-quarter-of-normal",
+      "added_utc": "2026-12-28T11:35:00Z",
+      "date": "2026-12-27",
+      "title": "Hormuz traffic at about a quarter of normal",
+      "text": "US forces helped 105 ships through the Strait on 24–26 Dec, about 35 a day against about 138 before the war, and about 310 ships sat idle on 27 Dec.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "India",
+        "Pakistan",
+        "Philippines",
+        "World"
+      ],
+      "moves": [],
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/world/mena/usisrael-iran-war-10-things-uae-residents-need-to-know-today-dec-28-2026-1.500798058"
     },
     {
       "id": "2026-12-27-iran-says-it-downed-us-drone",
