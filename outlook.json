@@ -1,15 +1,15 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-28T20:35:00Z",
+  "updated_utc": "2026-12-28T21:36:00Z",
   "next_update_utc": "2026-12-29T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
     {
       "label": "US shares (S&P 500)",
-      "value": "7,431",
-      "change": "+0.7% on 24 Dec",
-      "dir": "u",
-      "note": "After the US–China trade truce was extended. About 5% below its record."
+      "value": "7,419",
+      "change": "-0.16% on 28 Dec",
+      "dir": "d",
+      "note": "Chip worries after the export bill and the US strike on Cuba weighed. About 5% below its record."
     },
     {
       "label": "Brent crude oil",
@@ -1816,6 +1816,37 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-28-us-shares-close-slightly-lower",
+      "added_utc": "2026-12-28T21:36:00Z",
+      "date": "2026-12-28",
+      "title": "US shares close slightly lower",
+      "text": "The S&P 500 closed 0.16% lower at 7,418.97, the Dow 0.11% lower and the Nasdaq 0.38% lower. Chip shares cut their early losses but still weighed as the chip export bill heads into law, and the US strike on Cuba also unsettled markets. Moderna fell almost 8%.",
+      "story": "ai-selloff",
+      "regions": [
+        "USA",
+        "World"
+      ],
+      "moves": [
+        [
+          "US500",
+          "d",
+          "-0.16%"
+        ],
+        [
+          "US100",
+          "d",
+          "Nasdaq -0.38%"
+        ],
+        [
+          "US30",
+          "d",
+          "-0.11%"
+        ]
+      ],
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+    },
     {
       "id": "2026-12-28-oil-turns-lower-us-trade",
       "added_utc": "2026-12-28T20:35:00Z",
