@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-28T06:35:00Z",
+  "updated_utc": "2026-12-28T08:34:00Z",
   "next_update_utc": "2026-12-28T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -1812,6 +1812,24 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-28-iran-says-three-more-tankers-hit-mines",
+      "added_utc": "2026-12-28T08:34:00Z",
+      "date": "2026-12-28",
+      "title": "Iran says three more tankers hit mines",
+      "text": "Iran's army said three more tankers caught fire after hitting sea mines east of the Strait overnight, without naming the ships. No one else has confirmed it; UKMTO has reported no new attack today so far.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "India",
+        "Pakistan",
+        "Philippines",
+        "World"
+      ],
+      "moves": [],
+      "source": "Anadolu, via The Express Tribune; ANI",
+      "url": "https://tribune.com.pk/story/2647794/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz"
+    },
     {
       "id": "2026-12-28-gold-falls-on-fed-bets",
       "added_utc": "2026-12-28T04:35:00Z",
