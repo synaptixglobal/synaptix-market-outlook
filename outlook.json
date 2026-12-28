@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-28T01:49:00Z",
+  "updated_utc": "2026-12-28T03:35:00Z",
   "next_update_utc": "2026-12-28T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -27,9 +27,9 @@
     },
     {
       "label": "US dollar index",
-      "value": "≈ 106.4",
-      "change": "+0.2% on 23 Dec",
-      "dir": "u",
+      "value": "≈ 106.1",
+      "change": "Steady early on 28 Dec",
+      "dir": "f",
       "note": "Firm inflation kept bets on another Fed rise alive. Up about 8% in 2026."
     },
     {
@@ -237,7 +237,7 @@
     },
     {
       "id": "ai-selloff",
-      "status": "Updated 23 Dec · S&P 500 up 0.7%",
+      "status": "Updated 28 Dec · chip bill to become law",
       "title": "US shares out of their 'correction', but chip curbs and an Nvidia downgrade end a four-day rally",
       "summary": "On 23 Dec the S&P 500 rose 0.7% to about 7,376 as US inflation came in close to forecasts. The four-day rally ended on 22 Dec: the S&P 500 fell 0.4% to 7,318.07 (about 6% below its 6 Oct record of 7,818.93) and the Nasdaq 1.1% to 24,745.98, while the Dow was flat at 49,781. Tech shares fell 2.1% after S&P Global cut Nvidia's credit rating one step to AA- with a negative outlook, citing possible export-control violations and investigations; Nvidia fell about 4% during the day. Most shares still rose, and energy gained 1.5% with oil. US consumer confidence dropped to 92.2 in December from 102.4, well below forecasts. On 21 Dec the S&P 500 had gained 0.7% to 7,349.16 for a fourth day up, which took it out of 'correction' (10% or more below a record). Last week the S&P 500 rose 3.3% and the Nasdaq 5.5%, and the VIX 'fear gauge' fell to its lowest since 4 Nov. The big day was 17 Dec: the S&P 500 jumped 3.2%, its second-best day of 2026, as chip shares rose 8.7% (Nvidia about +12%) on bets of more US chip sales to China, while senators questioned Commerce Secretary Lutnick about Nvidia chips smuggled into China. Warnings remain. The 10-year US bond yield closed above 5% on 21 Dec (5.02%) for the first time since 8 Dec. Congress passed a bill to tighten AI chip exports to China (the Senate unanimously on 20 Dec, the House 331–0 on 21 Dec); it puts Nvidia's newest Blackwell chips in a 'restricted' group and older H200 chips in a 'covered' group, and now goes to President Trump. And Micron fell 6.2% on 18 Dec even though its sales more than quadrupled to a record $63.6 billion, after warning about US export controls, weak China demand and stricter data-centre rules; chip shares stalled that day. How it started: on 10 Dec the S&P 500 fell 2.9% after Nscale, an Nvidia-backed builder, paused a big AI data-centre campus over funding, a day after the Fed raised rates and signalled two more rises in 2027. By 14 Dec the S&P 500 and the Dow were more than 10% below their records, and the low came on 15 Dec. Safe-haven money went to the US dollar, not gold.",
       "chain": [
@@ -339,7 +339,7 @@
         "Whether chip shares hold up after Micron's warning about export rules and China",
         "The 10-year US yield is above 5%: if it stays there, borrowing for homes and data centres gets dearer",
         "Whether the drop in consumer confidence (92.2 in December) shows up in holiday spending",
-        "Whether President Trump signs the chip export bill Congress passed on 21 Dec (tighter limits on Nvidia chips for China)",
+        "How China answers the chip export law Trump let pass unsigned on 27 Dec (tighter limits on Nvidia chips and on Dutch and Japanese chip tools)",
         "New York Fed's John Williams said on 18 Dec that changing inflation drivers call for tighter policy"
       ],
       "regions": [
@@ -364,7 +364,9 @@
         "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
         "https://english.news.cn/northamerica/20261223/61ca983e9d3845b9bd493ece4668c210/c.html",
         "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html",
-        "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"
+        "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23",
+        "https://www.thedailystar.net/news/world/news/trump-will-not-sign-china-ai-chip-bill-will-let-it-become-law-4371581",
+        "https://www.freemalaysiatoday.com/category/business/2026/12/28/stocks-hesitant-as-us-bill-to-curb-china-s-chip-access-casts-shadow"
       ],
       "short": "US & AI shares",
       "brief": "US shares fell into a 'correction' in mid-December on fears about AI data-centre funding, then bounced back. New chip-export curbs and Nvidia's credit-rating cut keep tech shares nervous."
@@ -700,7 +702,7 @@
     },
     {
       "id": "tariffs",
-      "status": "Proposed 25 Nov 2026 · updated 24 Dec",
+      "status": "Proposed 25 Nov 2026 · updated 28 Dec",
       "title": "New US tariffs on 16 countries, including China and India",
       "summary": "The US plans new tariffs to replace the ones the Supreme Court struck down. China faces 20% on top of the existing 25%. India agreed a deal on 14 Dec that sets its rate at 17% (see the story above). Vietnam, which faced 20% or 35%, also agreed a pact on 14 Dec: it will drop tariffs on nearly all US goods, but the US rate on Vietnam has not been published. The EU, Japan, Korea, Taiwan, Switzerland and several Southeast Asian countries are also on the list. Meanwhile the EU approved signing its free trade agreement with India on 9 Dec, and the US House voted to ban Chinese cars until at least 2042. On 10 Dec Trump said the US–China trade truce, due to end on 10 Jan, will be extended, and that China is 'going to buy a lot more soybeans'. He hosted Xi for talks and a private dinner on 15 Dec as the G20 closed, their fourth meeting this year, but no truce extension was announced. China's state media said Trump is willing to export more chips to China; Washington has not confirmed this. At the summit Xi criticised protectionism, while Trump defended tariffs. On 21 Dec Congress sent President Trump a bill that tightens exports of advanced AI chips to China (Senate unanimous, House 331–0), after hearings on Nvidia chips smuggled into China. On 23 Dec the US Treasury and trade office extended the US–China truce by six months, to 10 July, and China confirmed it the next day.",
       "chain": [
@@ -769,7 +771,7 @@
         "Whether the US–China truce holds until its new end date of 10 July",
         "Final signing of the India deal, and details of the Vietnam deal",
         "Public hearing on 25 Jan 2027, after which tariffs could start",
-        "Whether Trump signs the chip export bill, and how China responds"
+        "How China responds to the chip export law Trump let pass unsigned on 27 Dec"
       ],
       "sources": [
         "https://www.thenationalnews.com/news/us/2026/11/25/us-proposes-tariffs-on-trade-partners-including-china-india-and-eu/",
@@ -1811,6 +1813,39 @@
   ],
   "news": [
     {
+      "id": "2026-12-28-tech-futures-dip-on-chip-law",
+      "added_utc": "2026-12-28T03:35:00Z",
+      "date": "2026-12-28",
+      "title": "Tech futures dip as markets reopen",
+      "text": "Nasdaq futures fell 0.56% and S&P 500 futures 0.3% in early Monday trade, and South Korea's Kospi dropped over 1%, as the chip law clouded US–China ties. The dollar index held at 106.11, near a 21-month high.",
+      "story": "ai-selloff",
+      "regions": [
+        "USA",
+        "China",
+        "Japan",
+        "World"
+      ],
+      "moves": [
+        [
+          "US100",
+          "d",
+          "-0.56%"
+        ],
+        [
+          "US500",
+          "d",
+          "-0.3%"
+        ],
+        [
+          "US dollar",
+          "f",
+          "106.11"
+        ]
+      ],
+      "source": "Reuters, via Free Malaysia Today",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/28/stocks-hesitant-as-us-bill-to-curb-china-s-chip-access-casts-shadow"
+    },
+    {
       "id": "2026-12-28-brent-slips-below-90-on-reopen",
       "added_utc": "2026-12-28T01:49:00Z",
       "date": "2026-12-28",
@@ -1834,6 +1869,23 @@
       ],
       "source": "Investing.com; Middle East Eye",
       "url": "https://www.investing.com/news/commodities-news/oil-slips-below-90-as-iran-rules-out-talks-hormuz-attacks-persist-5104226"
+    },
+    {
+      "id": "2026-12-27-trump-lets-chip-bill-become-law",
+      "added_utc": "2026-12-28T03:35:00Z",
+      "date": "2026-12-27",
+      "title": "Trump lets China chip bill become law unsigned",
+      "text": "Trump said he will not sign the AI chip export bill, calling it 'misguided', but will let it become law. It tightens limits on Nvidia chips for China and on Dutch and Japanese chip-tool sales there; China has vowed 'resolute countermeasures'.",
+      "story": "ai-selloff",
+      "regions": [
+        "USA",
+        "China",
+        "Japan",
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters, via The Daily Star; NBC News",
+      "url": "https://www.thedailystar.net/news/world/news/trump-will-not-sign-china-ai-chip-bill-will-let-it-become-law-4371581"
     },
     {
       "id": "2026-12-27-second-tanker-hit-off-khasab",
