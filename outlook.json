@@ -1,7 +1,7 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-28T12:35:00Z",
-  "next_update_utc": "2026-12-28T13:47:00Z",
+  "updated_utc": "2026-12-28T13:48:00Z",
+  "next_update_utc": "2026-12-29T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
     {
@@ -13,10 +13,10 @@
     },
     {
       "label": "Brent crude oil",
-      "value": "$91.01",
-      "change": "+0.2% midday 28 Dec",
+      "value": "$90.63",
+      "change": "-0.2% on 28 Dec (11:09 GMT)",
       "dir": "f",
-      "note": "Barely moved after the weekend tanker attacks and the US strike on Cuba, which buys oil rather than sells it. Briefly $126 on 30 Apr."
+      "note": "Swung about $1 either side of Thursday's close after the US strike on Cuba, which buys oil rather than sells it. Briefly $126 on 30 Apr."
     },
     {
       "label": "Gold",
@@ -375,7 +375,7 @@
       "id": "hormuz",
       "status": "Ongoing since 28 Feb 2026 · updated 28 Dec",
       "title": "Iran conflict and the Strait of Hormuz",
-      "summary": "Oil fell back on 23 Dec: Brent dropped 3.5% to $90.65, giving back most of the 22 Dec jump, after President Trump said the US has no immediate plan to strike Iran and US crude stocks rose for the sixth time in seven weeks (Bloomberg). Iran's Revolutionary Guards said more tankers caught fire near Hormuz, which has not been confirmed. The attacks are spreading along the UAE and Iraqi coasts. On 22 Dec an LNG tanker was hit by a projectile about 7 nautical miles from Khor Fakkan, on the UAE's east coast outside Hormuz, and a cargo ship was hit nearby; the fire was put out and all crews are safe (UK maritime agency UKMTO). In Iraqi waters a tanker was hit at Basra and a drone struck another, the Trident 9. Iran's Revolutionary Guards also said four tankers caught fire near Hormuz, which has not been confirmed. The same day Iran fired missiles at a US air-defence site at Ali Al Salem air base in Kuwait (Kuwait reported no damage or casualties), its fourth attack on Kuwait since mid-November, and Iran vowed 'painful revenge' after a US strike in southern Iraq that it says killed three Iranians. Brent rose 3.6% to $93.90, its fifth day up in a row and about 13% higher in five days. After meeting Israel's new prime minister Eisenkot on 22 Dec, President Trump said the US has 'no immediate plan at all' for new strikes on Iran and prefers economic pressure. Earlier: on 16–17 Dec Iran struck at least eight tankers in 24 hours, the most in one day since the war began (Reuters), off Fujairah (UAE), near Basra (Iraq) and far offshore, and announced a 'new phase of management' of the Strait. On 16 Dec a tanker sank off Djibouti, near the Red Sea entrance. UKMTO has recorded 93 attacks on ships in the past three months. Iran says it will break the US naval blockade and will 'confront' Kuwait, Bahrain, Saudi Arabia, the UAE and Jordan for helping it. Gulf oil exports are still running at roughly three-quarters or more of pre-war levels, and a 2027 oil surplus is forecast, which had pushed Brent to a four-month low on 15 Dec. Background: the June peace plan fell apart, the US blockades Iran's oil exports, and inside Iran energy shortages bring daily power cuts for homes. US Treasury Secretary Bessent says China is buying 'zero' Iranian oil because of the blockade.",
+      "summary": "Oil fell back on 23 Dec: Brent dropped 3.5% to $90.65, giving back most of the 22 Dec jump, after President Trump said the US has no immediate plan to strike Iran and US crude stocks rose for the sixth time in seven weeks (Bloomberg). Iran's Revolutionary Guards said more tankers caught fire near Hormuz, which has not been confirmed. The attacks are spreading along the UAE and Iraqi coasts. On 22 Dec an LNG tanker was hit by a projectile about 7 nautical miles from Khor Fakkan, on the UAE's east coast outside Hormuz, and a cargo ship was hit nearby; the fire was put out and all crews are safe (UK maritime agency UKMTO). In Iraqi waters a tanker was hit at Basra and a drone struck another, the Trident 9. Iran's Revolutionary Guards also said four tankers caught fire near Hormuz, which has not been confirmed. The same day Iran fired missiles at a US air-defence site at Ali Al Salem air base in Kuwait (Kuwait reported no damage or casualties), its fourth attack on Kuwait since mid-November, and Iran vowed 'painful revenge' after a US strike in southern Iraq that it says killed three Iranians. Brent rose 3.6% to $93.90, its fifth day up in a row and about 13% higher in five days. After meeting Israel's new prime minister Eisenkot on 22 Dec, President Trump said the US has 'no immediate plan at all' for new strikes on Iran and prefers economic pressure. Earlier: on 16–17 Dec Iran struck at least eight tankers in 24 hours, the most in one day since the war began (Reuters), off Fujairah (UAE), near Basra (Iraq) and far offshore, and announced a 'new phase of management' of the Strait. On 16 Dec a tanker sank off Djibouti, near the Red Sea entrance. UKMTO has recorded 93 attacks on ships in the past three months. Iran says it will break the US naval blockade and will 'confront' Kuwait, Bahrain, Saudi Arabia, the UAE and Jordan for helping it. Gulf oil exports are still running at roughly three-quarters or more of pre-war levels, and a 2027 oil surplus is forecast, which had pushed Brent to a four-month low on 15 Dec. Background: the June peace plan fell apart, the US blockades Iran's oil exports, and inside Iran energy shortages bring daily power cuts for homes. US Treasury Secretary Bessent says China is buying 'zero' Iranian oil because of the blockade. Ship traffic is about a quarter of normal: US forces helped 105 ships through on 24–26 Dec, about 35 a day against about 138 before the war. The US sent Iran a written offer of direct talks this month, but Iran says it will not talk unless sanctions and the naval blockade end.",
       "chain": [
         "Strait mostly closed since March (about a fifth of world oil and gas normally passes)",
         "Brent passed $100 within days and peaked above $125",
@@ -488,6 +488,7 @@
       ],
       "last": "2022 (Russia-Ukraine): pump prices peaked about four to five months after the war began and were back to pre-war levels about a year later. Food prices came down more slowly than fuel.",
       "watch": [
+        "Iran's answer to the US offer of direct talks: Iran says no talks unless sanctions are lifted and the naval blockade ends (28 Dec)",
         "Iran's sea-mine claims: Iran says 12 ships have hit mines east of Hormuz since 23 Dec, the US says this is false. If shipping data or insurers confirm it, oil could jump fast",
         "Khor Fakkan and Fujairah, on the UAE's east coast outside Hormuz, have both been hit this month: they are the main bypass for Gulf oil. If ships stop loading there, oil could jump fast",
         "1 Jan 2027: Iran says ships that call at Israeli ports from that date will be barred from Hormuz for up to 24 months",
@@ -525,7 +526,10 @@
         "https://gulfnews.com/world/mena/middle-east-war-6-things-uae-residents-need-to-know-this-evening-december-26-1.500796902",
         "https://www.dawn.com/news/2053297/qatar-slams-iranian-attack-on-lng-tanker",
         "https://www.rferl.org/a/iraq-delegation-iran-kuwait-tanker-attack/33928245.html",
-        "https://gulfnews.com/world/mena/iraq-sends-top-delegation-to-iran-over-tanker-attacks-1.500796710"
+        "https://gulfnews.com/world/mena/iraq-sends-top-delegation-to-iran-over-tanker-attacks-1.500796710",
+        "https://www.deccanherald.com/world/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-4269991",
+        "https://gulfnews.com/world/mena/usisrael-iran-war-10-things-uae-residents-need-to-know-today-dec-28-2026-1.500798058",
+        "https://www.brecorder.com/news/40455589/oil-futures-stabilise-after-spike-from-us-strike-on-cuba"
       ],
       "regions": [
         "Middle East",
@@ -1812,6 +1816,22 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-28-china-russia-condemn-cuba-strike",
+      "added_utc": "2026-12-28T13:48:00Z",
+      "date": "2026-12-28",
+      "title": "China and Russia condemn the Cuba strike",
+      "text": "China called the strike a serious breach of international law and said it will firmly support Cuba; Russia called it an unlawful use of force. Cuba's President Díaz-Canel said Cuba will do all it can to avoid escalation.",
+      "story": "",
+      "regions": [
+        "USA",
+        "China",
+        "World"
+      ],
+      "moves": [],
+      "source": "Axios; France 24",
+      "url": "https://www.axios.com/2026/12/28/china-russia-cuba-us-strikes"
+    },
     {
       "id": "2026-12-28-futures-slide-after-cuba-strike",
       "added_utc": "2026-12-28T12:35:00Z",
