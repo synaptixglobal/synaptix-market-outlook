@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-28T14:34:00Z",
+  "updated_utc": "2026-12-28T20:35:00Z",
   "next_update_utc": "2026-12-29T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -13,10 +13,10 @@
     },
     {
       "label": "Brent crude oil",
-      "value": "$90.63",
-      "change": "-0.2% on 28 Dec (11:09 GMT)",
-      "dir": "f",
-      "note": "Swung about $1 either side of Thursday's close after the US strike on Cuba, which buys oil rather than sells it. Briefly $126 on 30 Apr."
+      "value": "$89.73",
+      "change": "-1.2% on 28 Dec (16:30 GMT)",
+      "dir": "d",
+      "note": "Slipped after a brief jump on the US strike on Cuba, which buys oil rather than sells it. Briefly $126 on 30 Apr."
     },
     {
       "label": "Gold",
@@ -1816,6 +1816,31 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-28-oil-turns-lower-us-trade",
+      "added_utc": "2026-12-28T20:35:00Z",
+      "date": "2026-12-28",
+      "title": "Oil turns lower in US trade",
+      "text": "Brent fell 1.2% to $89.73 by 16:30 GMT and US crude 1.7% to $79.56, after a brief jump on the Cuba strike faded; Cuba is not a big oil supplier. Iran's refusal to talk while sanctions and the blockade stay keeps Hormuz in focus.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "India",
+        "Pakistan",
+        "Philippines",
+        "Nigeria",
+        "World"
+      ],
+      "moves": [
+        [
+          "Oil",
+          "d",
+          "-1.2%"
+        ]
+      ],
+      "source": "Reuters, via Baird Maritime",
+      "url": "https://www.bairdmaritime.com/shipping/tankers/oil-prices-drop-despite-brief-spike-after-us-strike-on-cuba"
+    },
     {
       "id": "2026-12-28-chip-and-cruise-shares-slide-premarket",
       "added_utc": "2026-12-28T14:34:00Z",
