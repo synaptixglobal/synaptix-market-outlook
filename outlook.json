@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-29T08:35:00Z",
+  "updated_utc": "2026-12-29T09:35:00Z",
   "next_update_utc": "2026-12-29T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -1978,6 +1978,21 @@
       "source": "Reuters, via Free Malaysia Today",
       "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/asian-shares-gain-on-hopes-cuba-tensions-will-be-brief",
       "added_utc": "2026-12-29T01:50:00Z"
+    },
+    {
+      "id": "2026-12-28-putin-admits-missile-over-finland",
+      "added_utc": "2026-12-29T09:35:00Z",
+      "date": "2026-12-28",
+      "title": "Putin admits missile over Finland was Russian",
+      "text": "Putin told Finland's President Stubb by phone on Monday that the missile Finnish jets shot down on 23 Dec was Russian and had entered Finnish airspace through a 'technical malfunction'. Finland's border guard had identified it as a Kh-101 cruise missile.",
+      "story": "ukraine-truce",
+      "regions": [
+        "Eurozone",
+        "World"
+      ],
+      "moves": [],
+      "source": "Euronews; CBS News",
+      "url": "https://www.euronews.com/2026/12/28/putin-blames-finland-missile-incursion-on-technical-malfunction-finnish-president-says"
     },
     {
       "id": "2026-12-28-qatari-lng-carrier-bu-samra-hit",
