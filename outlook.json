@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-29T13:48:00Z",
+  "updated_utc": "2026-12-29T15:35:00Z",
   "next_update_utc": "2026-12-30T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -1927,6 +1927,22 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-29-projectile-explodes-near-tanker-off-iraq",
+      "added_utc": "2026-12-29T15:35:00Z",
+      "date": "2026-12-29",
+      "title": "Projectile explodes near a tanker off Iraq",
+      "text": "UKMTO said a projectile exploded next to a tanker 42 nautical miles south of Iraq's Al Faw on Tuesday; no damage or injuries. It also said a tanker hit off Khasab on Monday caught fire, which the crew put out.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "India",
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters, via Yahoo News and Arab News",
+      "url": "https://www.yahoo.com/news/articles/tanker-attacked-off-iraq-another-132237676.html"
+    },
     {
       "id": "2026-12-29-oil-gives-back-early-gains",
       "added_utc": "2026-12-29T13:48:00Z",
