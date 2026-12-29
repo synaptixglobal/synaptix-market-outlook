@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-29T02:35:00Z",
+  "updated_utc": "2026-12-29T03:35:00Z",
   "next_update_utc": "2026-12-29T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -1956,6 +1956,35 @@
       "source": "Reuters, via Free Malaysia Today",
       "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/asian-shares-gain-on-hopes-cuba-tensions-will-be-brief",
       "added_utc": "2026-12-29T01:50:00Z"
+    },
+    {
+      "id": "2026-12-28-houthis-say-saudi-strike-hit-mocha",
+      "date": "2026-12-28",
+      "title": "Houthis say a Saudi strike killed 10+ in Mocha",
+      "text": "The Houthi-run Saba agency said a Saudi strike on the Red Sea port of Mocha, near the Bab el-Mandeb strait, killed more than 10 people. Reuters could not verify it, and Saudi Arabia did not comment at first.",
+      "story": "houthi-saudi",
+      "regions": [
+        "Middle East"
+      ],
+      "moves": [],
+      "source": "Reuters, via Yahoo News",
+      "url": "https://www.yahoo.com/news/world/articles/houthi-run-saba-says-more-233740716.html",
+      "added_utc": "2026-12-29T03:35:00Z"
+    },
+    {
+      "id": "2026-12-28-trump-claims-total-control-of-hormuz",
+      "date": "2026-12-28",
+      "title": "Trump claims 'total control' of Hormuz",
+      "text": "At a Palm Beach news conference on the Cuba strikes, Trump said the US had 'total control' of the Strait of Hormuz and that 'we're not fighting now with Iran'. He gave no figures for his claim that more oil now leaves the region than before the war.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "World"
+      ],
+      "moves": [],
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954",
+      "added_utc": "2026-12-29T03:35:00Z"
     },
     {
       "id": "2026-12-28-two-tankers-hit-off-oman",
