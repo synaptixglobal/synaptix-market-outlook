@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-29T19:10:00Z",
+  "updated_utc": "2026-12-29T19:40:00Z",
   "next_update_utc": "2026-12-30T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -20,17 +20,17 @@
     },
     {
       "label": "Gold",
-      "value": "≈ $3,616",
-      "change": "+0.7% at 06:22 GMT, 29 Dec",
-      "dir": "u",
-      "note": "Bargain-hunting after a 1.4% fall on 28 Dec; still down more than 16% in 2026, its worst year since 2013."
+      "value": "≈ $3,554",
+      "change": "-1.3% at 18:09 GMT, 29 Dec",
+      "dir": "d",
+      "note": "A one-month low: the dollar hit a 2026 high and traders see an 85% chance of a US rate rise on 27 Jan. Down more than 16% in 2026, its worst year since 2013."
     },
     {
       "label": "US dollar index",
-      "value": "≈ 106.4",
-      "change": "+0.25% on 28 Dec",
+      "value": "≈ 106.7",
+      "change": "+0.26% at 18:09 GMT, 29 Dec",
       "dir": "u",
-      "note": "Near a 21-month high as markets see about an 83% chance of a Fed rise in January. Up about 8% in 2026."
+      "note": "A new 2026 high as markets see about an 85% chance of a Fed rise in January. Up about 8% in 2026."
     },
     {
       "label": "Petrol since the war began",
@@ -44,7 +44,7 @@
       "value": "4.00–4.25%",
       "change": "Raised 9 Dec",
       "dir": "u",
-      "note": "Markets see about an 83% chance of another rise on 27 Jan (CME FedWatch, via Reuters)."
+      "note": "Markets see about an 85% chance of another rise on 27 Jan (CME FedWatch). The minutes of the December meeting come out on 30 Dec."
     }
   ],
   "stories": [
@@ -1993,6 +1993,39 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-29-gold-hits-one-month-low",
+      "added_utc": "2026-12-29T19:40:00Z",
+      "time_utc": "2026-12-29T18:09:00Z",
+      "date": "2026-12-29",
+      "title": "Gold hits a one-month low as the dollar reaches a 2026 high",
+      "text": "Gold fell more than 1% to about $3,554, its lowest in a month, as the US dollar index rose to 106.69, its highest this year, and the 10-year US yield climbed to about 5.10%. Traders see an 85% chance of a US rate rise on 27 Jan, up from 82%. US consumer confidence fell to 92.2 from 102.4.",
+      "story": "rates",
+      "regions": [
+        "USA",
+        "India",
+        "World"
+      ],
+      "moves": [
+        [
+          "Gold",
+          "d",
+          "≈ -1.3% to $3,554"
+        ],
+        [
+          "US dollar",
+          "u",
+          "106.69"
+        ],
+        [
+          "Bond yields",
+          "u",
+          "≈ 5.10%"
+        ]
+      ],
+      "source": "FXStreet; Kitco",
+      "url": "https://www.fxstreet.com/news/gold-price-sinks-below-3-600-as-us-dollar-hits-fresh-2026-high-202612291809"
+    },
     {
       "id": "2026-12-29-un-meets-on-cuba-strike",
       "added_utc": "2026-12-29T19:10:00Z",
