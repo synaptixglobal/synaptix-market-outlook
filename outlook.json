@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-29T04:35:00Z",
+  "updated_utc": "2026-12-29T06:35:00Z",
   "next_update_utc": "2026-12-29T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -1978,6 +1978,36 @@
       "source": "Reuters, via Free Malaysia Today",
       "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/asian-shares-gain-on-hopes-cuba-tensions-will-be-brief",
       "added_utc": "2026-12-29T01:50:00Z"
+    },
+    {
+      "id": "2026-12-28-us-destroys-iranian-sea-drone",
+      "date": "2026-12-28",
+      "title": "US destroys an Iranian sea drone in Hormuz",
+      "text": "US Central Command said a US aircraft destroyed an unmanned Iranian boat on Monday that it suspected of trying to lay mines in the Strait of Hormuz, after the Revolutionary Guards launched it from Iran's coast.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "World"
+      ],
+      "moves": [],
+      "source": "i24NEWS; Arab Times",
+      "url": "https://www.i24news.tv/en/news/international/artc-us-destroys-iranian-sea-drone-suspected-of-trying-to-lay-mines-in-the-strait-of-hormuz-live-blog",
+      "added_utc": "2026-12-29T06:35:00Z"
+    },
+    {
+      "id": "2026-12-28-indian-sailor-killed-ocean-freedom",
+      "date": "2026-12-28",
+      "title": "Indian sailor killed in drone hit on a ship",
+      "text": "A drone hit the MV Ocean Freedom near Hormuz on Monday, killing one of its 17 Indian crew, India's shipping minister said. The ship went to Khor Fakkan in the UAE.",
+      "story": "hormuz",
+      "regions": [
+        "India",
+        "Middle East"
+      ],
+      "moves": [],
+      "source": "The Week; Gulf News",
+      "url": "https://www.theweek.in/news/middle-east/2026/12/29/indian-seafarer-killed-in-drone-attack-on-antigua-and-barbuda-flagged-vessel-off-uae-coast.html",
+      "added_utc": "2026-12-29T06:35:00Z"
     },
     {
       "id": "2026-12-28-houthis-say-saudi-strike-hit-mocha",
