@@ -1,7 +1,7 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-29T11:35:00Z",
-  "next_update_utc": "2026-12-29T13:47:00Z",
+  "updated_utc": "2026-12-29T13:48:00Z",
+  "next_update_utc": "2026-12-30T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
     {
@@ -13,17 +13,17 @@
     },
     {
       "label": "Brent crude oil",
-      "value": "$90.56",
-      "change": "+0.5% early 29 Dec",
-      "dir": "u",
-      "note": "Edged up on new tanker attacks near Hormuz after settling 0.7% lower on 28 Dec. Briefly $126 on 30 Apr."
+      "value": "$90.07",
+      "change": "-0.1% at 11:38 GMT, 29 Dec",
+      "dir": "f",
+      "note": "Rose over 1% early on new Hormuz attacks, then gave it back. The February contract expires on 31 Dec. Briefly $126 on 30 Apr."
     },
     {
       "label": "Gold",
-      "value": "≈ $3,602",
-      "change": "+0.3% early 29 Dec",
+      "value": "≈ $3,616",
+      "change": "+0.7% at 06:22 GMT, 29 Dec",
       "dir": "u",
-      "note": "Fell 1.4% on 28 Dec on a firm dollar and bets on a January Fed rate rise. About 32% below its January record."
+      "note": "Bargain-hunting after a 1.4% fall on 28 Dec; still down more than 16% in 2026, its worst year since 2013."
     },
     {
       "label": "US dollar index",
@@ -373,7 +373,7 @@
     },
     {
       "id": "hormuz",
-      "status": "Ongoing since 28 Feb 2026 · updated 28 Dec",
+      "status": "Ongoing since 28 Feb 2026 · updated 29 Dec",
       "title": "Iran conflict and the Strait of Hormuz",
       "summary": "Oil fell back on 23 Dec: Brent dropped 3.5% to $90.65, giving back most of the 22 Dec jump, after President Trump said the US has no immediate plan to strike Iran and US crude stocks rose for the sixth time in seven weeks (Bloomberg). Iran's Revolutionary Guards said more tankers caught fire near Hormuz, which has not been confirmed. The attacks are spreading along the UAE and Iraqi coasts. On 22 Dec an LNG tanker was hit by a projectile about 7 nautical miles from Khor Fakkan, on the UAE's east coast outside Hormuz, and a cargo ship was hit nearby; the fire was put out and all crews are safe (UK maritime agency UKMTO). In Iraqi waters a tanker was hit at Basra and a drone struck another, the Trident 9. Iran's Revolutionary Guards also said four tankers caught fire near Hormuz, which has not been confirmed. The same day Iran fired missiles at a US air-defence site at Ali Al Salem air base in Kuwait (Kuwait reported no damage or casualties), its fourth attack on Kuwait since mid-November, and Iran vowed 'painful revenge' after a US strike in southern Iraq that it says killed three Iranians. Brent rose 3.6% to $93.90, its fifth day up in a row and about 13% higher in five days. After meeting Israel's new prime minister Eisenkot on 22 Dec, President Trump said the US has 'no immediate plan at all' for new strikes on Iran and prefers economic pressure. Earlier: on 16–17 Dec Iran struck at least eight tankers in 24 hours, the most in one day since the war began (Reuters), off Fujairah (UAE), near Basra (Iraq) and far offshore, and announced a 'new phase of management' of the Strait. On 16 Dec a tanker sank off Djibouti, near the Red Sea entrance. UKMTO has recorded 93 attacks on ships in the past three months. Iran says it will break the US naval blockade and will 'confront' Kuwait, Bahrain, Saudi Arabia, the UAE and Jordan for helping it. Gulf oil exports are still running at roughly three-quarters or more of pre-war levels, and a 2027 oil surplus is forecast, which had pushed Brent to a four-month low on 15 Dec. Background: the June peace plan fell apart, the US blockades Iran's oil exports, and inside Iran energy shortages bring daily power cuts for homes. US Treasury Secretary Bessent says China is buying 'zero' Iranian oil because of the blockade. Ship traffic is about a quarter of normal: US forces helped 105 ships through on 24–26 Dec, about 35 a day against about 138 before the war. The US sent Iran a written offer of direct talks this month, but Iran says it will not talk unless sanctions and the naval blockade end.",
       "chain": [
@@ -489,6 +489,7 @@
       "last": "2022 (Russia-Ukraine): pump prices peaked about four to five months after the war began and were back to pre-war levels about a year later. Food prices came down more slowly than fuel.",
       "watch": [
         "Iran's answer to the US offer of direct talks: Iran says no talks unless sanctions are lifted and the naval blockade ends (28 Dec)",
+        "Direct US–Iran clashes at sea: a US aircraft destroyed an Iranian sea drone suspected of laying mines on 28 Dec (US Central Command)",
         "Iran's sea-mine claims: Iran says 12 ships have hit mines east of Hormuz since 23 Dec, the US says this is false. If shipping data or insurers confirm it, oil could jump fast",
         "Khor Fakkan and Fujairah, on the UAE's east coast outside Hormuz, have both been hit this month: they are the main bypass for Gulf oil. If ships stop loading there, oil could jump fast",
         "1 Jan 2027: Iran says ships that call at Israeli ports from that date will be barred from Hormuz for up to 24 months",
@@ -547,7 +548,7 @@
     },
     {
       "id": "houthi-saudi",
-      "status": "Escalating · updated 27 Dec",
+      "status": "Escalating · updated 28 Dec",
       "title": "Houthi attacks on Saudi Arabia and the Red Sea route",
       "summary": "Yemen's Houthis have hit five Riyadh office towers since November, including the Faisaliah Tower on 6 Dec, and on 9 Dec claimed new strikes in Riyadh, Jeddah and Jizan. In October a strike on Riyadh airport killed 13 people. They declared a blockade on Saudi Red Sea shipping in July and in September took Yemen's western coast overlooking the Bab el-Mandab strait. On 12 Dec Saudi-led forces shot down Houthi drones and missiles aimed at Riyadh, Houthi-run media said Saudi strikes on Saada killed 55 people, and a Houthi attack on the coast guard in Aden killed four. On 13 Dec the Houthis said a Saudi strike killed six children. The Houthis also claimed attacks on Riyadh, Jeddah port, a gas site and the East-West oil pipeline; these have not been confirmed. On 19 and 24 Dec the Houthis claimed hits on Saudi power stations and on refineries in Yanbu and Riyadh; Saudi Arabia said it shot down the missile and drones, and no damage has been confirmed. On 26 Dec debris from an intercepted Houthi missile killed two women and injured 24 people in Riyadh, the first deaths there since October.",
       "chain": [
@@ -612,7 +613,7 @@
         "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-066-5104193"
       ],
       "short": "Houthis & Saudi",
-      "brief": "Yemen's Houthis keep firing missiles and drones at Saudi cities and energy sites, and Saudi-led forces strike back. Missile debris killed two in Riyadh on 26 Dec, and Saudi shares fell 0.66% the next day."
+      "brief": "Yemen's Houthis keep firing missiles and drones at Saudi cities and energy sites, and Saudi-led forces strike back. They hit a Jeddah power station on 27 Dec, and the Houthis say a Saudi strike on the Red Sea port of Mocha killed 10+ on 28 Dec."
     },
     {
       "id": "ukraine-truce",
@@ -1926,6 +1927,33 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-29-oil-gives-back-early-gains",
+      "added_utc": "2026-12-29T13:48:00Z",
+      "date": "2026-12-29",
+      "title": "Oil gives back its early gains",
+      "text": "Brent rose more than 1% early on Tuesday on the Hormuz attacks, then slipped to $90.07 (-0.1%) by 11:38 GMT. Gold bounced 0.7% to $3,616 on bargain-hunting before Wednesday's Fed minutes.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "India",
+        "World"
+      ],
+      "moves": [
+        [
+          "Oil",
+          "f",
+          "-0.1%"
+        ],
+        [
+          "Gold",
+          "u",
+          "+0.7%"
+        ]
+      ],
+      "source": "Reuters, via Business Recorder and Business Day",
+      "url": "https://www.brecorder.com/news/40455779/oil-prices-steady-though-hormuz-tanker-attacks-revive-some-supply-concerns"
+    },
     {
       "id": "2026-12-29-oil-edges-up-on-hormuz-attacks",
       "added_utc": "2026-12-29T04:35:00Z",
