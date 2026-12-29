@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-29T06:35:00Z",
+  "updated_utc": "2026-12-29T08:35:00Z",
   "next_update_utc": "2026-12-29T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -1978,6 +1978,23 @@
       "source": "Reuters, via Free Malaysia Today",
       "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/asian-shares-gain-on-hopes-cuba-tensions-will-be-brief",
       "added_utc": "2026-12-29T01:50:00Z"
+    },
+    {
+      "id": "2026-12-28-qatari-lng-carrier-bu-samra-hit",
+      "added_utc": "2026-12-29T08:35:00Z",
+      "date": "2026-12-28",
+      "title": "Qatari LNG carrier hit in Hormuz",
+      "text": "Qatar's Nakilat said its gas carrier Bu Samra was struck by several unidentified objects in the Strait of Hormuz on Monday. No crew were hurt; the damage is being assessed. Its Al Shamal carrier was hit on 24 Dec.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "India",
+        "Pakistan",
+        "World"
+      ],
+      "moves": [],
+      "source": "Gulf Times; Arab News",
+      "url": "https://www.gulf-times.com/article/741086/qatar/nakilat-says-its-bu-samra-vessel-had-incident-in-strait-of-hormuz"
     },
     {
       "id": "2026-12-28-us-destroys-iranian-sea-drone",
