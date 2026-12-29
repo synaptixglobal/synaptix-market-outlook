@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-29T15:35:00Z",
+  "updated_utc": "2026-12-29T19:10:00Z",
   "next_update_utc": "2026-12-30T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -48,6 +48,64 @@
     }
   ],
   "stories": [
+    {
+      "id": "us-cuba",
+      "short": "US & Cuba",
+      "icon": "strike",
+      "status": "New · 28 Dec · updated 29 Dec",
+      "title": "US strikes on Cuba",
+      "brief": "Before dawn on 28 Dec, US jets struck a naval shipyard and military sites in Havana. Trump says Cuba was building attack drones and missiles, gave no evidence, and called it 'phase one'. Cuba cut its last ties with the US. Markets moved only for a day.",
+      "summary": "Trump said the US dropped 32 precision bombs on military sites and a naval shipyard in Havana on 28 Dec to stop Cuba's attack-drone and missile programme (ABC News, CNBC). Cuba's President Díaz-Canel called it 'a limited but completely unjustified attack' and said one person was injured (Security Council Report). Cuba then ended diplomatic relations with the US, and Trump said 'there could be more' (NBC, ABC News). China and Russia condemned the strike (Axios, France 24). On 29 Dec Putin phoned Díaz-Canel to express 'firm solidarity'; the Kremlin said Trump had not told Putin in advance (Reuters). The UN Security Council met the same day at Cuba's request, and US envoy Mike Waltz defended the strike (AP). Cuba's economy was already short of fuel under a US oil blockade, with long blackouts (AP). In markets, US share futures fell and the dollar rose on 28 Dec, but Asian shares rose on 29 Dec as Cuba did not hit back (The National; Reuters). A CSIS analyst called the market effect 'much more contained' than Iran's (Yahoo Finance).",
+      "chain": [
+        "US jets strike a shipyard and military sites in Havana (28 Dec)",
+        "Cuba cuts ties; Russia and China condemn; the UN Security Council meets (28–29 Dec)",
+        "Investors seek safety for a day: US share futures fall and the dollar rises (28 Dec)",
+        "Fears ease when Cuba does not hit back: Asian shares rise (29 Dec)"
+      ],
+      "table": null,
+      "winners": "No clear winner in markets so far. The US dollar rose on the day of the strike (The National).",
+      "losers": "Cuba's people and economy, already short of fuel under the US oil blockade (AP). US technology share futures fell most on 28 Dec, also hit by the new chip law (The National).",
+      "markets": [
+        [
+          "US500",
+          "d"
+        ],
+        [
+          "US100",
+          "d"
+        ],
+        [
+          "US dollar",
+          "u"
+        ],
+        [
+          "Gold",
+          "x"
+        ]
+      ],
+      "last": "Unlike Iran, Cuba has no hold over a key oil route such as the Strait of Hormuz, so a CSIS analyst expects a 'much more contained' market effect (Yahoo Finance, 29 Dec). Cuba buys oil rather than selling it (The National).",
+      "watch": [
+        "More US strikes: Trump called this 'phase one' and said 'there could be more'",
+        "Any Cuban or Russian response beyond words",
+        "US flights to Cuba: American Airlines paused them until 1 Jan"
+      ],
+      "regions": [
+        "USA",
+        "Brazil",
+        "World"
+      ],
+      "sources": [
+        "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+        "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php",
+        "https://www.nbcmiami.com/news/national-international/live-updates-us-launches-strike-against-cuba/3904700/",
+        "https://www.axios.com/2026/12/28/china-russia-cuba-us-strikes",
+        "https://uk.news.yahoo.com/putin-phones-cuban-president-express-162256685.html",
+        "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba",
+        "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/",
+        "https://www.freemalaysiatoday.com/category/business/2026/12/29/asian-shares-gain-on-hopes-cuba-tensions-will-be-brief",
+        "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+      ]
+    },
     {
       "id": "us-india-deal",
       "status": "New · 14 Dec",
@@ -137,7 +195,8 @@
         "https://www.brecorder.com/news/40453687/trump-courts-xi-at-g20-as-trade-truce-nears-expiry"
       ],
       "short": "US–India deal",
-      "brief": "On 14 Dec the US and India agreed an interim deal: a 17% US tariff on Indian goods instead of 25%, and India buys about $500 billion of US goods over five years. It still has to be signed."
+      "brief": "On 14 Dec the US and India agreed an interim deal: a 17% US tariff on Indian goods instead of 25%, and India buys about $500 billion of US goods over five years. It still has to be signed.",
+      "icon": "deal"
     },
     {
       "id": "israel-oil",
@@ -233,7 +292,8 @@
         "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut"
       ],
       "short": "Israel & oil",
-      "brief": "Gadi Eisenkot replaced Netanyahu as Israel's prime minister on 10 Dec and sees no urgent need for new strikes on Iran. Oil fell to a four-month low as markets priced in a chance of calm."
+      "brief": "Gadi Eisenkot replaced Netanyahu as Israel's prime minister on 10 Dec and sees no urgent need for new strikes on Iran. Oil fell to a four-month low as markets priced in a chance of calm.",
+      "icon": "oil"
     },
     {
       "id": "ai-selloff",
@@ -369,7 +429,8 @@
         "https://www.freemalaysiatoday.com/category/business/2026/12/28/stocks-hesitant-as-us-bill-to-curb-china-s-chip-access-casts-shadow"
       ],
       "short": "US & AI shares",
-      "brief": "US shares fell into a 'correction' in mid-December on fears about AI data-centre funding, then bounced back. New chip-export curbs and Nvidia's credit-rating cut keep tech shares nervous."
+      "brief": "US shares fell into a 'correction' in mid-December on fears about AI data-centre funding, then bounced back. New chip-export curbs and Nvidia's credit-rating cut keep tech shares nervous.",
+      "icon": "chip"
     },
     {
       "id": "hormuz",
@@ -544,7 +605,8 @@
         "World"
       ],
       "short": "Iran & Hormuz",
-      "brief": "Iran has attacked ships in and around the Strait of Hormuz since the war began on 28 Feb, and in December the attacks spread to the UAE's east coast and Iraq's oil port. Oil swings on each attack and on any sign of US strikes or talks."
+      "brief": "Iran has attacked ships in and around the Strait of Hormuz since the war began on 28 Feb, and in December the attacks spread to the UAE's east coast and Iraq's oil port. Oil swings on each attack and on any sign of US strikes or talks.",
+      "icon": "ship"
     },
     {
       "id": "houthi-saudi",
@@ -613,7 +675,8 @@
         "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-066-5104193"
       ],
       "short": "Houthis & Saudi",
-      "brief": "Yemen's Houthis keep firing missiles and drones at Saudi cities and energy sites, and Saudi-led forces strike back. They hit a Jeddah power station on 27 Dec, and the Houthis say a Saudi strike on the Red Sea port of Mocha killed 10+ on 28 Dec."
+      "brief": "Yemen's Houthis keep firing missiles and drones at Saudi cities and energy sites, and Saudi-led forces strike back. They hit a Jeddah power station on 27 Dec, and the Houthis say a Saudi strike on the Red Sea port of Mocha killed 10+ on 28 Dec.",
+      "icon": "missile"
     },
     {
       "id": "ukraine-truce",
@@ -703,7 +766,8 @@
         "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
       ],
       "short": "Russia–Ukraine",
-      "brief": "Russia says it will pause attacks for three 48-hour holidays (24–26 Dec, 31 Dec–2 Jan, 6–8 Jan), and the war's biggest prisoner swap began on 15 Dec. There is no peace deal."
+      "brief": "Russia says it will pause attacks for three 48-hour holidays (24–26 Dec, 31 Dec–2 Jan, 6–8 Jan), and the war's biggest prisoner swap began on 15 Dec. There is no peace deal.",
+      "icon": "shield"
     },
     {
       "id": "tariffs",
@@ -805,7 +869,8 @@
         "World"
       ],
       "short": "US tariffs",
-      "brief": "The US plans new tariffs on 16 countries; China faces 20% on top of 25%. India and Vietnam agreed deals on 14 Dec, and on 23 Dec the US–China truce was extended by six months, to 10 July."
+      "brief": "The US plans new tariffs on 16 countries; China faces 20% on top of 25%. India and Vietnam agreed deals on 14 Dec, and on 23 Dec the US–China truce was extended by six months, to 10 July.",
+      "icon": "tariff"
     },
     {
       "id": "rates",
@@ -895,7 +960,8 @@
         "World"
       ],
       "short": "Interest rates",
-      "brief": "Central banks are raising rates again because oil has pushed inflation up: the Fed raised to 4.00–4.25% on 9 Dec and pencils in two more rises in 2027. Higher rates support the dollar and weigh on gold and tech shares."
+      "brief": "Central banks are raising rates again because oil has pushed inflation up: the Fed raised to 4.00–4.25% on 9 Dec and pencils in two more rises in 2027. Higher rates support the dollar and weigh on gold and tech shares.",
+      "icon": "rate"
     }
   ],
   "calendar": [
@@ -1928,6 +1994,65 @@
   ],
   "news": [
     {
+      "id": "2026-12-29-un-meets-on-cuba-strike",
+      "added_utc": "2026-12-29T19:10:00Z",
+      "time_utc": "2026-12-29T17:00:00Z",
+      "date": "2026-12-29",
+      "title": "UN Security Council meets on the Cuba strike",
+      "text": "The Council held an emergency meeting in New York at Cuba's request. Cuba's envoy said the strike broke international law; US envoy Mike Waltz defended it, pointing to drone technology '90 miles off the coast of Florida'.",
+      "story": "us-cuba",
+      "regions": [
+        "USA",
+        "World"
+      ],
+      "moves": [],
+      "source": "AP, via PBS; Security Council Report",
+      "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
+    },
+    {
+      "id": "2026-12-29-putin-backs-cuba-in-call",
+      "added_utc": "2026-12-29T19:10:00Z",
+      "time_utc": "2026-12-29T16:22:00Z",
+      "date": "2026-12-29",
+      "title": "Putin backs Cuba in a call, offers no new aid",
+      "text": "Putin phoned President Díaz-Canel to express 'firm solidarity', the Kremlin said, and called the strike a breach of international law. The Kremlin said Trump had not told Putin in advance. No new aid was announced.",
+      "story": "us-cuba",
+      "regions": [
+        "USA",
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters, via Yahoo News; Bloomberg",
+      "url": "https://uk.news.yahoo.com/putin-phones-cuban-president-express-162256685.html"
+    },
+    {
+      "id": "2026-12-29-markets-calm-over-cuba",
+      "added_utc": "2026-12-29T19:10:00Z",
+      "time_utc": "2026-12-29T12:46:00Z",
+      "date": "2026-12-29",
+      "title": "Markets stay calm over Cuba",
+      "text": "Before the US open, S&P 500 futures were down 0.1% and Nasdaq-100 futures 0.27%. Yahoo Finance called the reaction to the strike 'relatively subdued'; a CSIS analyst said Cuba's case is 'much more contained' than Iran's.",
+      "story": "us-cuba",
+      "regions": [
+        "USA",
+        "World"
+      ],
+      "moves": [
+        [
+          "US500",
+          "d",
+          "futures -0.1%"
+        ],
+        [
+          "US100",
+          "d",
+          "futures -0.27%"
+        ]
+      ],
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    },
+    {
       "id": "2026-12-29-projectile-explodes-near-tanker-off-iraq",
       "added_utc": "2026-12-29T15:35:00Z",
       "date": "2026-12-29",
@@ -1997,7 +2122,7 @@
       "date": "2026-12-29",
       "title": "Asian shares rise as Cuba fears ease",
       "text": "Japan's Nikkei rose 0.8% and South Korean shares 1.1% early on Tuesday, as Cuba did not hit back after the US strike. Gold gained 0.3% to $3,602 and Brent held at $90.15.",
-      "story": "",
+      "story": "us-cuba",
       "regions": [
         "Japan",
         "World"
@@ -2029,7 +2154,7 @@
       "date": "2026-12-28",
       "title": "Cuba cuts ties with the US after strikes",
       "text": "Cuba's foreign minister ended diplomatic relations with the US hours after the strikes. Trump said this 'Phase 1' 'is not the end' and 'there could be more'; American Airlines paused Cuba flights until 1 Jan.",
-      "story": "",
+      "story": "us-cuba",
       "regions": [
         "USA",
         "Brazil",
@@ -2037,7 +2162,8 @@
       ],
       "moves": [],
       "source": "NBC; ABC News",
-      "url": "https://www.nbcmiami.com/news/national-international/live-updates-us-launches-strike-against-cuba/3904700/"
+      "url": "https://www.nbcmiami.com/news/national-international/live-updates-us-launches-strike-against-cuba/3904700/",
+      "time_utc": "2026-12-28T19:54:00Z"
     },
     {
       "id": "2026-12-28-putin-admits-missile-over-finland",
@@ -2311,7 +2437,7 @@
       "date": "2026-12-28",
       "title": "China and Russia condemn the Cuba strike",
       "text": "China called the strike a serious breach of international law and said it will firmly support Cuba; Russia called it an unlawful use of force. Cuba's President Díaz-Canel said Cuba will do all it can to avoid escalation.",
-      "story": "",
+      "story": "us-cuba",
       "regions": [
         "USA",
         "China",
@@ -2327,7 +2453,7 @@
       "date": "2026-12-28",
       "title": "US futures slide after the Cuba strike",
       "text": "By midday, Nasdaq-100 futures were down almost 1% and S&P 500 futures 0.5% as the Cuba strike and the chip law weighed. The dollar rose 0.2% to 106.37 and gold fell 1.1% to $3,601. Brent was up 0.2% at $91.01 after dipping below $90 early: Cuba buys oil, so supply is barely affected.",
-      "story": "",
+      "story": "us-cuba",
       "regions": [
         "USA",
         "World"
@@ -2368,7 +2494,7 @@
       "date": "2026-12-28",
       "title": "US strikes Cuba's drone and missile sites",
       "text": "Trump said the US dropped 32 precision bombs on military sites and a naval shipyard in Havana to stop Cuba's attack-drone and missile programme; US F-35s hit the shipyard, Defense Secretary Hegseth said. Cuba vowed to resist, Iran and Russia condemned the strike, and some US lawmakers say Congress should have approved it.",
-      "story": "",
+      "story": "us-cuba",
       "regions": [
         "USA",
         "Brazil",
