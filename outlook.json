@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-29T09:35:00Z",
+  "updated_utc": "2026-12-29T11:35:00Z",
   "next_update_utc": "2026-12-29T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -1978,6 +1978,22 @@
       "source": "Reuters, via Free Malaysia Today",
       "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/asian-shares-gain-on-hopes-cuba-tensions-will-be-brief",
       "added_utc": "2026-12-29T01:50:00Z"
+    },
+    {
+      "id": "2026-12-28-cuba-cuts-ties-with-us",
+      "added_utc": "2026-12-29T11:35:00Z",
+      "date": "2026-12-28",
+      "title": "Cuba cuts ties with the US after strikes",
+      "text": "Cuba's foreign minister ended diplomatic relations with the US hours after the strikes. Trump said this 'Phase 1' 'is not the end' and 'there could be more'; American Airlines paused Cuba flights until 1 Jan.",
+      "story": "",
+      "regions": [
+        "USA",
+        "Brazil",
+        "World"
+      ],
+      "moves": [],
+      "source": "NBC; ABC News",
+      "url": "https://www.nbcmiami.com/news/national-international/live-updates-us-launches-strike-against-cuba/3904700/"
     },
     {
       "id": "2026-12-28-putin-admits-missile-over-finland",
