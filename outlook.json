@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-29T03:35:00Z",
+  "updated_utc": "2026-12-29T04:35:00Z",
   "next_update_utc": "2026-12-29T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -13,10 +13,10 @@
     },
     {
       "label": "Brent crude oil",
-      "value": "$90.15",
-      "change": "-0.7% on 28 Dec (settle)",
-      "dir": "d",
-      "note": "Slipped after a brief jump on the US strike on Cuba; steady early on 29 Dec. Briefly $126 on 30 Apr."
+      "value": "$90.56",
+      "change": "+0.5% early 29 Dec",
+      "dir": "u",
+      "note": "Edged up on new tanker attacks near Hormuz after settling 0.7% lower on 28 Dec. Briefly $126 on 30 Apr."
     },
     {
       "label": "Gold",
@@ -1926,6 +1926,28 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-29-oil-edges-up-on-hormuz-attacks",
+      "added_utc": "2026-12-29T04:35:00Z",
+      "date": "2026-12-29",
+      "title": "Oil edges up on new Hormuz attacks",
+      "text": "Brent rose 0.5% to $90.56 and WTI 0.6% to $80.33 early on Tuesday, after two more tankers were hit near Hormuz. Brent is up more than 48% this year.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "India",
+        "World"
+      ],
+      "moves": [
+        [
+          "Oil",
+          "u",
+          "+0.5%"
+        ]
+      ],
+      "source": "Reuters, via Business Recorder",
+      "url": "https://www.brecorder.com/news/40455779/oil-edges-up-as-hormuz-attacks-stoke-supply-concern"
+    },
     {
       "id": "2026-12-29-asian-shares-edge-up",
       "date": "2026-12-29",
