@@ -1,7 +1,7 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-28T23:35:00Z",
-  "next_update_utc": "2026-12-29T01:47:00Z",
+  "updated_utc": "2026-12-29T01:50:00Z",
+  "next_update_utc": "2026-12-29T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
     {
@@ -13,24 +13,24 @@
     },
     {
       "label": "Brent crude oil",
-      "value": "$89.73",
-      "change": "-1.2% on 28 Dec (16:30 GMT)",
+      "value": "$90.15",
+      "change": "-0.7% on 28 Dec (settle)",
       "dir": "d",
-      "note": "Slipped after a brief jump on the US strike on Cuba, which buys oil rather than sells it. Briefly $126 on 30 Apr."
+      "note": "Slipped after a brief jump on the US strike on Cuba; steady early on 29 Dec. Briefly $126 on 30 Apr."
     },
     {
       "label": "Gold",
-      "value": "≈ $3,601",
-      "change": "-1.1% midday 28 Dec",
-      "dir": "d",
-      "note": "A firm dollar and bets on a January Fed rate rise weighed. About 32% below its January record."
+      "value": "≈ $3,602",
+      "change": "+0.3% early 29 Dec",
+      "dir": "u",
+      "note": "Fell 1.4% on 28 Dec on a firm dollar and bets on a January Fed rate rise. About 32% below its January record."
     },
     {
       "label": "US dollar index",
       "value": "≈ 106.4",
-      "change": "+0.2% midday 28 Dec",
+      "change": "+0.25% on 28 Dec",
       "dir": "u",
-      "note": "Firm inflation kept bets on another Fed rise alive. Up about 8% in 2026."
+      "note": "Near a 21-month high as markets see about an 83% chance of a Fed rise in January. Up about 8% in 2026."
     },
     {
       "label": "Petrol since the war began",
@@ -44,7 +44,7 @@
       "value": "4.00–4.25%",
       "change": "Raised 9 Dec",
       "dir": "u",
-      "note": "Markets see about an 80–85% chance of another rise on 27 Jan."
+      "note": "Markets see about an 83% chance of another rise on 27 Jan (CME FedWatch, via Reuters)."
     }
   ],
   "stories": [
@@ -1562,6 +1562,116 @@
       [
         "World"
       ]
+    ],
+    [
+      "2027-01-12T10:30:00Z",
+      "India",
+      "Inflation",
+      "India inflation (December)",
+      1,
+      "November was 6.17%, above the RBI's 6% upper limit, with food prices up 9.04% over a year (MoSPI).",
+      "October was 6.09%.",
+      [
+        "If it rises again",
+        [
+          [
+            "Indian bond yields",
+            "u"
+          ],
+          [
+            "Loan rates",
+            "u"
+          ],
+          [
+            "Nifty",
+            "d"
+          ],
+          [
+            "Indian rupee",
+            "x"
+          ]
+        ]
+      ],
+      [
+        "If it eases",
+        [
+          [
+            "Indian bond yields",
+            "d"
+          ],
+          [
+            "Nifty",
+            "u"
+          ],
+          [
+            "Loan rates",
+            "f"
+          ],
+          [
+            "Indian rupee",
+            "f"
+          ]
+        ]
+      ],
+      1,
+      []
+    ],
+    [
+      "2027-01-13T13:30:00Z",
+      "USA",
+      "Inflation",
+      "US consumer prices (CPI, December)",
+      1,
+      "The last big price report before the Fed meets on 26–27 Jan, where markets see about an 83% chance of another rise.",
+      "November: prices up 3.7% over a year, 2.9% without food and energy; petrol up 22.2% (BLS).",
+      [
+        "If prices rise faster",
+        [
+          [
+            "US dollar",
+            "u"
+          ],
+          [
+            "US bond yields",
+            "u"
+          ],
+          [
+            "Gold",
+            "d"
+          ],
+          [
+            "US100",
+            "d"
+          ]
+        ]
+      ],
+      [
+        "If prices cool",
+        [
+          [
+            "US dollar",
+            "d"
+          ],
+          [
+            "US bond yields",
+            "d"
+          ],
+          [
+            "Gold",
+            "u"
+          ],
+          [
+            "US100",
+            "u"
+          ]
+        ]
+      ],
+      0,
+      [
+        "India",
+        "Middle East",
+        "Brazil"
+      ]
     ]
   ],
   "ahead": [
@@ -1816,6 +1926,108 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-29-asian-shares-edge-up",
+      "date": "2026-12-29",
+      "title": "Asian shares rise as Cuba fears ease",
+      "text": "Japan's Nikkei rose 0.8% and South Korean shares 1.1% early on Tuesday, as Cuba did not hit back after the US strike. Gold gained 0.3% to $3,602 and Brent held at $90.15.",
+      "story": "",
+      "regions": [
+        "Japan",
+        "World"
+      ],
+      "moves": [
+        [
+          "Gold",
+          "u",
+          "+0.3%"
+        ],
+        [
+          "Oil",
+          "f",
+          "$90.15"
+        ],
+        [
+          "US500",
+          "d",
+          "futures -0.2%"
+        ]
+      ],
+      "source": "Reuters, via Free Malaysia Today",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/asian-shares-gain-on-hopes-cuba-tensions-will-be-brief",
+      "added_utc": "2026-12-29T01:50:00Z"
+    },
+    {
+      "id": "2026-12-28-brent-settles-lower-us-reserve-low",
+      "date": "2026-12-28",
+      "title": "Brent settles lower; US oil reserve at record low",
+      "text": "Brent settled 65 cents (0.7%) lower at $90.15 on Monday, after a brief jump on the Cuba strike. US emergency oil stocks fell to 255.7 million barrels, the lowest since records began in 1982.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "India",
+        "World"
+      ],
+      "moves": [
+        [
+          "Oil",
+          "d",
+          "-0.7%"
+        ]
+      ],
+      "source": "The Star (Reuters report)",
+      "url": "https://www.thestar.com.my/business/2026/12/29/oil-prices-settle-lower-shaking-off-us-strike-on-cuba",
+      "added_utc": "2026-12-29T01:50:00Z"
+    },
+    {
+      "id": "2026-12-28-gold-ends-lower-dollar-firm",
+      "date": "2026-12-28",
+      "title": "Gold ends 1.4% lower as the dollar firms",
+      "text": "Spot gold fell 1.38% to $3,589 on Monday as the dollar index rose 0.25% to 106.40, near a 21-month high. The yen slid to 162.91 per dollar, its weakest since 30 July.",
+      "story": "rates",
+      "regions": [
+        "India",
+        "Middle East",
+        "Japan",
+        "World"
+      ],
+      "moves": [
+        [
+          "Gold",
+          "d",
+          "-1.38%"
+        ],
+        [
+          "US dollar",
+          "u",
+          "+0.25%"
+        ],
+        [
+          "Yen",
+          "d",
+          "162.91 per $"
+        ]
+      ],
+      "source": "Reuters, via The Korea Times and Investing.com",
+      "url": "https://www.koreatimes.co.kr/world/20261229/world-stocks-under-pressure-dollar-gains-after-us-strike-on-cuba",
+      "added_utc": "2026-12-29T01:50:00Z"
+    },
+    {
+      "id": "2026-12-28-ukraine-warns-of-70-missile-strike",
+      "date": "2026-12-28",
+      "title": "Ukraine warns of a 70-missile Russian strike",
+      "text": "Ukraine's intelligence chief said Russia is preparing a strike with about 70 missiles and hundreds of drones, mainly at energy, water and transport sites, before the New Year pause that starts on 30 Dec.",
+      "story": "ukraine-truce",
+      "regions": [
+        "Eurozone",
+        "UK",
+        "World"
+      ],
+      "moves": [],
+      "source": "Kyiv Independent",
+      "url": "https://kyivindependent.com/russia-preparing-another-massive-strike-ukraines-military-intelligence-warns-as-new-year-ceasefire-approaches/",
+      "added_utc": "2026-12-29T01:50:00Z"
+    },
     {
       "id": "2026-12-28-us-shares-close-slightly-lower",
       "added_utc": "2026-12-28T21:36:00Z",
