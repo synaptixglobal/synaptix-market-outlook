@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-30T13:51:00Z",
+  "updated_utc": "2026-12-30T14:35:00Z",
   "next_update_utc": "2026-12-31T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -3816,6 +3816,21 @@
       "source": "Reuters, via KELO",
       "url": "https://kelo.com/2026/12/30/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap/",
       "added_utc": "2026-12-30T13:51:00Z"
+    },
+    {
+      "id": "2026-12-30-saudi-strikes-kill-12-in-yemen",
+      "time_utc": "2026-12-30T13:35:00Z",
+      "date": "2026-12-30",
+      "title": "Saudi air strikes in Yemen kill dozens",
+      "text": "A Saudi air strike on a vehicle in Al Dalea killed 12 people, the Houthi-run health ministry says, a day after it said a strike on the port of Mocha killed 37. Saudi Arabia has not commented.",
+      "story": "houthi-saudi",
+      "regions": [
+        "Middle East"
+      ],
+      "moves": [],
+      "source": "Reuters, via Business Recorder",
+      "url": "https://www.brecorder.com/news/40456036/saudi-airstrike-kills-12-people-in-yemen-health-ministry-says",
+      "added_utc": "2026-12-30T14:35:00Z"
     }
   ]
 }
