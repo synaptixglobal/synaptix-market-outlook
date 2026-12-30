@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-30T01:49:00Z",
+  "updated_utc": "2026-12-30T02:35:00Z",
   "next_update_utc": "2026-12-30T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -52,7 +52,7 @@
       "id": "us-cuba",
       "short": "US & Cuba",
       "icon": "strike",
-      "status": "New · 28 Dec · updated 29 Dec",
+      "status": "New · 28 Dec · updated 30 Dec",
       "title": "US strikes on Cuba",
       "brief": "Before dawn on 28 Dec, US jets struck a naval shipyard and military sites in Havana. Trump says Cuba was building attack drones and missiles, gave no evidence, and called it 'phase one'. Cuba cut its last ties with the US. Markets moved only for a day.",
       "summary": "Trump said the US dropped 32 precision bombs on military sites and a naval shipyard in Havana on 28 Dec to stop Cuba's attack-drone and missile programme (ABC News, CNBC). Cuba's President Díaz-Canel called it 'a limited but completely unjustified attack' and said one person was injured (Security Council Report). Cuba then ended diplomatic relations with the US, and Trump said 'there could be more' (NBC, ABC News). China and Russia condemned the strike (Axios, France 24). On 29 Dec Putin phoned Díaz-Canel to express 'firm solidarity'; the Kremlin said Trump had not told Putin in advance (Reuters). The UN Security Council met the same day at Cuba's request, and US envoy Mike Waltz defended the strike (AP). Cuba's economy was already short of fuel under a US oil blockade, with long blackouts (AP). In markets, US share futures fell and the dollar rose on 28 Dec, but Asian shares rose on 29 Dec as Cuba did not hit back (The National; Reuters). A CSIS analyst called the market effect 'much more contained' than Iran's (Yahoo Finance).",
@@ -1993,6 +1993,46 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-30-oil-dips-on-us-stock-build",
+      "time_utc": "2026-12-30T01:27:00Z",
+      "date": "2026-12-30",
+      "title": "Oil dips as US stocks rise; Houthi claims shrugged off",
+      "text": "Brent fell 0.8% to $88.62 early on 30 Dec after industry data (API) showed US crude stocks rose 8.5 million barrels last week. Markets largely shrugged off the Houthi claims of strikes on Saudi energy sites. Official US data (EIA) is due next.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "India",
+        "World"
+      ],
+      "moves": [
+        [
+          "Oil",
+          "d",
+          "-0.8%"
+        ]
+      ],
+      "source": "Reuters, via Global Banking & Finance Review",
+      "url": "https://www.globalbankingandfinance.com/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy/",
+      "added_utc": "2026-12-30T02:35:00Z"
+    },
+    {
+      "id": "2026-12-29-trump-hails-cuba-talks",
+      "time_utc": "2026-12-29T23:00:00Z",
+      "date": "2026-12-29",
+      "title": "Trump says talks with Cuba are 'extremely good'",
+      "text": "President Trump said Secretary of State Rubio has been sent to deliver US terms to Cuba and is talking to them 'on a daily basis, an hourly basis', calling the talks 'extremely good'.",
+      "story": "us-cuba",
+      "regions": [
+        "USA",
+        "Brazil",
+        "World"
+      ],
+      "moves": [],
+      "source": "Xinhua; Financial Times",
+      "url": "https://english.news.cn/20261230/da22b0ceca884107a23764d847aebf34/c.html",
+      "added_utc": "2026-12-30T02:35:00Z"
+    },
     {
       "id": "2026-12-29-israeli-intel-on-cuba-drones",
       "time_utc": "2026-12-29T21:40:00Z",
