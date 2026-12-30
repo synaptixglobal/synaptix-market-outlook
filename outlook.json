@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-30T14:35:00Z",
+  "updated_utc": "2026-12-30T17:35:00Z",
   "next_update_utc": "2026-12-31T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -3831,6 +3831,21 @@
       "source": "Reuters, via Business Recorder",
       "url": "https://www.brecorder.com/news/40456036/saudi-airstrike-kills-12-people-in-yemen-health-ministry-says",
       "added_utc": "2026-12-30T14:35:00Z"
+    },
+    {
+      "id": "2026-12-30-nigeria-cenbank-sees-faster-growth-2027",
+      "time_utc": "2026-12-30T16:53:00Z",
+      "date": "2026-12-30",
+      "title": "Nigeria's central bank sees faster growth in 2027",
+      "text": "It expects growth of 5.13% in 2027 (4.63% in 2026) and average inflation slowing to 12.64% from 15.25%. The plan assumes oil at $84 a barrel, output of 1.72 million barrels a day and about 1,320 naira per dollar.",
+      "story": "",
+      "regions": [
+        "Nigeria"
+      ],
+      "moves": [],
+      "source": "Reuters, via Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/nigeria-central-bank-sees-faster-165356359.html",
+      "added_utc": "2026-12-30T17:35:00Z"
     }
   ]
 }
