@@ -1,29 +1,29 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-29T19:40:00Z",
-  "next_update_utc": "2026-12-30T01:47:00Z",
+  "updated_utc": "2026-12-30T01:49:00Z",
+  "next_update_utc": "2026-12-30T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
     {
       "label": "US shares (S&P 500)",
-      "value": "7,419",
-      "change": "-0.16% on 28 Dec",
+      "value": "≈ 7,397",
+      "change": "-0.3% on 29 Dec",
       "dir": "d",
-      "note": "Chip worries after the export bill and the US strike on Cuba weighed. About 5% below its record."
+      "note": "Big tech and chipmakers fell before the US chip law starts on 1 Jan; travel shares slipped after the Cuba strikes."
     },
     {
       "label": "Brent crude oil",
-      "value": "$90.07",
-      "change": "-0.1% at 11:38 GMT, 29 Dec",
-      "dir": "f",
-      "note": "Rose over 1% early on new Hormuz attacks, then gave it back. The February contract expires on 31 Dec. Briefly $126 on 30 Apr."
+      "value": "$87.15",
+      "change": "-1% on 29 Dec (March contract)",
+      "dir": "d",
+      "note": "Thin trading despite new attacks. Quotes now follow March; February, which expires on 31 Dec, trades about $2 higher."
     },
     {
       "label": "Gold",
-      "value": "≈ $3,554",
-      "change": "-1.3% at 18:09 GMT, 29 Dec",
+      "value": "≈ $3,542",
+      "change": "≈ -1.6% on 29 Dec",
       "dir": "d",
-      "note": "A one-month low: the dollar hit a 2026 high and traders see an 85% chance of a US rate rise on 27 Jan. Down more than 16% in 2026, its worst year since 2013."
+      "note": "A one-month low as the dollar hit a 2026 high and traders see an 85% chance of a US rate rise in January."
     },
     {
       "label": "US dollar index",
@@ -44,7 +44,7 @@
       "value": "4.00–4.25%",
       "change": "Raised 9 Dec",
       "dir": "u",
-      "note": "Markets see about an 85% chance of another rise on 27 Jan (CME FedWatch). The minutes of the December meeting come out on 30 Dec."
+      "note": "Markets see about an 85% chance of another rise on 27 Jan and 64% for March (CME FedWatch, via Reuters). The minutes of the December meeting come out on 30 Dec at 19:00 GMT."
     }
   ],
   "stories": [
@@ -610,7 +610,7 @@
     },
     {
       "id": "houthi-saudi",
-      "status": "Escalating · updated 28 Dec",
+      "status": "Escalating · updated 30 Dec",
       "title": "Houthi attacks on Saudi Arabia and the Red Sea route",
       "summary": "Yemen's Houthis have hit five Riyadh office towers since November, including the Faisaliah Tower on 6 Dec, and on 9 Dec claimed new strikes in Riyadh, Jeddah and Jizan. In October a strike on Riyadh airport killed 13 people. They declared a blockade on Saudi Red Sea shipping in July and in September took Yemen's western coast overlooking the Bab el-Mandab strait. On 12 Dec Saudi-led forces shot down Houthi drones and missiles aimed at Riyadh, Houthi-run media said Saudi strikes on Saada killed 55 people, and a Houthi attack on the coast guard in Aden killed four. On 13 Dec the Houthis said a Saudi strike killed six children. The Houthis also claimed attacks on Riyadh, Jeddah port, a gas site and the East-West oil pipeline; these have not been confirmed. On 19 and 24 Dec the Houthis claimed hits on Saudi power stations and on refineries in Yanbu and Riyadh; Saudi Arabia said it shot down the missile and drones, and no damage has been confirmed. On 26 Dec debris from an intercepted Houthi missile killed two women and injured 24 people in Riyadh, the first deaths there since October.",
       "chain": [
@@ -675,7 +675,7 @@
         "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-066-5104193"
       ],
       "short": "Houthis & Saudi",
-      "brief": "Yemen's Houthis keep firing missiles and drones at Saudi cities and energy sites, and Saudi-led forces strike back. They hit a Jeddah power station on 27 Dec, and the Houthis say a Saudi strike on the Red Sea port of Mocha killed 10+ on 28 Dec.",
+      "brief": "Yemen's Houthis keep firing missiles and drones at Saudi cities and energy sites, and Saudi-led forces strike back. They hit a Jeddah power station on 27 Dec, and the Houthis say a Saudi strike on the Red Sea port of Mocha killed 10+ on 28 Dec. Late on 29 Dec they claimed strikes on an Aramco pumping station near Yanbu and told ships to leave seven Saudi Red Sea ports; Saudi Arabia has not confirmed this.",
       "icon": "missile"
     },
     {
@@ -1993,6 +1993,163 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-29-israeli-intel-on-cuba-drones",
+      "time_utc": "2026-12-29T21:40:00Z",
+      "date": "2026-12-29",
+      "title": "Report: Trump was told Iran sent drones to Cuba",
+      "text": "Reuters, citing three people, said Israeli intelligence told President Trump in 2025 that Iran had delivered drones to Cuba that could be used against the US. Trump has cited a Cuban drone threat for the strikes; experts doubt it.",
+      "story": "us-cuba",
+      "regions": [
+        "USA",
+        "Middle East",
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters, via Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/reuters-trump-was-briefed-israeli-intelligence-asserting-cuba-drone",
+      "added_utc": "2026-12-30T01:49:00Z"
+    },
+    {
+      "id": "2026-12-29-houthis-claim-saudi-oil-strikes",
+      "time_utc": "2026-12-29T23:39:00Z",
+      "date": "2026-12-29",
+      "title": "Houthis claim strikes on Saudi oil sites near Yanbu",
+      "text": "Yemen's Houthis said they hit energy sites in Najran and Jazan and an Aramco pumping station near Yanbu, Saudi Arabia's main Red Sea oil outlet, and told ships to leave seven Saudi Red Sea ports. Saudi Arabia has not confirmed the strikes; no output loss has been reported.",
+      "story": "houthi-saudi",
+      "regions": [
+        "Middle East",
+        "India",
+        "Pakistan",
+        "World"
+      ],
+      "moves": [
+        [
+          "Oil",
+          "x",
+          "no clear move yet"
+        ]
+      ],
+      "source": "Reuters, via Yahoo News; AFP",
+      "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-attacked-energy-facilities-233925557.html",
+      "added_utc": "2026-12-30T01:49:00Z"
+    },
+    {
+      "id": "2026-12-29-another-tanker-hit-in-hormuz",
+      "time_utc": "2026-12-29T22:20:00Z",
+      "date": "2026-12-29",
+      "title": "Another tanker hit in the Strait of Hormuz",
+      "text": "UKMTO said a tanker sailing into the Strait was struck by an unknown projectile late on 29 Dec. The crew is safe.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "India",
+        "World"
+      ],
+      "moves": [
+        [
+          "Oil",
+          "x",
+          ""
+        ]
+      ],
+      "source": "Reuters, via Arab News",
+      "url": "https://www.arabnews.pk/middle-east/tanker-hit-by-projectile-during-strait-of-hormuz-transit-ukmto-says-3011444",
+      "added_utc": "2026-12-30T01:49:00Z"
+    },
+    {
+      "id": "2026-12-29-us-shares-slip-on-tech",
+      "time_utc": "2026-12-29T21:21:00Z",
+      "date": "2026-12-29",
+      "title": "US shares slip as big tech falls again",
+      "text": "The S&P 500 fell 0.3%, the Nasdaq 0.6% and the Dow 0.1%. Alphabet and Nvidia led the drop, and chipmakers fell before the US law limiting chip sales to China starts on Friday. Travel shares slipped after the Cuba strikes.",
+      "story": "ai-selloff",
+      "regions": [
+        "USA",
+        "World"
+      ],
+      "moves": [
+        [
+          "US500",
+          "d",
+          "-0.3%"
+        ],
+        [
+          "US100",
+          "d",
+          "≈ -0.6%"
+        ],
+        [
+          "US30",
+          "d",
+          "-0.1%"
+        ]
+      ],
+      "source": "AP, via WPTF",
+      "url": "https://www.wptf.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
+      "added_utc": "2026-12-30T01:49:00Z"
+    },
+    {
+      "id": "2026-12-29-brent-eases-in-thin-trade",
+      "time_utc": "2026-12-29T21:21:00Z",
+      "date": "2026-12-29",
+      "title": "Brent eases 1% in thin year-end trade",
+      "text": "Brent for March fell 1% to $87.15 despite the new tanker attacks. The February contract, which expires on 31 Dec, trades about $2 higher.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "India",
+        "World"
+      ],
+      "moves": [
+        [
+          "Oil",
+          "d",
+          "-1%"
+        ]
+      ],
+      "source": "AP, via WPTF",
+      "url": "https://www.wptf.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
+      "added_utc": "2026-12-30T01:49:00Z"
+    },
+    {
+      "id": "2026-12-29-weak-demand-at-7-year-sale",
+      "time_utc": "2026-12-29T20:07:00Z",
+      "date": "2026-12-29",
+      "title": "Weakest demand in years at a US bond sale",
+      "text": "The $44 billion sale of 7-year US bonds drew its weakest demand in years, at a 4.985% yield. The 10-year yield closed at 5.06%, up from 5.03%, after touching 5.10%.",
+      "story": "rates",
+      "regions": [
+        "USA",
+        "World"
+      ],
+      "moves": [
+        [
+          "Bond yields",
+          "u",
+          "+3 bp"
+        ]
+      ],
+      "source": "Seeking Alpha; AP",
+      "url": "https://seekingalpha.com/news/4687340-u-s-7-year-notes-draw-weakest-demand-in-years-at-final-2026-coupon-auction",
+      "added_utc": "2026-12-30T01:49:00Z"
+    },
+    {
+      "id": "2026-12-29-france-uk-break-with-us-on-cuba",
+      "time_utc": "2026-12-29T19:03:00Z",
+      "date": "2026-12-29",
+      "title": "France and UK break with the US over Cuba",
+      "text": "At an emergency UN Security Council meeting, France and the UK refused to back the US strikes on Cuba; the UK said it had seen no legal basis. Russia and China condemned them. The US said Cuba was a 'direct threat'.",
+      "story": "us-cuba",
+      "regions": [
+        "USA",
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters, via AOL",
+      "url": "https://www.aol.com/articles/france-uk-rare-break-nato-152649000.html",
+      "added_utc": "2026-12-30T01:49:00Z"
+    },
     {
       "id": "2026-12-29-gold-hits-one-month-low",
       "added_utc": "2026-12-29T19:40:00Z",
