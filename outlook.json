@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-30T17:35:00Z",
+  "updated_utc": "2026-12-30T19:02:00Z",
   "next_update_utc": "2026-12-31T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -44,7 +44,7 @@
       "value": "4.00–4.25%",
       "change": "Raised 9 Dec",
       "dir": "u",
-      "note": "Markets see about an 85% chance of another rise on 27 Jan and 64% for March (CME FedWatch, via Reuters). The minutes of the December meeting come out on 30 Dec at 19:00 GMT."
+      "note": "Minutes out 30 Dec: almost all officials see more rises as likely, and a couple saw merit in a 0.5-point rise. Markets see about an 84% chance of a rise on 27 Jan (CME FedWatch, via Reuters)."
     }
   ],
   "stories": [
@@ -874,7 +874,7 @@
     },
     {
       "id": "rates",
-      "status": "Updated 24 Dec, after US PCE inflation",
+      "status": "Updated 30 Dec, after the Fed minutes",
       "title": "Interest rates rising again around the world",
       "summary": "The Fed raised rates to 4.00–4.25% on 9 Dec, and its new forecasts show two more rises in 2027, more than markets expected. US inflation on 10 Dec came in as expected at 3.7%, with core prices a little softer than forecast, but shares and gold still fell sharply the same day. Canada also raised, to 2.75%, while Switzerland held at 0%. On 17 Dec the ECB raised to 2.75% and the Philippines to 5.75% (its fifth rise in a row), while the Bank of England surprised markets by holding at 4.00% on a 5–4 vote. India raised to 6% on 4 Dec, and Pakistan held at 12% on 14 Dec. India's inflation hit 6.17% in November, a 25-month high, and South Africa's rose to 5.4% (petrol up 45% in a year), while Nigeria's eased to 13.92%. On 18 Dec Japan raised to 1.5%, its highest since 1995 and its third rise of 2026, on a 7–2 vote; the yen barely moved and stays weak near 161 per dollar. US PCE inflation on 23 Dec was mixed: core prices rose 0.2% in November as forecast, but all prices were up 3.8% over a year, above the 3.7% forecast and no lower than October, so inflation is not yet falling. The main reason is inflation pushed up by oil. After the data, the dollar index rose 0.2% and the 10-year US bond yield held at about 5.02% (Babypips).",
       "chain": [
@@ -3846,6 +3846,24 @@
       "source": "Reuters, via Yahoo Finance",
       "url": "https://finance.yahoo.com/economy/policy/articles/nigeria-central-bank-sees-faster-165356359.html",
       "added_utc": "2026-12-30T17:35:00Z"
+    },
+    {
+      "id": "2026-12-30-fed-minutes-more-rises-likely",
+      "time_utc": "2026-12-30T19:00:00Z",
+      "date": "2026-12-30",
+      "title": "Fed minutes: almost all officials see more rises",
+      "text": "Minutes of the 8-9 Dec meeting say almost all officials expect further rate rises to be appropriate, and a couple saw some merit in a 0.5-point rise. A majority said inflation was broad based.",
+      "story": "rates",
+      "regions": [
+        "USA",
+        "India",
+        "Middle East",
+        "World"
+      ],
+      "moves": [],
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "added_utc": "2026-12-30T19:02:00Z"
     }
   ]
 }
