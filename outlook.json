@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-30T19:02:00Z",
+  "updated_utc": "2026-12-30T19:35:00Z",
   "next_update_utc": "2026-12-31T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -3864,6 +3864,21 @@
       "source": "Federal Reserve",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
       "added_utc": "2026-12-30T19:02:00Z"
+    },
+    {
+      "id": "2026-12-28-cuba-envoy-threatens-strike-on-us",
+      "date": "2026-12-28",
+      "title": "Cuba's envoy to Iran threatens to strike the US",
+      "text": "Cuba's ambassador in Tehran told Iranian state TV that Cuba 'will launch a military attack on the United States if necessary' and is still weighing its response. Markets did not react.",
+      "story": "us-cuba",
+      "regions": [
+        "USA",
+        "World"
+      ],
+      "moves": [],
+      "source": "Anadolu Agency",
+      "url": "https://aa.com.tr/en/americas/cuba-will-strike-us-if-necessary-envoy-to-iran-warns-after-attack-on-havana/4173987",
+      "added_utc": "2026-12-30T19:35:00Z"
     }
   ]
 }
