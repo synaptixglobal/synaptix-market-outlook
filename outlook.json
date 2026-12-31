@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-31T06:35:00Z",
+  "updated_utc": "2026-12-31T07:35:00Z",
   "next_update_utc": "2026-12-31T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -1826,6 +1826,23 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-31-iran-claims-seven-tankers-hit-mines",
+      "time_utc": "2026-12-31T07:20:00Z",
+      "date": "2026-12-31",
+      "title": "Iran claims seven tankers hit mines in Hormuz",
+      "text": "Iranian state media, citing the army, said seven tankers caught fire after hitting naval mines in the Strait since late on 30 Dec. Reuters could not verify it, and the US has called earlier mine claims false.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "India",
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters, via Asharq Al-Awsat",
+      "url": "https://english.aawsat.com/world/5358737-iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-hormuz",
+      "added_utc": "2026-12-31T07:35:00Z"
+    },
     {
       "id": "2026-12-31-us-intel-no-cuba-missile-program",
       "time_utc": "2026-12-31T05:32:00Z",
