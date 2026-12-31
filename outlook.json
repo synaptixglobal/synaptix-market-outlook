@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-31T14:35:00Z",
+  "updated_utc": "2026-12-31T15:35:00Z",
   "next_update_utc": "2027-01-01T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -1774,6 +1774,45 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-31-india-bonds-worst-year-since-2022",
+      "time_utc": "2026-12-31T15:10:00Z",
+      "date": "2026-12-31",
+      "title": "Indian bonds have their worst year since 2022",
+      "text": "Reuters says Indian government bonds are ending their worst year since 2022, hurt by the oil shock and rate rises.",
+      "regions": [
+        "India"
+      ],
+      "moves": [],
+      "source": "Reuters",
+      "url": "https://reut.rs/4gxwezG",
+      "added_utc": "2026-12-31T15:35:00Z"
+    },
+    {
+      "id": "2026-12-31-dollar-best-year-since-2015",
+      "time_utc": "2026-12-31T14:45:00Z",
+      "date": "2026-12-31",
+      "title": "Dollar heads for its best year since 2015",
+      "text": "Reuters says the dollar is heading for its best year since 2015. By our count from ECB rates, the dollar index is up about 9% in 2026, from 98.2 to about 107, helped by US rate rises and money flowing into US assets.",
+      "story": "rates",
+      "regions": [
+        "World",
+        "India",
+        "Middle East",
+        "Nigeria",
+        "South Africa"
+      ],
+      "moves": [
+        [
+          "US dollar",
+          "u",
+          "about +9% in 2026"
+        ]
+      ],
+      "source": "Reuters; Report.az (Reuters poll)",
+      "url": "https://report.az/en/economy/us-dollar-index-rises-around-8-in-2026-on-track-for-best-annual-performance-since-2015",
+      "added_utc": "2026-12-31T15:35:00Z"
+    },
     {
       "id": "2026-12-31-houthis-lay-mines-southern-red-sea",
       "time_utc": "2026-12-31T14:15:00Z",
