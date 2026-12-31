@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-31T07:35:00Z",
+  "updated_utc": "2026-12-31T09:35:00Z",
   "next_update_utc": "2026-12-31T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -13,17 +13,17 @@
     },
     {
       "label": "Brent crude oil",
-      "value": "$86.33",
-      "change": "+2.4% at 01:15 GMT, 31 Dec",
+      "value": "$87.80",
+      "change": "+4.1% on 31 Dec morning (March contract)",
       "dir": "u",
-      "note": "Up after Houthi strikes aimed at Riyadh, a day after a 3% fall on a big rise in US crude stocks."
+      "note": "Up on a report that Trump is weighing new major strikes on Iran, after Houthi strikes aimed at Riyadh overnight."
     },
     {
       "label": "Gold",
-      "value": "≈ $3,525",
-      "change": "-0.6% on 30 Dec",
-      "dir": "d",
-      "note": "A five-week low after the Fed minutes. Set for its biggest yearly fall since 2013."
+      "value": "≈ $3,561",
+      "change": "+1.0% on 31 Dec morning",
+      "dir": "u",
+      "note": "Bouncing from a five-week low as Iran risk rises. Still set for its biggest yearly fall since 2013."
     },
     {
       "label": "US dollar index",
@@ -1826,6 +1826,44 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-31-oil-jumps-4pct-on-iran-strike-report",
+      "time_utc": "2026-12-31T09:00:00Z",
+      "date": "2026-12-31",
+      "title": "Oil jumps 4% on report of new Iran strikes",
+      "text": "Brent rose 4.1% to $87.80 after the New York Times said Trump is weighing new major strikes on Iran; no decision has been made. Gold rose 1% to $3,561, the 10-year yield climbed to 5.13%, and US share futures fell about 0.4%. Iran warned a new US attack would threaten the whole region (Reuters).",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "India",
+        "World"
+      ],
+      "moves": [
+        [
+          "Oil",
+          "u",
+          "+4.1%"
+        ],
+        [
+          "Gold",
+          "u",
+          "+1.0%"
+        ],
+        [
+          "Bond yields",
+          "u",
+          "+6 bp"
+        ],
+        [
+          "US500",
+          "d",
+          "futures -0.4%"
+        ]
+      ],
+      "source": "Bloomberg, via Swissinfo; Reuters",
+      "url": "https://www.swissinfo.ch/eng/oil-jolt-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744",
+      "added_utc": "2026-12-31T09:35:00Z"
+    },
     {
       "id": "2026-12-31-iran-claims-seven-tankers-hit-mines",
       "time_utc": "2026-12-31T07:20:00Z",
