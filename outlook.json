@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-31T01:52:00Z",
+  "updated_utc": "2026-12-31T02:35:00Z",
   "next_update_utc": "2026-12-31T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -13,10 +13,10 @@
     },
     {
       "label": "Brent crude oil",
-      "value": "≈ $87",
-      "change": "-2.6% on 30 Dec (Feb contract)",
-      "dir": "d",
-      "note": "Official data showed US crude stocks up 5 million barrels. February expires on 31 Dec; March trades about $2 lower."
+      "value": "$86.33",
+      "change": "+2.4% at 01:15 GMT, 31 Dec",
+      "dir": "u",
+      "note": "Up after Houthi strikes aimed at Riyadh, a day after a 3% fall on a big rise in US crude stocks."
     },
     {
       "label": "Gold",
@@ -611,7 +611,7 @@
     },
     {
       "id": "houthi-saudi",
-      "status": "Escalating · updated 30 Dec",
+      "status": "Escalating · updated 31 Dec",
       "title": "Houthi attacks on Saudi Arabia and the Red Sea route",
       "summary": "Yemen's Houthis have hit five Riyadh office towers since November, including the Faisaliah Tower on 6 Dec, and on 9 Dec claimed new strikes in Riyadh, Jeddah and Jizan. In October a strike on Riyadh airport killed 13 people. They declared a blockade on Saudi Red Sea shipping in July and in September took Yemen's western coast overlooking the Bab el-Mandab strait. On 12 Dec Saudi-led forces shot down Houthi drones and missiles aimed at Riyadh, Houthi-run media said Saudi strikes on Saada killed 55 people, and a Houthi attack on the coast guard in Aden killed four. On 13 Dec the Houthis said a Saudi strike killed six children. The Houthis also claimed attacks on Riyadh, Jeddah port, a gas site and the East-West oil pipeline; these have not been confirmed. On 19 and 24 Dec the Houthis claimed hits on Saudi power stations and on refineries in Yanbu and Riyadh; Saudi Arabia said it shot down the missile and drones, and no damage has been confirmed. On 26 Dec debris from an intercepted Houthi missile killed two women and injured 24 people in Riyadh, the first deaths there since October.",
       "chain": [
@@ -1826,6 +1826,29 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-31-houthi-warning-riyadh-oil-jumps",
+      "time_utc": "2026-12-31T01:15:00Z",
+      "date": "2026-12-31",
+      "title": "Houthis target Riyadh; oil jumps 2.4%",
+      "text": "The Houthis told people to leave Al Majdoul Tower in Riyadh and say they hit four Saudi sites late on 30 Dec. Saudi Arabia issued a danger alert, lifted about 10 minutes later, with no damage reported. Brent rose 2.4% to $86.33 by 01:15 GMT after a 3% fall on 30 Dec.",
+      "story": "houthi-saudi",
+      "regions": [
+        "Middle East",
+        "India",
+        "World"
+      ],
+      "moves": [
+        [
+          "Oil",
+          "u",
+          "+2.4%"
+        ]
+      ],
+      "source": "Reuters, via Investing.com",
+      "url": "https://au.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-4858759",
+      "added_utc": "2026-12-31T02:35:00Z"
+    },
     {
       "id": "2026-12-30-us-shares-fall-after-fed-minutes",
       "time_utc": "2026-12-30T21:00:00Z",
