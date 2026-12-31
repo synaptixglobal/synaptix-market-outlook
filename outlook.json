@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-31T19:35:00Z",
+  "updated_utc": "2026-12-31T22:35:00Z",
   "next_update_utc": "2027-01-01T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -1025,61 +1025,6 @@
       ]
     ],
     [
-      "2027-01-01T05:00:00Z",
-      "USA",
-      "Tariffs",
-      "US 50% tariffs on Canadian cars, parts and steel due",
-      0,
-      "Trump said in August that tariffs on Canadian cars, trucks, car parts and steel go to 50% on 1 Jan. No order had been signed by 22 Dec, and the US ambassador says the date could move if talks progress.",
-      "Canadian-built cars pay 25% now. When Trump announced the 50% rate in August, Ford shares fell 3.3% and GM 1.1% that day (24/7 Wall St.).",
-      [
-        "If the 50% starts",
-        [
-          [
-            "Canadian dollar",
-            "d"
-          ],
-          [
-            "Car makers' shares",
-            "d"
-          ],
-          [
-            "US car prices",
-            "u"
-          ],
-          [
-            "Steel prices",
-            "u"
-          ]
-        ]
-      ],
-      [
-        "If it is delayed or a deal is made",
-        [
-          [
-            "Canadian dollar",
-            "u"
-          ],
-          [
-            "Car makers' shares",
-            "u"
-          ],
-          [
-            "US500",
-            "f"
-          ],
-          [
-            "Steel prices",
-            "f"
-          ]
-        ]
-      ],
-      1,
-      [
-        "World"
-      ]
-    ],
-    [
       "2027-01-01T11:00:00Z",
       "Pakistan",
       "Inflation",
@@ -1829,6 +1774,37 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-31-nigeria-recalls-un-ambassador-cuba",
+      "time_utc": "2026-12-31T21:50:00Z",
+      "date": "2026-12-31",
+      "title": "Nigeria recalls its UN ambassador over Cuba remarks",
+      "text": "Reuters says Nigeria has recalled its UN ambassador over reported remarks about the US strikes on Cuba.",
+      "story": "us-cuba",
+      "regions": [
+        "Nigeria",
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters",
+      "url": "https://reut.rs/4AWIcuf",
+      "added_utc": "2026-12-31T22:35:00Z"
+    },
+    {
+      "id": "2026-12-31-us-raises-canada-car-tariff-to-35pct",
+      "time_utc": "2026-12-31T22:00:00Z",
+      "date": "2026-12-31",
+      "title": "US raises tariff on Canadian cars to 35%, not 50%",
+      "text": "Hours before the 1 Jan deadline, Trump signed an order raising the tariff on Canadian passenger cars and core car parts from 25% to 35%, below the 50% he threatened. Cars and parts that meet the USMCA rules pay only on their non-US content. It starts within a week of a Commerce Department notice. Steel was not in this order.",
+      "story": "tariffs",
+      "regions": [
+        "World"
+      ],
+      "moves": [],
+      "source": "White House; Reuters",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+      "added_utc": "2026-12-31T22:35:00Z"
+    },
     {
       "id": "2026-12-31-traders-expect-three-fed-hikes-by-june",
       "time_utc": "2026-12-31T18:35:00Z",
