@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-31T04:35:00Z",
+  "updated_utc": "2026-12-31T06:35:00Z",
   "next_update_utc": "2026-12-31T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -1826,6 +1826,22 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-31-us-intel-no-cuba-missile-program",
+      "time_utc": "2026-12-31T05:32:00Z",
+      "date": "2026-12-31",
+      "title": "US intelligence finds no Cuban missile programme",
+      "text": "Three people familiar with US intelligence told Reuters the agencies have not found that Cuba is developing or testing missiles that can reach the US, as Trump cited for the strikes. Experts called the drones in the White House photos crude.",
+      "story": "us-cuba",
+      "regions": [
+        "USA",
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters, via Khaleej Times",
+      "url": "https://www.khaleejtimes.com/world/americas/no-us-intelligence-cuba-is-developing-missiles-cited-by-trump",
+      "added_utc": "2026-12-31T06:35:00Z"
+    },
     {
       "id": "2026-12-31-us-ends-south-africa-trade-preferences",
       "time_utc": "2026-12-31T03:56:00Z",
