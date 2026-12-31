@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-31T02:35:00Z",
+  "updated_utc": "2026-12-31T04:35:00Z",
   "next_update_utc": "2026-12-31T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -772,7 +772,7 @@
     },
     {
       "id": "tariffs",
-      "status": "Proposed 25 Nov 2026 · updated 28 Dec",
+      "status": "Proposed 25 Nov 2026 · updated 31 Dec",
       "title": "New US tariffs on 16 countries, including China and India",
       "summary": "The US plans new tariffs to replace the ones the Supreme Court struck down. China faces 20% on top of the existing 25%. India agreed a deal on 14 Dec that sets its rate at 17% (see the story above). Vietnam, which faced 20% or 35%, also agreed a pact on 14 Dec: it will drop tariffs on nearly all US goods, but the US rate on Vietnam has not been published. The EU, Japan, Korea, Taiwan, Switzerland and several Southeast Asian countries are also on the list. Meanwhile the EU approved signing its free trade agreement with India on 9 Dec, and the US House voted to ban Chinese cars until at least 2042. On 10 Dec Trump said the US–China trade truce, due to end on 10 Jan, will be extended, and that China is 'going to buy a lot more soybeans'. He hosted Xi for talks and a private dinner on 15 Dec as the G20 closed, their fourth meeting this year, but no truce extension was announced. China's state media said Trump is willing to export more chips to China; Washington has not confirmed this. At the summit Xi criticised protectionism, while Trump defended tariffs. On 21 Dec Congress sent President Trump a bill that tightens exports of advanced AI chips to China (Senate unanimous, House 331–0), after hearings on Nvidia chips smuggled into China. On 23 Dec the US Treasury and trade office extended the US–China truce by six months, to 10 July, and China confirmed it the next day.",
       "chain": [
@@ -1826,6 +1826,38 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-31-us-ends-south-africa-trade-preferences",
+      "time_utc": "2026-12-31T03:56:00Z",
+      "date": "2026-12-31",
+      "title": "US ends South Africa's duty-free trade status",
+      "text": "Trump signed a proclamation removing South Africa and Rwanda from the US duty-free trade programme for sub-Saharan Africa (AGOA) from 1 Jan, so their goods lose tariff-free entry.",
+      "story": "tariffs",
+      "regions": [
+        "South Africa",
+        "USA"
+      ],
+      "moves": [],
+      "source": "Reuters, via KELO; White House",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/",
+      "added_utc": "2026-12-31T04:35:00Z"
+    },
+    {
+      "id": "2026-12-31-us-15pct-tariff-refined-copper",
+      "time_utc": "2026-12-31T02:55:00Z",
+      "date": "2026-12-31",
+      "title": "US puts a 15% tariff on refined copper",
+      "text": "A 15% duty on refined copper imports starts on 1 Jan and rises to 30% on 1 Jan 2028, after a security review that began in February 2025. The US also wants talks with trading partners.",
+      "story": "tariffs",
+      "regions": [
+        "USA",
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters, via KELO",
+      "url": "https://kelo.com/2026/12/30/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1/",
+      "added_utc": "2026-12-31T04:35:00Z"
+    },
     {
       "id": "2026-12-31-houthi-warning-riyadh-oil-jumps",
       "time_utc": "2026-12-31T01:15:00Z",
