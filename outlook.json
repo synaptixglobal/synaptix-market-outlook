@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-31T13:49:00Z",
+  "updated_utc": "2026-12-31T14:35:00Z",
   "next_update_utc": "2027-01-01T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -647,6 +647,7 @@
       ],
       "last": "From late 2023, Houthi attacks on Red Sea ships forced many vessels to sail around Africa, which cut Suez Canal traffic sharply and raised freight costs for more than a year.",
       "watch": [
+        "Mines in the southern Red Sea: the coalition says it removed 26 drifting mines on 31 Dec. Any ship hit there would raise shipping and oil costs",
         "Any confirmed hit on Saudi oil sites or Red Sea export terminals such as Yanbu: this would matter far more than office towers",
         "Whether Saudi Arabia responds 'firmly' after the Riyadh deaths",
         "Saudi shares (Tadawul) and Aramco when markets trade",
@@ -1773,6 +1774,23 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-31-houthis-lay-mines-southern-red-sea",
+      "time_utc": "2026-12-31T14:15:00Z",
+      "date": "2026-12-31",
+      "title": "Coalition says Houthis are laying Red Sea mines",
+      "text": "The Saudi-led coalition says the Houthis have begun laying drifting naval mines along shipping routes in the southern Red Sea, and that it found and removed 26 of them.",
+      "story": "houthi-saudi",
+      "regions": [
+        "Middle East",
+        "India",
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters; Arab News",
+      "url": "https://www.arabnews.pk/saudi-arabia/coalition-accuses-houthis-of-planting-naval-mines-in-southern-red-sea-3011597",
+      "added_utc": "2026-12-31T14:35:00Z"
+    },
     {
       "id": "2026-12-31-oil-up-6pct-biggest-year-since-2021",
       "time_utc": "2026-12-31T10:15:00Z",
