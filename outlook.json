@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-31T16:34:00Z",
+  "updated_utc": "2026-12-31T18:35:00Z",
   "next_update_utc": "2027-01-01T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -1025,6 +1025,61 @@
       ]
     ],
     [
+      "2027-01-01T05:00:00Z",
+      "USA",
+      "Tariffs",
+      "US 50% tariffs on Canadian cars, parts and steel due",
+      0,
+      "Trump said in August that tariffs on Canadian cars, trucks, car parts and steel go to 50% on 1 Jan. No order had been signed by 22 Dec, and the US ambassador says the date could move if talks progress.",
+      "Canadian-built cars pay 25% now. When Trump announced the 50% rate in August, Ford shares fell 3.3% and GM 1.1% that day (24/7 Wall St.).",
+      [
+        "If the 50% starts",
+        [
+          [
+            "Canadian dollar",
+            "d"
+          ],
+          [
+            "Car makers' shares",
+            "d"
+          ],
+          [
+            "US car prices",
+            "u"
+          ],
+          [
+            "Steel prices",
+            "u"
+          ]
+        ]
+      ],
+      [
+        "If it is delayed or a deal is made",
+        [
+          [
+            "Canadian dollar",
+            "u"
+          ],
+          [
+            "Car makers' shares",
+            "u"
+          ],
+          [
+            "US500",
+            "f"
+          ],
+          [
+            "Steel prices",
+            "f"
+          ]
+        ]
+      ],
+      1,
+      [
+        "World"
+      ]
+    ],
+    [
       "2027-01-01T11:00:00Z",
       "Pakistan",
       "Inflation",
@@ -1774,6 +1829,21 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-31-canada-50pct-tariff-deadline",
+      "time_utc": "2026-12-31T18:28:00Z",
+      "date": "2026-12-31",
+      "title": "US 50% tariffs on Canadian cars and steel due 1 Jan",
+      "text": "Trump's threatened 50% tariffs on Canadian cars, trucks, car parts and steel are due from 1 Jan. As of 22 Dec no order had been signed, and the US ambassador says the date could move if talks make progress. Canadian-built cars pay 25% today.",
+      "story": "tariffs",
+      "regions": [
+        "World"
+      ],
+      "moves": [],
+      "source": "Financial Times; CTV News; Money.ca",
+      "url": "https://www.ctvnews.ca/world/trumps-tariffs/article/trump-could-put-off-threatened-jan-1-tariffs-if-trade-talks-see-progress-hoekstra/",
+      "added_utc": "2026-12-31T18:35:00Z"
+    },
     {
       "id": "2026-12-31-troops-posted-in-havana",
       "time_utc": "2026-12-31T15:40:00Z",
