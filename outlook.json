@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-31T15:35:00Z",
+  "updated_utc": "2026-12-31T16:34:00Z",
   "next_update_utc": "2027-01-01T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -1774,6 +1774,21 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-31-troops-posted-in-havana",
+      "time_utc": "2026-12-31T15:40:00Z",
+      "date": "2026-12-31",
+      "title": "Soldiers and armed vehicles posted in Havana",
+      "text": "Reuters reporters saw armed military vehicles and soldiers posted in Cuba's capital, three days after the US strikes on Cuba.",
+      "story": "us-cuba",
+      "regions": [
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters",
+      "url": "https://reut.rs/4kgDWzc",
+      "added_utc": "2026-12-31T16:34:00Z"
+    },
     {
       "id": "2026-12-31-india-bonds-worst-year-since-2022",
       "time_utc": "2026-12-31T15:10:00Z",
