@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-31T18:35:00Z",
+  "updated_utc": "2026-12-31T19:35:00Z",
   "next_update_utc": "2027-01-01T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -1829,6 +1829,38 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-31-traders-expect-three-fed-hikes-by-june",
+      "time_utc": "2026-12-31T18:35:00Z",
+      "date": "2026-12-31",
+      "title": "Traders expect three Fed rate rises by June",
+      "text": "Reuters says traders now expect three US rate rises by June, as the risk of higher inflation grows.",
+      "story": "rates",
+      "regions": [
+        "World",
+        "India",
+        "Middle East"
+      ],
+      "moves": [],
+      "source": "Reuters",
+      "url": "https://reut.rs/4kGBAv0",
+      "added_utc": "2026-12-31T19:35:00Z"
+    },
+    {
+      "id": "2026-12-31-trump-working-to-get-americans-out-of-cuba",
+      "time_utc": "2026-12-31T19:05:00Z",
+      "date": "2026-12-31",
+      "title": "Trump says the US is working to get Americans out of Cuba",
+      "text": "Trump told NBC News his administration is \"working to get them out\", speaking of Americans stranded in Cuba. He gave no other details.",
+      "story": "us-cuba",
+      "regions": [
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters; NBC News; Jerusalem Post",
+      "url": "https://www.jpost.com/international/article-920007",
+      "added_utc": "2026-12-31T19:35:00Z"
+    },
     {
       "id": "2026-12-31-canada-50pct-tariff-deadline",
       "time_utc": "2026-12-31T18:28:00Z",
