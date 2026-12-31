@@ -1,29 +1,29 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-31T09:35:00Z",
-  "next_update_utc": "2026-12-31T13:47:00Z",
+  "updated_utc": "2026-12-31T13:49:00Z",
+  "next_update_utc": "2027-01-01T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
     {
       "label": "US shares (S&P 500)",
       "value": "≈ 7,331",
-      "change": "-0.8% on 30 Dec",
+      "change": "futures -0.4% on 31 Dec",
       "dir": "d",
-      "note": "A third day of falls after the Fed minutes hinted at more rate rises. The Dow closed back below 50,000."
+      "note": "Futures fell as oil and bond yields jumped on the Iran report. Wall Street is set for its weakest year since 2022."
     },
     {
       "label": "Brent crude oil",
-      "value": "$87.80",
-      "change": "+4.1% on 31 Dec morning (March contract)",
+      "value": "$89.42",
+      "change": "+6% at 10:15 GMT, 31 Dec",
       "dir": "u",
-      "note": "Up on a report that Trump is weighing new major strikes on Iran, after Houthi strikes aimed at Riyadh overnight."
+      "note": "Up on a report that Trump is weighing new strikes on Iran and on Houthi attacks on Saudi Arabia. Up about 45% in 2026."
     },
     {
       "label": "Gold",
-      "value": "≈ $3,561",
-      "change": "+1.0% on 31 Dec morning",
+      "value": "≈ $3,550",
+      "change": "+0.8% at 11:00 GMT, 31 Dec",
       "dir": "u",
-      "note": "Bouncing from a five-week low as Iran risk rises. Still set for its biggest yearly fall since 2013."
+      "note": "Bouncing from a five-week low as Iran risk rises, but set for its biggest yearly fall since 2013 (about -18%)."
     },
     {
       "label": "US dollar index",
@@ -875,7 +875,7 @@
     },
     {
       "id": "rates",
-      "status": "Updated 30 Dec, after the Fed minutes",
+      "status": "Updated 31 Dec · 10-year yield at 5.14%",
       "title": "Interest rates rising again around the world",
       "summary": "The Fed raised rates to 4.00–4.25% on 9 Dec, and its new forecasts show two more rises in 2027, more than markets expected. US inflation on 10 Dec came in as expected at 3.7%, with core prices a little softer than forecast, but shares and gold still fell sharply the same day. Canada also raised, to 2.75%, while Switzerland held at 0%. On 17 Dec the ECB raised to 2.75% and the Philippines to 5.75% (its fifth rise in a row), while the Bank of England surprised markets by holding at 4.00% on a 5–4 vote. India raised to 6% on 4 Dec, and Pakistan held at 12% on 14 Dec. India's inflation hit 6.17% in November, a 25-month high, and South Africa's rose to 5.4% (petrol up 45% in a year), while Nigeria's eased to 13.92%. On 18 Dec Japan raised to 1.5%, its highest since 1995 and its third rise of 2026, on a 7–2 vote; the yen barely moved and stays weak near 161 per dollar. US PCE inflation on 23 Dec was mixed: core prices rose 0.2% in November as forecast, but all prices were up 3.8% over a year, above the 3.7% forecast and no lower than October, so inflation is not yet falling. The main reason is inflation pushed up by oil. After the data, the dollar index rose 0.2% and the 10-year US bond yield held at about 5.02% (Babypips).",
       "chain": [
@@ -966,59 +966,6 @@
     }
   ],
   "calendar": [
-    [
-      "2026-12-31T08:00:00Z",
-      "Kenya",
-      "Inflation",
-      "Kenya inflation (December)",
-      0,
-      "November was 7.6%, just above the central bank's 7.5% ceiling, with transport up 16.9% because of fuel. Brent's jump this week may show up in January pump prices.",
-      "On 9 Dec the central bank held at 8.75% despite November's rise.",
-      [
-        "If above 7.5% again",
-        [
-          [
-            "Kenyan shilling",
-            "x"
-          ],
-          [
-            "Kenya bond yields",
-            "u"
-          ],
-          [
-            "Loan rates",
-            "u"
-          ],
-          [
-            "Nairobi shares",
-            "d"
-          ]
-        ]
-      ],
-      [
-        "If back inside the range",
-        [
-          [
-            "Kenya bond yields",
-            "d"
-          ],
-          [
-            "Nairobi shares",
-            "u"
-          ],
-          [
-            "Kenyan shilling",
-            "f"
-          ],
-          [
-            "Loan rates",
-            "f"
-          ]
-        ]
-      ],
-      1,
-      []
-    ],
     [
       "2027-01-01T00:00:00Z",
       "Middle East",
@@ -1826,6 +1773,157 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-31-oil-up-6pct-biggest-year-since-2021",
+      "time_utc": "2026-12-31T10:15:00Z",
+      "date": "2026-12-31",
+      "title": "Oil up 6%, set for its biggest year since 2021",
+      "text": "Brent rose $5.10 (6%) to $89.42 by 10:15 GMT on the Iran strike report and the Houthi attacks on Saudi Arabia. It is up about 45% in 2026. Saxo Bank says thin holiday trading made the jump bigger.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "India",
+        "Pakistan",
+        "Philippines",
+        "World"
+      ],
+      "moves": [
+        [
+          "Oil",
+          "u",
+          "+6%"
+        ]
+      ],
+      "source": "Reuters, via Business Recorder",
+      "url": "https://www.brecorder.com/news/40456135/oil-prices-up-6-after-report-that-us-is-weighing-new-iran-strikes",
+      "added_utc": "2026-12-31T13:49:00Z"
+    },
+    {
+      "id": "2026-12-31-us-10yr-yield-5-14",
+      "time_utc": "2026-12-31T11:48:00Z",
+      "date": "2026-12-31",
+      "title": "US 10-year yield rises to 5.14%",
+      "text": "The 10-year yield rose 8 basis points to 5.14% as oil jumped, on course for its first year-end above 5% since 2001. The 2-year rose to 4.81%, and S&P 500 futures were down 0.4%.",
+      "story": "rates",
+      "regions": [
+        "USA",
+        "India",
+        "World"
+      ],
+      "moves": [
+        [
+          "Bond yields",
+          "u",
+          "+8 bp"
+        ],
+        [
+          "US500",
+          "d",
+          "futures -0.4%"
+        ]
+      ],
+      "source": "Quartz",
+      "url": "https://qz.com/treasury-yield-oil-jumps-trump-iran-strikes-123126",
+      "added_utc": "2026-12-31T13:49:00Z"
+    },
+    {
+      "id": "2026-12-31-rupee-ends-2026-at-93-46",
+      "time_utc": "2026-12-31T10:30:00Z",
+      "date": "2026-12-31",
+      "title": "Rupee ends 2026 at 93.46, a ninth yearly fall",
+      "text": "The rupee closed slightly stronger at 93.46 per dollar but lost about 4% in 2026, after a record low of 96.96 in May. Indian shares had their first yearly loss in 11 years.",
+      "story": "",
+      "regions": [
+        "India"
+      ],
+      "moves": [
+        [
+          "Indian rupee",
+          "u",
+          "93.46 per $"
+        ]
+      ],
+      "source": "Reuters, via Business Recorder",
+      "url": "https://www.brecorder.com/news/40456178/indian-rupee-falls-for-ninth-year-as-oil-outflows-test-rbi-defences",
+      "added_utc": "2026-12-31T13:49:00Z"
+    },
+    {
+      "id": "2026-12-31-us-jobless-claims-188k",
+      "time_utc": "2026-12-31T13:30:00Z",
+      "date": "2026-12-31",
+      "title": "US jobless claims rise to 188,000",
+      "text": "First-time claims rose to 188,000 from 182,000, close to the 189,000 forecast. People still on benefits fell to 1.637 million.",
+      "story": "rates",
+      "regions": [
+        "USA"
+      ],
+      "moves": [],
+      "source": "US Labor Department, via ActionForex",
+      "url": "https://www.actionforex.com/live-comments/665501-us-initial-jobless-claims-rise-to-188k-but-continuing-claims-extend-decline/",
+      "added_utc": "2026-12-31T13:49:00Z"
+    },
+    {
+      "id": "2026-12-31-country-garden-suspends-payments",
+      "time_utc": "2026-12-31T13:40:00Z",
+      "date": "2026-12-31",
+      "title": "Country Garden suspends payments on $12bn debt",
+      "text": "Chinese property developer Country Garden suspended payments on more than $12 billion of offshore debt.",
+      "story": "",
+      "regions": [
+        "China",
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters",
+      "url": "https://reut.rs/4m7KfaY",
+      "added_utc": "2026-12-31T13:49:00Z"
+    },
+    {
+      "id": "2026-12-31-petronet-lng-force-majeure",
+      "time_utc": "2026-12-31T13:15:00Z",
+      "date": "2026-12-31",
+      "title": "India's Petronet extends LNG force majeure",
+      "text": "India's biggest gas importer renewed force majeure on its LNG supplies because the disruption to Qatari shipments continues.",
+      "story": "hormuz",
+      "regions": [
+        "India",
+        "Middle East"
+      ],
+      "moves": [],
+      "source": "Reuters",
+      "url": "https://reut.rs/4AORpoc",
+      "added_utc": "2026-12-31T13:49:00Z"
+    },
+    {
+      "id": "2026-12-31-russia-says-ukraine-broke-truce",
+      "time_utc": "2026-12-31T10:40:00Z",
+      "date": "2026-12-31",
+      "title": "Russia says Ukraine broke the New Year truce",
+      "text": "Russia accused Ukraine of breaking the New Year pause, while the two sides exchanged 700 prisoners of war.",
+      "story": "ukraine-truce",
+      "regions": [
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters",
+      "url": "https://reut.rs/4kgsCDg",
+      "added_utc": "2026-12-31T13:49:00Z"
+    },
+    {
+      "id": "2026-12-31-xi-china-growth-4-6",
+      "time_utc": "2026-12-31T10:45:00Z",
+      "date": "2026-12-31",
+      "title": "Xi says China grew about 4.6% in 2026",
+      "text": "President Xi said China met its main economic goals this year and expects growth of about 4.6%.",
+      "story": "",
+      "regions": [
+        "China"
+      ],
+      "moves": [],
+      "source": "Reuters",
+      "url": "https://reut.rs/4g3Rop7",
+      "added_utc": "2026-12-31T13:49:00Z"
+    },
     {
       "id": "2026-12-31-oil-jumps-4pct-on-iran-strike-report",
       "time_utc": "2026-12-31T09:00:00Z",
