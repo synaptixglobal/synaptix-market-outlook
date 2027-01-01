@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2027-01-01T16:35:00Z",
+  "updated_utc": "2027-01-01T18:35:00Z",
   "next_update_utc": "2027-01-02T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -1664,6 +1664,23 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2027-01-01-iran-plans-regional-meeting-tehran",
+      "time_utc": "2027-01-01T03:09:00Z",
+      "date": "2027-01-01",
+      "title": "Iran plans a regional meeting in Tehran",
+      "text": "Iran says it will host a meeting of regional countries to show it is serious about talks. Axios says the foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt and Pakistan are invited for Sunday.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "Pakistan",
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters, via GMA News; FT",
+      "url": "https://www.gmanetwork.com/news/topstories/world/1014282/trump-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/story/",
+      "added_utc": "2027-01-01T18:35:00Z"
+    },
     {
       "id": "2027-01-01-saudi-67bn-borrowing-plan-2027",
       "time_utc": "2027-01-01T16:34:00Z",
