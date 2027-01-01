@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2027-01-01T15:35:00Z",
+  "updated_utc": "2027-01-01T16:35:00Z",
   "next_update_utc": "2027-01-02T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -1664,6 +1664,20 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2027-01-01-saudi-67bn-borrowing-plan-2027",
+      "time_utc": "2027-01-01T16:34:00Z",
+      "date": "2027-01-01",
+      "title": "Saudi Arabia plans $67 billion of borrowing in 2027",
+      "text": "Reuters says Saudi Arabia has approved a $67 billion borrowing plan for 2027 as its economy comes under pressure.",
+      "regions": [
+        "Middle East"
+      ],
+      "moves": [],
+      "source": "Reuters",
+      "url": "https://reut.rs/3Yb1SNd",
+      "added_utc": "2027-01-01T16:35:00Z"
+    },
     {
       "id": "2027-01-01-us-chip-curbs-china-to-become-law",
       "time_utc": "2027-01-01T15:01:00Z",
