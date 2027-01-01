@@ -1,7 +1,7 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2027-01-01T12:35:00Z",
-  "next_update_utc": "2027-01-01T13:47:00Z",
+  "updated_utc": "2027-01-01T13:49:00Z",
+  "next_update_utc": "2027-01-02T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
     {
@@ -968,59 +968,6 @@
   ],
   "calendar": [
     [
-      "2027-01-01T11:00:00Z",
-      "Pakistan",
-      "Inflation",
-      "Pakistan inflation (December)",
-      0,
-      "November was 9.7%, down thanks to cheaper petrol. Usually published on the first working day of the month, so it may come on 1 or 2 Jan.",
-      "The State Bank held at 12% on 14 Dec; a fall would keep cut hopes alive for 2027.",
-      [
-        "If it rises",
-        [
-          [
-            "KSE-100",
-            "d"
-          ],
-          [
-            "Pakistani rupee",
-            "x"
-          ],
-          [
-            "Bond yields",
-            "u"
-          ],
-          [
-            "Petrol prices",
-            "u"
-          ]
-        ]
-      ],
-      [
-        "If it falls",
-        [
-          [
-            "KSE-100",
-            "u"
-          ],
-          [
-            "Bond yields",
-            "d"
-          ],
-          [
-            "Pakistani rupee",
-            "f"
-          ],
-          [
-            "Loan rates",
-            "d"
-          ]
-        ]
-      ],
-      1,
-      []
-    ],
-    [
       "2027-01-04T15:00:00Z",
       "USA",
       "Data",
@@ -1717,6 +1664,20 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2027-01-01-pakistan-inflation-10pct-december",
+      "time_utc": "2027-01-01T09:24:00Z",
+      "date": "2027-01-01",
+      "title": "Pakistan inflation rises to 10% in December",
+      "text": "Pakistan's consumer prices rose 10.0% from a year earlier in December, up from 9.7% in November, though they fell 0.2% in the month on cheaper fuel and food. The Finance Division warned of risks from Middle East tensions.",
+      "regions": [
+        "Pakistan"
+      ],
+      "moves": [],
+      "source": "Pakistan Bureau of Statistics, via Business Recorder",
+      "url": "https://www.brecorder.com/news/40456308/pakistan-cpi-clocks-in-at-10-in-december-2026",
+      "added_utc": "2027-01-01T13:49:00Z"
+    },
     {
       "id": "2027-01-01-rbi-166bn-forex-swaps",
       "time_utc": "2027-01-01T11:45:00Z",
