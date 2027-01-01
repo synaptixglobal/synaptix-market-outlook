@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2027-01-01T02:35:00Z",
+  "updated_utc": "2027-01-01T03:35:00Z",
   "next_update_utc": "2027-01-01T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -1717,6 +1717,38 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2027-01-01-rupee-94-rbi-defence",
+      "time_utc": "2027-01-01T03:30:00Z",
+      "date": "2027-01-01",
+      "title": "Rupee seen starting 2027 quietly, RBI guarding 94",
+      "text": "Reuters says the rupee is set for a quiet start to 2027, with traders expecting the central bank to defend the 94 per dollar level.",
+      "regions": [
+        "India"
+      ],
+      "moves": [],
+      "source": "Reuters",
+      "url": "https://reut.rs/3Wi45Wp",
+      "added_utc": "2027-01-01T03:35:00Z"
+    },
+    {
+      "id": "2027-01-01-trump-nothing-imminent-on-iran",
+      "time_utc": "2027-01-01T03:17:00Z",
+      "date": "2027-01-01",
+      "title": "Trump says 'nothing imminent' on Iran",
+      "text": "Arriving at his New Year's Eve party, Trump said \"nothing imminent, but Iran is misbehaving\" and \"I wouldn't tell you I was going to be doing it\". US media say he is weighing new major strikes; Iran warns of an immediate response to any attack.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "India",
+        "Pakistan",
+        "World"
+      ],
+      "moves": [],
+      "source": "AFP, via The Daily Star; Al Jazeera; FT",
+      "url": "https://www.thedailystar.net/news/world/news/trump-says-no-attacks-imminent-iran-misbehaving-4375066",
+      "added_utc": "2027-01-01T03:35:00Z"
+    },
     {
       "id": "2027-01-01-evergrande-main-unit-bankrupt",
       "time_utc": "2027-01-01T02:30:00Z",
