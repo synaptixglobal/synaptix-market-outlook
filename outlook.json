@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2027-01-01T19:35:00Z",
+  "updated_utc": "2027-01-01T23:42:00Z",
   "next_update_utc": "2027-01-02T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -16,7 +16,7 @@
       "value": "$89.97",
       "change": "+6.7% on 31 Dec",
       "dir": "u",
-      "note": "London close on the last day of 2026, after a report that Trump is weighing new strikes on Iran. Up about 47% in 2026."
+      "note": "London close on the last day of 2026, up about 47% in 2026. The US and Israel struck Iran again late on 1 Jan; oil futures reopen late on 3 Jan GMT."
     },
     {
       "label": "Gold",
@@ -52,7 +52,7 @@
       "id": "us-cuba",
       "short": "US & Cuba",
       "icon": "strike",
-      "status": "New · 28 Dec · updated 31 Dec",
+      "status": "New · 28 Dec · updated 1 Jan",
       "title": "US strikes on Cuba",
       "brief": "Before dawn on 28 Dec, US jets struck a naval shipyard and military sites in Havana. Trump says Cuba was building attack drones and missiles, gave no evidence, and called it 'phase one'. Cuba cut its last ties with the US. Markets moved only for a day.",
       "summary": "Trump said the US dropped 32 precision bombs on military sites and a naval shipyard in Havana on 28 Dec to stop Cuba's attack-drone and missile programme (ABC News, CNBC). Cuba's President Díaz-Canel called it 'a limited but completely unjustified attack' and said one person was injured (Security Council Report). Cuba then ended diplomatic relations with the US, and Trump said 'there could be more' (NBC, ABC News). China and Russia condemned the strike (Axios, France 24). On 29 Dec Putin phoned Díaz-Canel to express 'firm solidarity'; the Kremlin said Trump had not told Putin in advance (Reuters). The UN Security Council met the same day at Cuba's request, and US envoy Mike Waltz defended the strike (AP). Cuba's economy was already short of fuel under a US oil blockade, with long blackouts (AP). In markets, US share futures fell and the dollar rose on 28 Dec, but Asian shares rose on 29 Dec as Cuba did not hit back (The National; Reuters). A CSIS analyst called the market effect 'much more contained' than Iran's (Yahoo Finance).",
@@ -434,7 +434,7 @@
     },
     {
       "id": "hormuz",
-      "status": "Ongoing since 28 Feb 2026 · updated 1 Jan",
+      "status": "Ongoing since 28 Feb 2026 · US and Israel struck Iran again on 1 Jan",
       "title": "Iran conflict and the Strait of Hormuz",
       "summary": "Oil fell back on 23 Dec: Brent dropped 3.5% to $90.65, giving back most of the 22 Dec jump, after President Trump said the US has no immediate plan to strike Iran and US crude stocks rose for the sixth time in seven weeks (Bloomberg). Iran's Revolutionary Guards said more tankers caught fire near Hormuz, which has not been confirmed. The attacks are spreading along the UAE and Iraqi coasts. On 22 Dec an LNG tanker was hit by a projectile about 7 nautical miles from Khor Fakkan, on the UAE's east coast outside Hormuz, and a cargo ship was hit nearby; the fire was put out and all crews are safe (UK maritime agency UKMTO). In Iraqi waters a tanker was hit at Basra and a drone struck another, the Trident 9. Iran's Revolutionary Guards also said four tankers caught fire near Hormuz, which has not been confirmed. The same day Iran fired missiles at a US air-defence site at Ali Al Salem air base in Kuwait (Kuwait reported no damage or casualties), its fourth attack on Kuwait since mid-November, and Iran vowed 'painful revenge' after a US strike in southern Iraq that it says killed three Iranians. Brent rose 3.6% to $93.90, its fifth day up in a row and about 13% higher in five days. After meeting Israel's new prime minister Eisenkot on 22 Dec, President Trump said the US has 'no immediate plan at all' for new strikes on Iran and prefers economic pressure. Earlier: on 16–17 Dec Iran struck at least eight tankers in 24 hours, the most in one day since the war began (Reuters), off Fujairah (UAE), near Basra (Iraq) and far offshore, and announced a 'new phase of management' of the Strait. On 16 Dec a tanker sank off Djibouti, near the Red Sea entrance. UKMTO has recorded 93 attacks on ships in the past three months. Iran says it will break the US naval blockade and will 'confront' Kuwait, Bahrain, Saudi Arabia, the UAE and Jordan for helping it. Gulf oil exports are still running at roughly three-quarters or more of pre-war levels, and a 2027 oil surplus is forecast, which had pushed Brent to a four-month low on 15 Dec. Background: the June peace plan fell apart, the US blockades Iran's oil exports, and inside Iran energy shortages bring daily power cuts for homes. US Treasury Secretary Bessent says China is buying 'zero' Iranian oil because of the blockade. Ship traffic is about a quarter of normal: US forces helped 105 ships through on 24–26 Dec, about 35 a day against about 138 before the war. The US sent Iran a written offer of direct talks this month, but Iran says it will not talk unless sanctions and the naval blockade end.",
       "chain": [
@@ -1664,6 +1664,55 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2027-01-01-us-israel-resume-strikes-on-iran",
+      "time_utc": "2027-01-01T23:15:00Z",
+      "date": "2027-01-01",
+      "title": "US and Israel resume major strikes on Iran",
+      "text": "The US and Israel struck targets across Iran late on 1 Jan, ending months without major combat. Iranian state media reported blasts in Tehran, Qom, Isfahan, Mashhad and other cities. Trump confirmed a missile, air and drone attack. Markets were shut; oil futures reopen late on 3 Jan GMT.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "India",
+        "Pakistan",
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters; AP; Axios; Bloomberg",
+      "url": "https://abc7.com/post/us-strikes-iran-president-donald-trump-says-united-states-israel-have-launched-joint-campaign/20219798/",
+      "added_utc": "2027-01-01T23:42:00Z"
+    },
+    {
+      "id": "2027-01-01-iran-fires-missiles-at-israel",
+      "time_utc": "2027-01-01T23:30:00Z",
+      "date": "2027-01-01",
+      "title": "Iran fires missiles back at Israel",
+      "text": "Iran's state broadcaster said missiles were fired at \"enemy targets\", and sirens sounded across Israel, which closed its airspace. Iran's top security official warned the US would bear responsibility for an \"unprecedented global economic crisis\". Britain evacuated its diplomats from Iran.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "World"
+      ],
+      "moves": [],
+      "source": "AP; Axios; Bloomberg",
+      "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+      "added_utc": "2027-01-01T23:42:00Z"
+    },
+    {
+      "id": "2027-01-01-us-readies-second-round-cuba",
+      "time_utc": "2027-01-01T21:10:00Z",
+      "date": "2027-01-01",
+      "title": "US moves equipment for possible new strikes on Cuba",
+      "text": "The Wall Street Journal reports the US is moving offensive military equipment into place for a possible second round of strikes on Cuba. Officials say Trump has not decided and will give talks a chance.",
+      "story": "us-cuba",
+      "regions": [
+        "World"
+      ],
+      "moves": [],
+      "source": "WSJ, via Bloomberg",
+      "url": "https://finance.yahoo.com/economy/policy/articles/us-israel-launch-fresh-air-230231789.html",
+      "added_utc": "2027-01-01T23:42:00Z"
+    },
     {
       "id": "2027-01-01-houthi-tv-saudi-airstrike-sanaa",
       "time_utc": "2027-01-01T18:50:00Z",
