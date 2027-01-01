@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2027-01-01T05:35:00Z",
+  "updated_utc": "2027-01-01T11:35:00Z",
   "next_update_utc": "2027-01-01T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -1717,6 +1717,20 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2027-01-01-foreign-buying-indian-bonds-up-65pct",
+      "time_utc": "2027-01-01T10:35:00Z",
+      "date": "2027-01-01",
+      "title": "Foreign buying of Indian bonds up 65% in 2026",
+      "text": "Reuters says foreign buying of Indian government bonds rose 65% in 2026, and that inclusion in more bond indexes is the key for 2027.",
+      "regions": [
+        "India"
+      ],
+      "moves": [],
+      "source": "Reuters",
+      "url": "https://reut.rs/4avzCri",
+      "added_utc": "2027-01-01T11:35:00Z"
+    },
     {
       "id": "2027-01-01-china-countermeasures-us-car-ban",
       "time_utc": "2027-01-01T05:10:00Z",
