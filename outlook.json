@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2027-01-01T18:35:00Z",
+  "updated_utc": "2027-01-01T19:35:00Z",
   "next_update_utc": "2027-01-02T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -611,7 +611,7 @@
     },
     {
       "id": "houthi-saudi",
-      "status": "Escalating · updated 31 Dec",
+      "status": "Escalating · updated 1 Jan",
       "title": "Houthi attacks on Saudi Arabia and the Red Sea route",
       "summary": "Yemen's Houthis have hit five Riyadh office towers since November, including the Faisaliah Tower on 6 Dec, and on 9 Dec claimed new strikes in Riyadh, Jeddah and Jizan. In October a strike on Riyadh airport killed 13 people. They declared a blockade on Saudi Red Sea shipping in July and in September took Yemen's western coast overlooking the Bab el-Mandab strait. On 12 Dec Saudi-led forces shot down Houthi drones and missiles aimed at Riyadh, Houthi-run media said Saudi strikes on Saada killed 55 people, and a Houthi attack on the coast guard in Aden killed four. On 13 Dec the Houthis said a Saudi strike killed six children. The Houthis also claimed attacks on Riyadh, Jeddah port, a gas site and the East-West oil pipeline; these have not been confirmed. On 19 and 24 Dec the Houthis claimed hits on Saudi power stations and on refineries in Yanbu and Riyadh; Saudi Arabia said it shot down the missile and drones, and no damage has been confirmed. On 26 Dec debris from an intercepted Houthi missile killed two women and injured 24 people in Riyadh, the first deaths there since October.",
       "chain": [
@@ -1664,6 +1664,22 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2027-01-01-houthi-tv-saudi-airstrike-sanaa",
+      "time_utc": "2027-01-01T18:50:00Z",
+      "date": "2027-01-01",
+      "title": "Houthi TV says Saudi airstrike killed 11 near Sanaa",
+      "text": "Reuters says the Houthi-run Al Masirah TV reports that a Saudi airstrike north of Sanaa killed 11 people. Saudi Arabia has not commented, and the claim is not confirmed.",
+      "story": "houthi-saudi",
+      "regions": [
+        "Middle East",
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters",
+      "url": "https://reut.rs/4ar8EBe",
+      "added_utc": "2027-01-01T19:35:00Z"
+    },
     {
       "id": "2027-01-01-iran-plans-regional-meeting-tehran",
       "time_utc": "2027-01-01T03:09:00Z",
