@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2027-01-01T03:35:00Z",
+  "updated_utc": "2027-01-01T05:35:00Z",
   "next_update_utc": "2027-01-01T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -1717,6 +1717,21 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2027-01-01-china-countermeasures-us-car-ban",
+      "time_utc": "2027-01-01T05:10:00Z",
+      "date": "2027-01-01",
+      "title": "China vows countermeasures over US ban on its cars",
+      "text": "Reuters says China has promised countermeasures against a US law that bans Chinese cars.",
+      "story": "tariffs",
+      "regions": [
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters",
+      "url": "https://reut.rs/4lFhMcm",
+      "added_utc": "2027-01-01T05:35:00Z"
+    },
     {
       "id": "2027-01-01-rupee-94-rbi-defence",
       "time_utc": "2027-01-01T03:30:00Z",
