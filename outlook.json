@@ -1,36 +1,36 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2026-12-31T22:35:00Z",
-  "next_update_utc": "2027-01-01T01:47:00Z",
+  "updated_utc": "2027-01-01T01:51:00Z",
+  "next_update_utc": "2027-01-01T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
     {
       "label": "US shares (S&P 500)",
-      "value": "≈ 7,331",
-      "change": "futures -0.4% on 31 Dec",
+      "value": "7,265.61",
+      "change": "-0.9% on 31 Dec",
       "dir": "d",
-      "note": "Futures fell as oil and bond yields jumped on the Iran report. Wall Street is set for its weakest year since 2022."
+      "note": "A fourth daily fall as oil and yields rose on the Iran report; still up 6.1% in 2026. US markets are shut on 1 Jan."
     },
     {
       "label": "Brent crude oil",
-      "value": "$89.42",
-      "change": "+6% at 10:15 GMT, 31 Dec",
+      "value": "$89.97",
+      "change": "+6.7% on 31 Dec",
       "dir": "u",
-      "note": "Up on a report that Trump is weighing new strikes on Iran and on Houthi attacks on Saudi Arabia. Up about 45% in 2026."
+      "note": "London close on the last day of 2026, after a report that Trump is weighing new strikes on Iran. Up about 47% in 2026."
     },
     {
       "label": "Gold",
       "value": "≈ $3,550",
-      "change": "+0.8% at 11:00 GMT, 31 Dec",
+      "change": "about +1% on 31 Dec",
       "dir": "u",
-      "note": "Bouncing from a five-week low as Iran risk rises, but set for its biggest yearly fall since 2013 (about -18%)."
+      "note": "Up on the Iran report, but down about 17% in 2026, its worst year since 2013."
     },
     {
       "label": "US dollar index",
-      "value": "≈ 107.0",
-      "change": "+0.2% on 30 Dec",
+      "value": "≈ 107.1",
+      "change": "31 Dec, ECB rates",
       "dir": "u",
-      "note": "Near its highest since March 2025 after the Fed minutes; up about 9% in 2026."
+      "note": "Its best year since 2015, up about 9% in 2026 (our count from ECB rates)."
     },
     {
       "label": "Petrol since the war began",
@@ -44,7 +44,7 @@
       "value": "4.00–4.25%",
       "change": "Raised 9 Dec",
       "dir": "u",
-      "note": "Minutes out 30 Dec: almost all officials see more rises as likely, and a couple saw merit in a 0.5-point rise. Markets see about an 85% chance of a rise on 27 Jan and 63% for another in March (CME FedWatch, via FXStreet)."
+      "note": "Minutes out 30 Dec: almost all officials see more rises as likely. Traders now expect three rises by June (Reuters); about an 85% chance of one on 27 Jan (CME FedWatch, via FXStreet)."
     }
   ],
   "stories": [
@@ -434,7 +434,7 @@
     },
     {
       "id": "hormuz",
-      "status": "Ongoing since 28 Feb 2026 · updated 31 Dec",
+      "status": "Ongoing since 28 Feb 2026 · updated 1 Jan",
       "title": "Iran conflict and the Strait of Hormuz",
       "summary": "Oil fell back on 23 Dec: Brent dropped 3.5% to $90.65, giving back most of the 22 Dec jump, after President Trump said the US has no immediate plan to strike Iran and US crude stocks rose for the sixth time in seven weeks (Bloomberg). Iran's Revolutionary Guards said more tankers caught fire near Hormuz, which has not been confirmed. The attacks are spreading along the UAE and Iraqi coasts. On 22 Dec an LNG tanker was hit by a projectile about 7 nautical miles from Khor Fakkan, on the UAE's east coast outside Hormuz, and a cargo ship was hit nearby; the fire was put out and all crews are safe (UK maritime agency UKMTO). In Iraqi waters a tanker was hit at Basra and a drone struck another, the Trident 9. Iran's Revolutionary Guards also said four tankers caught fire near Hormuz, which has not been confirmed. The same day Iran fired missiles at a US air-defence site at Ali Al Salem air base in Kuwait (Kuwait reported no damage or casualties), its fourth attack on Kuwait since mid-November, and Iran vowed 'painful revenge' after a US strike in southern Iraq that it says killed three Iranians. Brent rose 3.6% to $93.90, its fifth day up in a row and about 13% higher in five days. After meeting Israel's new prime minister Eisenkot on 22 Dec, President Trump said the US has 'no immediate plan at all' for new strikes on Iran and prefers economic pressure. Earlier: on 16–17 Dec Iran struck at least eight tankers in 24 hours, the most in one day since the war began (Reuters), off Fujairah (UAE), near Basra (Iraq) and far offshore, and announced a 'new phase of management' of the Strait. On 16 Dec a tanker sank off Djibouti, near the Red Sea entrance. UKMTO has recorded 93 attacks on ships in the past three months. Iran says it will break the US naval blockade and will 'confront' Kuwait, Bahrain, Saudi Arabia, the UAE and Jordan for helping it. Gulf oil exports are still running at roughly three-quarters or more of pre-war levels, and a 2027 oil surplus is forecast, which had pushed Brent to a four-month low on 15 Dec. Background: the June peace plan fell apart, the US blockades Iran's oil exports, and inside Iran energy shortages bring daily power cuts for homes. US Treasury Secretary Bessent says China is buying 'zero' Iranian oil because of the blockade. Ship traffic is about a quarter of normal: US forces helped 105 ships through on 24–26 Dec, about 35 a day against about 138 before the war. The US sent Iran a written offer of direct talks this month, but Iran says it will not talk unless sanctions and the naval blockade end.",
       "chain": [
@@ -876,7 +876,7 @@
     },
     {
       "id": "rates",
-      "status": "Updated 31 Dec · 10-year yield at 5.14%",
+      "status": "Updated 1 Jan · 10-year ended 2026 near 5.2%",
       "title": "Interest rates rising again around the world",
       "summary": "The Fed raised rates to 4.00–4.25% on 9 Dec, and its new forecasts show two more rises in 2027, more than markets expected. US inflation on 10 Dec came in as expected at 3.7%, with core prices a little softer than forecast, but shares and gold still fell sharply the same day. Canada also raised, to 2.75%, while Switzerland held at 0%. On 17 Dec the ECB raised to 2.75% and the Philippines to 5.75% (its fifth rise in a row), while the Bank of England surprised markets by holding at 4.00% on a 5–4 vote. India raised to 6% on 4 Dec, and Pakistan held at 12% on 14 Dec. India's inflation hit 6.17% in November, a 25-month high, and South Africa's rose to 5.4% (petrol up 45% in a year), while Nigeria's eased to 13.92%. On 18 Dec Japan raised to 1.5%, its highest since 1995 and its third rise of 2026, on a 7–2 vote; the yen barely moved and stays weak near 161 per dollar. US PCE inflation on 23 Dec was mixed: core prices rose 0.2% in November as forecast, but all prices were up 3.8% over a year, above the 3.7% forecast and no lower than October, so inflation is not yet falling. The main reason is inflation pushed up by oil. After the data, the dollar index rose 0.2% and the 10-year US bond yield held at about 5.02% (Babypips).",
       "chain": [
@@ -967,63 +967,6 @@
     }
   ],
   "calendar": [
-    [
-      "2027-01-01T00:00:00Z",
-      "Middle East",
-      "War / shipping",
-      "Iran Hormuz ban on ships that call at Israeli ports begins",
-      0,
-      "Iran's Gulf Strait Authority says any ship that stops at an Israeli port from 1 Jan 2027 will be barred from Hormuz for up to 24 months. Ships with Israeli owners or charterers are already barred. It is not clear how Iran would enforce it.",
-      "Iran's earlier limits on Hormuz shipping pushed costs up: by November, transit fees and insurance for Iraq's crude were about $20 a barrel (Oilprice.com, 15 Dec).",
-      [
-        "If Iran enforces it",
-        [
-          [
-            "Crude oil",
-            "u"
-          ],
-          [
-            "Tanker rates",
-            "u"
-          ],
-          [
-            "Shipping insurance",
-            "u"
-          ],
-          [
-            "Israeli shekel",
-            "d"
-          ]
-        ]
-      ],
-      [
-        "If it is ignored without incidents",
-        [
-          [
-            "Crude oil",
-            "f"
-          ],
-          [
-            "Tanker rates",
-            "f"
-          ],
-          [
-            "Gold",
-            "f"
-          ],
-          [
-            "Shipping shares",
-            "f"
-          ]
-        ]
-      ],
-      0,
-      [
-        "India",
-        "Pakistan",
-        "World"
-      ]
-    ],
     [
       "2027-01-01T11:00:00Z",
       "Pakistan",
@@ -1774,6 +1717,142 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2026-12-31-us-shares-end-2026-fourth-loss",
+      "time_utc": "2026-12-31T21:00:00Z",
+      "date": "2026-12-31",
+      "title": "US shares end 2026 with a fourth daily fall",
+      "text": "The S&P 500 fell 0.9% to 7,265.61 on the last day of 2026, its fourth loss in a row, but rose 6.1% for the year. The Dow fell 0.9% to 49,520.78 (+3% in 2026) and the Nasdaq 1% to 24,493.17 (+5.4%).",
+      "regions": [
+        "World",
+        "India",
+        "Middle East"
+      ],
+      "moves": [
+        [
+          "US500",
+          "d",
+          "-0.9%"
+        ],
+        [
+          "US30",
+          "d",
+          "-0.9%"
+        ],
+        [
+          "US100",
+          "d",
+          "-1.0%"
+        ]
+      ],
+      "source": "AP, via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html",
+      "added_utc": "2027-01-01T01:51:00Z"
+    },
+    {
+      "id": "2026-12-31-brent-ends-2026-up-47pct",
+      "time_utc": "2026-12-31T19:30:00Z",
+      "date": "2026-12-31",
+      "title": "Brent ends 2026 near $90, up about 47%",
+      "text": "Brent closed at $89.97 in London on the last day of 2026 after a 6% jump on the Iran strike report. It rose about 47% in the year, its biggest yearly rise since 2021.",
+      "story": "hormuz",
+      "regions": [
+        "India",
+        "Middle East",
+        "Pakistan",
+        "Philippines",
+        "Kenya",
+        "Nigeria",
+        "World"
+      ],
+      "moves": [
+        [
+          "Oil",
+          "u",
+          "about +47% in 2026"
+        ]
+      ],
+      "source": "Forbes; The National",
+      "url": "https://www.forbes.com/sites/gauravsharma/2026/12/31/oil-futures-end-2026-up-47-in-london-whats-in-store-for-2027/",
+      "added_utc": "2027-01-01T01:51:00Z"
+    },
+    {
+      "id": "2026-12-31-10y-ends-2026-near-5-2pct",
+      "time_utc": "2026-12-31T19:00:00Z",
+      "date": "2026-12-31",
+      "title": "US 10-year yield ends 2026 near 5.2%",
+      "text": "The US 10-year yield rose to about 5.2% on the last day of 2026 as oil jumped, its first year-end above 5% since 2001.",
+      "story": "rates",
+      "regions": [
+        "World",
+        "India"
+      ],
+      "moves": [
+        [
+          "Bond yields",
+          "u",
+          "about 5.2%"
+        ]
+      ],
+      "source": "CNBC; Quartz; Bloomberg",
+      "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+      "added_utc": "2027-01-01T01:51:00Z"
+    },
+    {
+      "id": "2026-12-31-gold-worst-year-since-2013",
+      "time_utc": "2026-12-31T03:28:00Z",
+      "date": "2026-12-31",
+      "title": "Gold ends its worst year since 2013",
+      "text": "Gold rose about 1% on the last day of 2026 on the Iran strike report, but fell about 17% in the year, its worst since 2013, as rate rises and a strong dollar hurt it. It is about 36% below January's record.",
+      "story": "rates",
+      "regions": [
+        "India",
+        "Middle East",
+        "World"
+      ],
+      "moves": [
+        [
+          "Gold",
+          "d",
+          "about -17% in 2026"
+        ]
+      ],
+      "source": "Reuters, via Emirates 24|7",
+      "url": "https://www.emirates247.com/business/gold-heads-for-worst-year-since-2013-as-rate-hikes-dim-its-shine/9408",
+      "added_utc": "2027-01-01T01:51:00Z"
+    },
+    {
+      "id": "2027-01-01-trump-lower-tariffs-for-new-us-car-plants",
+      "time_utc": "2027-01-01T00:30:00Z",
+      "date": "2027-01-01",
+      "title": "Trump offers lower car tariffs for new US plants",
+      "text": "Bloomberg says Trump announced a plan to offer lower tariff rates to car makers around the world that build new plants in the US.",
+      "story": "tariffs",
+      "regions": [
+        "World"
+      ],
+      "moves": [],
+      "source": "Bloomberg",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+      "added_utc": "2027-01-01T01:51:00Z"
+    },
+    {
+      "id": "2027-01-01-iran-hormuz-israel-port-ban-starts",
+      "time_utc": "2027-01-01T00:00:00Z",
+      "date": "2027-01-01",
+      "title": "Iran's Hormuz ban on Israel-calling ships starts",
+      "text": "From 1 Jan, Iran says any ship that calls at an Israeli port can be barred from Hormuz for up to 24 months. No ship has been reported stopped under the new rule so far.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "India",
+        "World"
+      ],
+      "moves": [],
+      "source": "Marine Insight",
+      "url": "https://www.marineinsight.com/hormuz-ban-israeli-ports/",
+      "added_utc": "2027-01-01T01:51:00Z"
+    },
     {
       "id": "2026-12-31-nigeria-recalls-un-ambassador-cuba",
       "time_utc": "2026-12-31T21:50:00Z",

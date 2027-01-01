@@ -177,6 +177,13 @@
    "written_utc": "2026-12-31T14:35:00Z",
    "sha256": "61fb0cc91cc83a81d7266bf003ae5b324e5936ffee0716873f1a19e9e1dc8a05",
    "published_utc": "2026-12-31T14:35:46Z"
+  },
+  {
+   "study": "daily-outlook",
+   "version": 6,
+   "written_utc": "2027-01-01T01:50:00Z",
+   "sha256": "8d4501d27dd2477ac5535e2ac70a4a0c6e2c9662fb7b29c23032ffdc2dfe2736",
+   "published_utc": "2027-01-01T01:53:32Z"
   }
  ]
 }
