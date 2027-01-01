@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2027-01-01T01:51:00Z",
+  "updated_utc": "2027-01-01T02:35:00Z",
   "next_update_utc": "2027-01-01T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -1717,6 +1717,20 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2027-01-01-evergrande-main-unit-bankrupt",
+      "time_utc": "2027-01-01T02:30:00Z",
+      "date": "2027-01-01",
+      "title": "China court declares Evergrande's main unit bankrupt",
+      "text": "Reuters says a Chinese court has declared Evergrande's main property company bankrupt, a day after Country Garden stopped payments on more than $12 billion of debt.",
+      "regions": [
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters",
+      "url": "https://reut.rs/3Yfrpos",
+      "added_utc": "2027-01-01T02:35:00Z"
+    },
     {
       "id": "2026-12-31-us-shares-end-2026-fourth-loss",
       "time_utc": "2026-12-31T21:00:00Z",
