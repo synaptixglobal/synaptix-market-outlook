@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2027-01-01T13:49:00Z",
+  "updated_utc": "2027-01-01T15:35:00Z",
   "next_update_utc": "2027-01-02T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -1664,6 +1664,21 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2027-01-01-us-chip-curbs-china-to-become-law",
+      "time_utc": "2027-01-01T15:01:00Z",
+      "date": "2027-01-01",
+      "title": "US chip curbs on China set to become law",
+      "text": "Reuters says US limits on chip sales to China are set to become law, which risks new trade tension between the two.",
+      "story": "tariffs",
+      "regions": [
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters",
+      "url": "https://reut.rs/4ARbLx2",
+      "added_utc": "2027-01-01T15:35:00Z"
+    },
     {
       "id": "2027-01-01-pakistan-inflation-10pct-december",
       "time_utc": "2027-01-01T09:24:00Z",
