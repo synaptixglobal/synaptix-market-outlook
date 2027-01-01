@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2027-01-01T11:35:00Z",
+  "updated_utc": "2027-01-01T12:35:00Z",
   "next_update_utc": "2027-01-01T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -1717,6 +1717,34 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2027-01-01-rbi-166bn-forex-swaps",
+      "time_utc": "2027-01-01T11:45:00Z",
+      "date": "2027-01-01",
+      "title": "RBI gets $166.9 billion through forex swap schemes",
+      "text": "Reuters says India's central bank has received $166.88 billion under its concessional foreign-currency swap schemes, money it can use to steady the rupee.",
+      "regions": [
+        "India"
+      ],
+      "moves": [],
+      "source": "Reuters",
+      "url": "https://reut.rs/3YeXMnd",
+      "added_utc": "2027-01-01T12:35:00Z"
+    },
+    {
+      "id": "2027-01-01-india-diesel-export-windfall-tax-zero",
+      "time_utc": "2027-01-01T12:15:00Z",
+      "date": "2027-01-01",
+      "title": "India cuts windfall tax on diesel exports to zero",
+      "text": "Reuters says India has cut its windfall tax on diesel exports to zero.",
+      "regions": [
+        "India"
+      ],
+      "moves": [],
+      "source": "Reuters",
+      "url": "https://reut.rs/4lEv499",
+      "added_utc": "2027-01-01T12:35:00Z"
+    },
     {
       "id": "2027-01-01-foreign-buying-indian-bonds-up-65pct",
       "time_utc": "2027-01-01T10:35:00Z",
