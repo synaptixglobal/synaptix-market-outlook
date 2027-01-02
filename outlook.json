@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2027-01-02T02:35:00Z",
+  "updated_utc": "2027-01-02T05:36:00Z",
   "next_update_utc": "2027-01-02T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -16,7 +16,7 @@
       "value": "$89.97",
       "change": "+6.7% on 31 Dec",
       "dir": "u",
-      "note": "London close on the last day of 2026, up about 47% in 2026. The US and Israel struck Iran again late on 1 Jan; oil futures reopen late on 3 Jan GMT."
+      "note": "London close on the last day of 2026, up about 47% in 2026. Since then the US and Israel struck Iran again, and Iran banned tankers from Gulf oil terminals; oil futures reopen late on 3 Jan GMT."
     },
     {
       "label": "Gold",
@@ -606,7 +606,7 @@
         "World"
       ],
       "short": "Iran & Hormuz",
-      "brief": "Iran has attacked ships in and around the Strait of Hormuz since the war began on 28 Feb, and in December the attacks spread to the UAE's east coast and Iraq's oil port. On 1 Jan the US and Israel resumed major strikes on Iran, and Iran fired back at Israel and towards the UAE. Oil swings on each attack and on any sign of strikes or talks.",
+      "brief": "Iran has attacked ships in and around the Strait of Hormuz since the war began on 28 Feb, and in December the attacks spread to the UAE's east coast and Iraq's oil port. On 1 Jan the US and Israel resumed major strikes on Iran, and Iran fired back at Israel and towards the UAE. On 2 Jan Iran banned tankers from loading at Gulf oil terminals. Oil swings on each attack and on any sign of strikes or talks.",
       "icon": "ship"
     },
     {
@@ -967,6 +967,51 @@
     }
   ],
   "calendar": [
+    [
+      "2027-01-02T13:30:00Z",
+      "Middle East",
+      "War / peace",
+      "Iran's ban on tankers at Gulf and Gulf of Oman oil terminals starts",
+      1,
+      "Iran's Revolutionary Guard says terminals that load tankers will be \"legitimate targets\" (Reuters, Fars).",
+      "Iran's ban on ships that call at Israeli ports started on 1 Jan.",
+      [
+        "If a terminal is attacked",
+        [
+          [
+            "Oil",
+            "u"
+          ],
+          [
+            "Gold",
+            "u"
+          ],
+          [
+            "Indian rupee",
+            "d"
+          ]
+        ]
+      ],
+      [
+        "If loading carries on without attacks",
+        [
+          [
+            "Oil",
+            "d"
+          ],
+          [
+            "Indian rupee",
+            "u"
+          ]
+        ]
+      ],
+      0,
+      [
+        "India",
+        "Pakistan",
+        "World"
+      ]
+    ],
     [
       "2027-01-04T15:00:00Z",
       "USA",
@@ -1705,6 +1750,41 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2027-01-02-iran-bans-tankers-gulf-terminals",
+      "time_utc": "2027-01-02T05:10:00Z",
+      "date": "2027-01-02",
+      "title": "Iran bans tankers from Gulf oil terminals",
+      "text": "Iran's Revolutionary Guard says tankers may not dock at oil terminals in the Gulf and the Gulf of Oman from 5 PM Tehran time (13:30 GMT) today, and that terminals that defy the ban will be \"legitimate targets\". Most Gulf oil leaves through these terminals, including Fujairah on the UAE's east coast.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "India",
+        "Pakistan",
+        "Philippines",
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters; Bloomberg; Fars",
+      "url": "https://www.devdiscourse.com/article/international/4027653-irans-revolutionary-guards-ban-oil-tankers-from-docking-at-gulf-and-gulf-of-oman-terminals",
+      "added_utc": "2027-01-02T05:36:00Z"
+    },
+    {
+      "id": "2027-01-02-khamenei-may-be-dead",
+      "time_utc": "2027-01-02T04:00:00Z",
+      "date": "2027-01-02",
+      "title": "Israel believes Iran's supreme leader was killed",
+      "text": "A senior US official told Axios that Israel believes Mojtaba Khamenei was killed in the strikes; Trump puts the chance at 50-50. Iran has not confirmed it. Israel says its assault will take time.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "World"
+      ],
+      "moves": [],
+      "source": "Axios; Times of Israel; Reuters",
+      "url": "https://www.timesofisrael.com/liveblog-january-2-2027/",
+      "added_utc": "2027-01-02T05:36:00Z"
+    },
     {
       "id": "2027-01-02-uk-gulf-travel-warning",
       "time_utc": "2027-01-02T02:04:00Z",
