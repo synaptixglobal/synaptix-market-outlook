@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2027-01-02T01:50:00Z",
+  "updated_utc": "2027-01-02T02:35:00Z",
   "next_update_utc": "2027-01-02T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -1705,6 +1705,37 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2027-01-02-uk-gulf-travel-warning",
+      "time_utc": "2027-01-02T02:04:00Z",
+      "date": "2027-01-02",
+      "title": "UK warns against travel to most Gulf states",
+      "text": "Britain now advises against all but essential travel to Saudi Arabia, the UAE, Bahrain, Oman, Qatar, Kuwait, Lebanon, Israel and Jordan, citing the risk of further escalation. That can weigh on Gulf flights, tourism and hotels.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "World"
+      ],
+      "moves": [],
+      "source": "UK Foreign Office, via FT",
+      "url": "https://www.gov.uk/foreign-travel-advice",
+      "added_utc": "2027-01-02T02:35:00Z"
+    },
+    {
+      "id": "2027-01-02-democrats-vow-to-curb-war-powers",
+      "time_utc": "2027-01-02T02:00:00Z",
+      "date": "2027-01-02",
+      "title": "Democrats vow to limit Trump's war powers",
+      "text": "Democrats, who take control of both houses of Congress on 3 Jan, say they will move to curb the president's power to wage war without Congress after the new strikes on Iran.",
+      "story": "hormuz",
+      "regions": [
+        "World"
+      ],
+      "moves": [],
+      "source": "Bloomberg",
+      "url": "https://bloom.bg/4B8hwHI",
+      "added_utc": "2027-01-02T02:35:00Z"
+    },
     {
       "id": "2027-01-02-uae-missile-alert",
       "time_utc": "2027-01-02T00:20:00Z",
