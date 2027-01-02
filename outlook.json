@@ -1,7 +1,7 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2027-01-01T23:42:00Z",
-  "next_update_utc": "2027-01-02T01:47:00Z",
+  "updated_utc": "2027-01-02T01:50:00Z",
+  "next_update_utc": "2027-01-02T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
     {
@@ -434,7 +434,7 @@
     },
     {
       "id": "hormuz",
-      "status": "Ongoing since 28 Feb 2026 · US and Israel struck Iran again on 1 Jan",
+      "status": "Ongoing since 28 Feb 2026 · war resumed 1 Jan · updated 2 Jan",
       "title": "Iran conflict and the Strait of Hormuz",
       "summary": "Oil fell back on 23 Dec: Brent dropped 3.5% to $90.65, giving back most of the 22 Dec jump, after President Trump said the US has no immediate plan to strike Iran and US crude stocks rose for the sixth time in seven weeks (Bloomberg). Iran's Revolutionary Guards said more tankers caught fire near Hormuz, which has not been confirmed. The attacks are spreading along the UAE and Iraqi coasts. On 22 Dec an LNG tanker was hit by a projectile about 7 nautical miles from Khor Fakkan, on the UAE's east coast outside Hormuz, and a cargo ship was hit nearby; the fire was put out and all crews are safe (UK maritime agency UKMTO). In Iraqi waters a tanker was hit at Basra and a drone struck another, the Trident 9. Iran's Revolutionary Guards also said four tankers caught fire near Hormuz, which has not been confirmed. The same day Iran fired missiles at a US air-defence site at Ali Al Salem air base in Kuwait (Kuwait reported no damage or casualties), its fourth attack on Kuwait since mid-November, and Iran vowed 'painful revenge' after a US strike in southern Iraq that it says killed three Iranians. Brent rose 3.6% to $93.90, its fifth day up in a row and about 13% higher in five days. After meeting Israel's new prime minister Eisenkot on 22 Dec, President Trump said the US has 'no immediate plan at all' for new strikes on Iran and prefers economic pressure. Earlier: on 16–17 Dec Iran struck at least eight tankers in 24 hours, the most in one day since the war began (Reuters), off Fujairah (UAE), near Basra (Iraq) and far offshore, and announced a 'new phase of management' of the Strait. On 16 Dec a tanker sank off Djibouti, near the Red Sea entrance. UKMTO has recorded 93 attacks on ships in the past three months. Iran says it will break the US naval blockade and will 'confront' Kuwait, Bahrain, Saudi Arabia, the UAE and Jordan for helping it. Gulf oil exports are still running at roughly three-quarters or more of pre-war levels, and a 2027 oil surplus is forecast, which had pushed Brent to a four-month low on 15 Dec. Background: the June peace plan fell apart, the US blockades Iran's oil exports, and inside Iran energy shortages bring daily power cuts for homes. US Treasury Secretary Bessent says China is buying 'zero' Iranian oil because of the blockade. Ship traffic is about a quarter of normal: US forces helped 105 ships through on 24–26 Dec, about 35 a day against about 138 before the war. The US sent Iran a written offer of direct talks this month, but Iran says it will not talk unless sanctions and the naval blockade end.",
       "chain": [
@@ -606,7 +606,7 @@
         "World"
       ],
       "short": "Iran & Hormuz",
-      "brief": "Iran has attacked ships in and around the Strait of Hormuz since the war began on 28 Feb, and in December the attacks spread to the UAE's east coast and Iraq's oil port. Oil swings on each attack and on any sign of US strikes or talks.",
+      "brief": "Iran has attacked ships in and around the Strait of Hormuz since the war began on 28 Feb, and in December the attacks spread to the UAE's east coast and Iraq's oil port. On 1 Jan the US and Israel resumed major strikes on Iran, and Iran fired back at Israel and towards the UAE. Oil swings on each attack and on any sign of strikes or talks.",
       "icon": "ship"
     },
     {
@@ -1410,6 +1410,47 @@
         "Middle East",
         "Brazil"
       ]
+    ],
+    [
+      "2027-01-16T07:30:00Z",
+      "Nigeria",
+      "Election",
+      "Nigeria presidential and parliament election",
+      1,
+      "Moved forward from 20 Feb 2027 (INEC). Africa's largest population; the naira, local shares and oil output policy are in focus.",
+      "Polls open at 8:30 AM local time; results are counted state by state and usually take a few days.",
+      [
+        "If the result is clear and accepted",
+        [
+          [
+            "Nigerian naira",
+            "u"
+          ],
+          [
+            "Nigerian shares",
+            "u"
+          ]
+        ]
+      ],
+      [
+        "If the result is disputed",
+        [
+          [
+            "Nigerian naira",
+            "d"
+          ],
+          [
+            "Nigerian shares",
+            "d"
+          ],
+          [
+            "Oil",
+            "f"
+          ]
+        ]
+      ],
+      1,
+      []
     ]
   ],
   "ahead": [
@@ -1664,6 +1705,71 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2027-01-02-uae-missile-alert",
+      "time_utc": "2027-01-02T00:20:00Z",
+      "date": "2027-01-02",
+      "title": "UAE missile alert as Iran fires back",
+      "text": "The UAE detected a missile threat at about 4:20 AM Dubai time and told residents to shelter; the all-clear came about 15 minutes later. It was the first missile alert there since August. No damage was reported.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "World"
+      ],
+      "moves": [],
+      "source": "Gulf News; Khaleej Times",
+      "url": "https://gulfnews.com/uae/uae-lifts-missile-alert-situation-is-currently-safe-1.500802913",
+      "added_utc": "2027-01-02T01:50:00Z"
+    },
+    {
+      "id": "2027-01-02-iran-supreme-leader-targeted",
+      "time_utc": "2027-01-02T01:10:00Z",
+      "date": "2027-01-02",
+      "title": "Iran's supreme leader among the targets",
+      "text": "Israel targeted Iran's supreme leader, Mojtaba Khamenei, in the new strikes, and his whereabouts were not immediately known. US Central Command says it has begun \"major combat operations\" against the Revolutionary Guard, and a new wave of strikes hit Tehran.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters; WSJ; FT",
+      "url": "https://reut.rs/3W37KaK",
+      "added_utc": "2027-01-02T01:50:00Z"
+    },
+    {
+      "id": "2027-01-01-trump-warns-iran-over-gulf-energy",
+      "time_utc": "2027-01-01T23:39:00Z",
+      "date": "2027-01-01",
+      "title": "Trump warns Iran not to hit Gulf energy",
+      "text": "Trump said that if Iran attacks energy in the region, its own energy sites will be \"simultaneously obliterated\". Iran's military says its \"crushing and decisive\" response has begun.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "India",
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters; FT",
+      "url": "https://reut.rs/4un894m",
+      "added_utc": "2027-01-02T01:50:00Z"
+    },
+    {
+      "id": "2027-01-02-iraq-pmf-sites-hit",
+      "time_utc": "2027-01-02T01:40:00Z",
+      "date": "2027-01-02",
+      "title": "Attacks hit armed groups' sites in Iraq",
+      "text": "Iraq says four sites of the Popular Mobilisation Forces, armed groups with links to Iran, were hit in attacks, and people were killed.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters",
+      "url": "https://reut.rs/3XW9y5Y",
+      "added_utc": "2027-01-02T01:50:00Z"
+    },
     {
       "id": "2027-01-01-us-israel-resume-strikes-on-iran",
       "time_utc": "2027-01-01T23:15:00Z",
