@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2027-01-02T05:36:00Z",
+  "updated_utc": "2027-01-02T08:36:00Z",
   "next_update_utc": "2027-01-02T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -16,7 +16,7 @@
       "value": "$89.97",
       "change": "+6.7% on 31 Dec",
       "dir": "u",
-      "note": "London close on the last day of 2026, up about 47% in 2026. Since then the US and Israel struck Iran again, and Iran banned tankers from Gulf oil terminals; oil futures reopen late on 3 Jan GMT."
+      "note": "London close on the last day of 2026, up about 47% in 2026. Since then the US and Israel struck Iran again, Iran banned tankers from Gulf oil terminals, and the US stopped protecting ships in Hormuz; oil futures reopen late on 3 Jan GMT."
     },
     {
       "label": "Gold",
@@ -606,7 +606,7 @@
         "World"
       ],
       "short": "Iran & Hormuz",
-      "brief": "Iran has attacked ships in and around the Strait of Hormuz since the war began on 28 Feb, and in December the attacks spread to the UAE's east coast and Iraq's oil port. On 1 Jan the US and Israel resumed major strikes on Iran, and Iran fired back at Israel and towards the UAE. On 2 Jan Iran banned tankers from loading at Gulf oil terminals. Oil swings on each attack and on any sign of strikes or talks.",
+      "brief": "Iran has attacked ships in and around the Strait of Hormuz since the war began on 28 Feb, and in December the attacks spread to the UAE's east coast and Iraq's oil port. On 1 Jan the US and Israel resumed major strikes on Iran, and Iran fired back at Israel and towards the UAE. On 2 Jan Iran banned tankers from loading at Gulf oil terminals, and the US stopped protecting ships in Hormuz. Oil swings on each attack and on any sign of strikes or talks.",
       "icon": "ship"
     },
     {
@@ -1750,6 +1750,41 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2027-01-02-us-suspends-hormuz-support",
+      "time_utc": "2027-01-02T08:21:00Z",
+      "date": "2027-01-02",
+      "title": "US stops protecting ships in Hormuz",
+      "text": "The US military told shipping companies it has suspended security support for ships crossing the Strait of Hormuz, advises against crossing and cannot guarantee their safety. It gave no date to resume. With Iran's ban on tankers at Gulf terminals, fewer tankers are likely to load.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "India",
+        "Pakistan",
+        "Philippines",
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters, citing Bloomberg",
+      "url": "https://www.yahoo.com/news/articles/us-military-suspends-hormuz-transit-082128333.html",
+      "added_utc": "2027-01-02T08:36:00Z"
+    },
+    {
+      "id": "2027-01-02-modi-urges-restraint",
+      "time_utc": "2027-01-02T07:10:00Z",
+      "date": "2027-01-02",
+      "title": "Modi urges restraint, warns on energy security",
+      "text": "India's Prime Minister Narendra Modi urged restraint in the Middle East and warned of risks to energy security and trade. India buys most of its oil from the Gulf.",
+      "story": "hormuz",
+      "regions": [
+        "India",
+        "Middle East"
+      ],
+      "moves": [],
+      "source": "Reuters",
+      "url": "https://reut.rs/3YdGlU6",
+      "added_utc": "2027-01-02T08:36:00Z"
+    },
     {
       "id": "2027-01-02-iran-bans-tankers-gulf-terminals",
       "time_utc": "2027-01-02T05:10:00Z",
