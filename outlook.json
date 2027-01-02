@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2027-01-02T13:51:00Z",
+  "updated_utc": "2027-01-02T17:38:00Z",
   "next_update_utc": "2027-01-03T01:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -16,7 +16,7 @@
       "value": "$89.97",
       "change": "+6.7% on 31 Dec",
       "dir": "u",
-      "note": "London close on the last day of 2026, up about 47% in 2026. Since then the US and Israel struck Iran again, Iran banned tankers from Gulf oil terminals, the US stopped protecting ships in Hormuz and Qatar shut its two big energy ports; oil futures reopen late on 3 Jan GMT."
+      "note": "London close on the last day of 2026, up about 47% in 2026. Since then the US and Israel struck Iran again, and on 2 Jan much of the Gulf's oil stopped moving: Iran's tanker ban, Iraq's halt to southern exports, Qatar's port shutdown and an attack on Saudi Arabia's Ras Tanura refinery. Oil futures reopen late on 3 Jan GMT."
     },
     {
       "label": "Gold",
@@ -606,7 +606,7 @@
         "World"
       ],
       "short": "Iran & Hormuz",
-      "brief": "Iran has attacked ships in and around the Strait of Hormuz since the war began on 28 Feb, and in December the attacks spread to the UAE's east coast and Iraq's oil port. On 1 Jan the US and Israel resumed major strikes on Iran, and Iran fired back at Israel and towards the UAE. On 2 Jan Iran banned tankers from loading at Gulf oil terminals, the US stopped protecting ships in Hormuz, and Qatar shut its two big energy ports. Oil swings on each attack and on any sign of strikes or talks.",
+      "brief": "Iran has attacked ships in and around the Strait of Hormuz since the war began on 28 Feb, and in December the attacks spread to the UAE's east coast and Iraq's oil port. On 1 Jan the US and Israel resumed major strikes on Iran. On 2 Jan Iran banned tankers from Gulf oil terminals, the US stopped protecting ships in Hormuz, Qatar shut its two big energy ports, Iraq stopped its southern oil exports and Iran hit Saudi Arabia's Ras Tanura refinery. Oil swings on each attack and on any sign of strikes or talks.",
       "icon": "ship"
     },
     {
@@ -4882,6 +4882,74 @@
       "source": "AP; WSJ",
       "url": "https://www.kcra.com/article/centcom-video-us-strike-iranian-island-moab/74829005",
       "added_utc": "2027-01-02T13:51:00Z"
+    },
+    {
+      "id": "2027-01-02-iran-hits-ras-tanura",
+      "time_utc": "2027-01-02T15:01:00Z",
+      "date": "2027-01-02",
+      "title": "Iran hits Saudi Arabia's Ras Tanura refinery",
+      "text": "Saudi Arabia's defence ministry said the Ras Tanura refinery on its Gulf coast was hit by an attack from Iran, and named the Tanajib gas plant too. There is no word yet on damage or lost output. Markets reopen late on 3 Jan GMT.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "India",
+        "Pakistan",
+        "Philippines",
+        "World"
+      ],
+      "moves": [],
+      "source": "Saudi defence ministry, via Al Arabiya",
+      "url": "https://english.alarabiya.net/News/saudi-arabia/2027/01/02/saudi-defense-ministry-says-ras-tanura-refinery-targeted-by-iranian-attack",
+      "added_utc": "2027-01-02T17:38:00Z"
+    },
+    {
+      "id": "2027-01-02-iraq-stops-southern-oil-exports",
+      "date": "2027-01-02",
+      "title": "Iraq stops its southern oil exports",
+      "text": "Iraq stopped oil exports from all its southern terminals after Iran's ban on tankers began, four sources told Reuters. Four tankers were moved away from the terminals. Most of Iraq's oil leaves from the south, and India is one of its biggest buyers.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "India",
+        "Pakistan",
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters, via Al-Monitor",
+      "url": "https://www.al-monitor.com/originals/2027/01/iran-threatens-gulf-oil-terminal-attacks-saudi-arabia-says-largest-refinery-hit",
+      "added_utc": "2027-01-02T17:38:00Z"
+    },
+    {
+      "id": "2027-01-02-trump-strikes-could-last-days",
+      "time_utc": "2027-01-02T15:04:00Z",
+      "date": "2027-01-02",
+      "title": "Trump: the new strikes could last for days",
+      "text": "Trump said the new US and Israeli strikes 'dwarfed' the opening attacks in February, could last for days and will go on until a 'total victory'. The UK, France and Germany say they are pushing for de-escalation.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "World"
+      ],
+      "moves": [],
+      "source": "WSJ; FT",
+      "url": "https://mrf.lu/GZqLF",
+      "added_utc": "2027-01-02T17:38:00Z"
+    },
+    {
+      "id": "2027-01-02-iran-hits-us-embassies",
+      "time_utc": "2027-01-02T15:49:00Z",
+      "date": "2027-01-02",
+      "title": "Iran strikes at least three US embassies",
+      "text": "The White House confirmed Iran struck at least three US embassies in the Middle East, with no casualties.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "World"
+      ],
+      "moves": [],
+      "source": "WSJ",
+      "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/waltz-confirms-iranian-attacks-on-u-s-embassies-w65ylVWJ12hpljevk0Pw",
+      "added_utc": "2027-01-02T17:38:00Z"
     }
   ]
 }

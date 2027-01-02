@@ -275,6 +275,20 @@
    "written_utc": "2027-01-02T13:50:00Z",
    "sha256": "2a424027c77ba8271fe7ee14149e4d1cdb3a2f7a49475203952e0bcc45ba6148",
    "published_utc": "2027-01-02T13:53:24Z"
+  },
+  {
+   "study": "gulf-attacks-2026-12",
+   "version": 26,
+   "written_utc": "2027-01-02T17:37:00Z",
+   "sha256": "8b84666e9ea61b951d48b73f52809077f10effa549265651872fd9c8fa157c0d",
+   "published_utc": "2027-01-02T17:39:44Z"
+  },
+  {
+   "study": "daily-outlook",
+   "version": 13,
+   "written_utc": "2027-01-02T17:37:00Z",
+   "sha256": "95ce9188ea5a349993b244ab8b6215d64e3c6f87239933e9c634d29ab9d3d0e3",
+   "published_utc": "2027-01-02T17:39:44Z"
   }
  ]
 }
