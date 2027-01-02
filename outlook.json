@@ -1,6 +1,6 @@
 {
   "version": "outlook-1",
-  "updated_utc": "2027-01-02T08:36:00Z",
+  "updated_utc": "2027-01-02T11:35:00Z",
   "next_update_utc": "2027-01-02T13:47:00Z",
   "note": "Research and education only. History shows what happened before, not what will happen next.",
   "kpis": [
@@ -1750,6 +1750,54 @@
     "World"
   ],
   "news": [
+    {
+      "id": "2027-01-02-drone-hits-us-embassy-riyadh",
+      "time_utc": "2027-01-02T10:04:00Z",
+      "date": "2027-01-02",
+      "title": "Drone hits the US embassy in Riyadh",
+      "text": "A drone hit the US embassy in Riyadh, bringing the fighting to Saudi Arabia, the world's biggest oil exporter. No damage to oil sites has been reported.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "World"
+      ],
+      "moves": [],
+      "source": "FT",
+      "url": "https://mrf.lu/GZZQ3",
+      "added_utc": "2027-01-02T11:35:00Z"
+    },
+    {
+      "id": "2027-01-02-gulf-air-travel-disrupted",
+      "time_utc": "2027-01-02T10:45:00Z",
+      "date": "2027-01-02",
+      "title": "Gulf air travel badly disrupted",
+      "text": "Air France halted its Middle East flights, and the attacks have badly disrupted air travel across the Gulf. That hits airlines, tourism and trade in the region.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters; FT",
+      "url": "https://reut.rs/4BdhzkZ",
+      "added_utc": "2027-01-02T11:35:00Z"
+    },
+    {
+      "id": "2027-01-02-iaea-isfahan-hit",
+      "time_utc": "2027-01-02T11:35:00Z",
+      "date": "2027-01-02",
+      "title": "Iran's Isfahan nuclear complex hit",
+      "text": "The UN nuclear watchdog, the IAEA, says Iran's Isfahan nuclear complex was hit in the attacks, and it has asked Iran for safety information.",
+      "story": "hormuz",
+      "regions": [
+        "Middle East",
+        "World"
+      ],
+      "moves": [],
+      "source": "Reuters",
+      "url": "https://reut.rs/4BhaAIs",
+      "added_utc": "2027-01-02T11:35:00Z"
+    },
     {
       "id": "2027-01-02-us-suspends-hormuz-support",
       "time_utc": "2027-01-02T08:21:00Z",
